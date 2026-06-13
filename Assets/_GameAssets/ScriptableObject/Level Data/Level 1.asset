@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  civilization: 0
+  secretPhrase: "\u0130MHOTEP"
+  completionInfo: "\u0130MHOTEP MEDEN\u0130YET\u0130"
+  questions:
+  - question: "M\u0131s\u0131r\u0131n ba\u015Fkenti neresidir"
+    answer: "KAH\u0130RE"
+    secretRevealIndices: 
+  - question: "Nil Nehri'nin akt\u0131\u011F\u0131 \xFClke"
+    answer: MISIR
+    secretRevealIndices: 01000000
+  - question: "Firavunlar\u0131n y\xF6netim bi\xE7imi"
+    answer: KRALLIK
+    secretRevealIndices: 02000000
+  - question: "M\u0131s\u0131r'da g\xFCne\u015F tanr\u0131s\u0131"
+    answer: RA
+    secretRevealIndices: 03000000
+  - question: "\xD6l\xFCleri korudu\u011Funa inan\u0131lan tanr\u0131"
+    answer: "ANUB\u0130S"
+    secretRevealIndices: 04000000
+  - question: "Piramitlerin yap\u0131ld\u0131\u011F\u0131 ta\u015F"
+    answer: "K\u0130RE\xC7"
+    secretRevealIndices: 05000000
+  - question: "Hiyeroglif yaz\u0131s\u0131n\u0131n kullan\u0131ld\u0131\u011F\u0131
+      yer"
+    answer: TAPINAK
+    secretRevealIndices: 06000000
+  goldReward: 50
+  backgroundSprite: {fileID: 21300000, guid: 2a4dcaac0d2c1344193befb0fec81782, type: 3}
+  ambienceSound: {fileID: 8300000, guid: e299e89dfffa843e3a07594d48f2159b, type: 3}
