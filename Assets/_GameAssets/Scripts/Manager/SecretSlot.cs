@@ -5,11 +5,11 @@ public class SecretSlot : MonoBehaviour
 {
     [SerializeField] private TMP_Text letterText;
     [SerializeField] private GameObject boxObject;
-
+    [SerializeField] private ParticleSystem sparkEffect;
     private string letter;
 
-    public bool IsRevealed { get; private set; }
-    public bool IsSpace { get; private set; }
+    public bool IsRevealed;
+    public bool IsSpace;
 
     public void HideLetter(string value)
     {
@@ -27,7 +27,8 @@ public class SecretSlot : MonoBehaviour
 
         IsRevealed = true;
         letterText.text = letter;
-
+        SoundManager.Instance.PlaySecretSlot();
+        sparkEffect.Play();
         StartCoroutine(RevealAnimation());
     }
 
@@ -43,7 +44,7 @@ public class SecretSlot : MonoBehaviour
     private System.Collections.IEnumerator RevealAnimation()
     {
         transform.localScale = Vector3.one * 1.25f;
-        yield return new WaitForSeconds(0.15f);
+        yield return new WaitForSeconds(0.3f);
         transform.localScale = Vector3.one;
     }
 }

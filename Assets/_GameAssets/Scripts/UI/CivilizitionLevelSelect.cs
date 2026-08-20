@@ -1,0 +1,57 @@
+using Cysharp.Threading.Tasks;
+using System;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+public class CivilizationLevelSelect : MonoBehaviour,IPanel
+{
+    public static CivilizationLevelSelect Instance;
+
+    [SerializeField] private CanvasGroup myCanvasGroup;
+    [SerializeField] private Button levelStartButton;
+    [SerializeField] private TextMeshProUGUI levelText;
+
+    [Space(10)]
+    [Header("Data Info")]
+    [SerializeField] private string civilizationName;
+    [SerializeField] private int levelIndex = 0;
+    [SerializeField] private int civilizationLevel = 0;
+
+    public void ShowTopArea()
+    {
+        TopPanel.Instance.OnInfoPanel?.Invoke(true, civilizationName);
+    }
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+    void Start()
+    {
+        levelStartButton.onClick.RemoveAllListeners();
+        levelStartButton.onClick.AddListener(LoadLevel);
+    }
+    public void GetCivilizationData(string _civilizationName,int currentLevel,int civilizationIndex)
+    {
+        civilizationName = _civilizationName;
+        levelIndex = currentLevel;
+        civilizationLevel = civilizationIndex;
+
+        levelText.text = "Level " + currentLevel.ToString();
+
+        ShowTopArea();
+        OpenPanel();
+
+    }
+    void OpenPanel()
+    {
+        LeanTween.value(0,1,0.3f).setOnUpdate((float value)=>myCanvasGroup.alpha= value);
+        myCanvasGroup.blocksRaycasts = true;
+    }
+    void LoadLevel()
+    {
+        GameManager.Instance.StartLevel(civilizationLevel, levelIndex - 1);
+    }
+
+   
+}

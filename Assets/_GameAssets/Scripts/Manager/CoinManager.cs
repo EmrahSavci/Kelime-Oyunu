@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System;
 
 public class CoinManager : MonoBehaviour
 {
@@ -7,7 +8,7 @@ public class CoinManager : MonoBehaviour
 
     private const string GoldKey = "GOLD";
     private int gold;
-
+    [SerializeField] private TMP_Text goldText;
     private void Awake()
     {
         if (Instance != null)
@@ -19,7 +20,8 @@ public class CoinManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
-        gold = PlayerPrefs.GetInt(GoldKey, 0);
+        gold = PlayerPrefs.GetInt(GoldKey, 1000);
+        RefreshGoldUI();
     }
 
     public int GetGold()
@@ -30,6 +32,7 @@ public class CoinManager : MonoBehaviour
     public void AddGold(int amount)
     {
         gold += amount;
+        RefreshGoldUI();
         Save();
     }
 
@@ -39,11 +42,12 @@ public class CoinManager : MonoBehaviour
             return false;
 
         gold -= amount;
+        RefreshGoldUI();
         Save();
         return true;
     }
 
-    public void RefreshGoldUI(TMP_Text goldText)
+    public void RefreshGoldUI()
     {
         if (goldText != null)
             goldText.text = gold.ToString();

@@ -11,8 +11,8 @@ public class QuestionView : MonoBehaviour
     [SerializeField] private TMP_Text questionText;
     [SerializeField] private Transform answerSlotParent;
     [SerializeField] private AnswerSlot answerSlotPrefab;
-
-    private AnswerSlot[] slots;
+    [SerializeField] private Sprite selectedBg;
+    public AnswerSlot[] slots;
 
     public void CreateQuestion(int number, string question, int answerLength)
     {
@@ -29,15 +29,15 @@ public class QuestionView : MonoBehaviour
             slot.SetLetter("");
             slots[i] = slot;
         }
+        //if(number==1)
+        //    ShowBg();
     }
 
-    private void ClearOldSlots()
-    {
-        for (int i = answerSlotParent.childCount - 1; i >= 0; i--)
-        {
-            Destroy(answerSlotParent.GetChild(i).gameObject);
-        }
-    }
+    //public void ShowBg()
+    //{
+    //    if (selectedBg != null) 
+    //        selectedBg.SetActive(true);
+    //}
 
     public void SetSlotLetter(int index, string letter)
     {
@@ -48,6 +48,7 @@ public class QuestionView : MonoBehaviour
     public void ClearSlot(int index)
     {
         if (index < 0 || index >= slots.Length) return;
+        slots[index].isHaveLetter = false;
         slots[index].SetLetter("");
     }
 
@@ -55,7 +56,9 @@ public class QuestionView : MonoBehaviour
     {
         foreach (AnswerSlot slot in slots)
         {
+            slot.isHaveLetter = false;
             slot.SetLetter("");
+            
         }
     }
 
@@ -72,16 +75,14 @@ public class QuestionView : MonoBehaviour
 
     public async Task PlayCorrectAnimation()
     {
-        foreach (AnswerSlot slot in slots)
-        {
-            slot.PlaySparkEffect();
-        }
-       
+        
+       SoundManager.Instance.PlaySuccess();
         StartCoroutine(ScaleRoutine(1.15f));
     }
 
     public void PlayWrongAnimation()
     {
+        SoundManager.Instance.PlayError();
         StartCoroutine(ShakeRoutine());
     }
 
@@ -90,6 +91,7 @@ public class QuestionView : MonoBehaviour
         foreach (AnswerSlot slot in slots)
         {
             slot.ScaleAnimation(1.2f);
+            slot.PlaySparkEffect();
             yield return new WaitForSeconds(0.1f);
         }
 
@@ -100,8 +102,14 @@ public class QuestionView : MonoBehaviour
         // transform.localScale = Vector3.one;
         foreach (AnswerSlot slot in slots)
         {
+            slot.StopSparkEffect();
             slot.ScaleAnimation(1f);
             yield return new WaitForSeconds(0.1f);
+        }
+       // selectedBg.gameObject.SetActive(false);
+       for (int i = 0;i < slots.Length;i++)
+        {
+            slots[i].GetComponent<Image>().sprite = selectedBg;
         }
     }
 

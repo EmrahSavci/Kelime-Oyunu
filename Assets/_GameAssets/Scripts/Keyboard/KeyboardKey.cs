@@ -21,5 +21,6 @@ public class KeyboardKey : MonoBehaviour
     private void PressKey()
     {
         GameManager.Instance.OnKeyboardLetterPressed(letter);
+        SoundManager.Instance.PlayKeyClick();
     }
 }

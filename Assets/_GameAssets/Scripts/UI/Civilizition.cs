@@ -1,0 +1,47 @@
+using TMPro;
+using Unity.VisualScripting;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class Civilizition : MonoBehaviour
+{
+    public CivilizationType civilizationType;
+    [Header("Referances")]
+    
+    [SerializeField] private Sprite openCivilization;
+    [SerializeField] private Sprite closeCivilization;
+    [SerializeField] private TextMeshProUGUI civilizationNameText;
+    [SerializeField] private GameObject lockIcon;
+    [SerializeField] private GameObject completedIcon;
+    [SerializeField] private Button button;
+    [Header("Civilization Info")]
+    [SerializeField] private TextMeshProUGUI levelText; 
+
+    public int civilizationIndex=10;
+    public int civilizationLevel=0;
+    void Start()
+    {
+        civilizationNameText.text = civilizationType.ToString();
+        button.onClick.AddListener(OnCivilizationClicked);
+    }
+
+    public void SetCivilizationInfo(int level, bool isUnlocked)
+    {
+        civilizationLevel = level;
+        civilizationIndex = civilizationType.GetHashCode();
+        levelText.text ="Seviye "+level.ToString();
+        lockIcon.SetActive(!isUnlocked);
+        if(level>10)
+            completedIcon.SetActive(true);
+    }
+    public void OnCivilizationClicked()
+    {
+        if (lockIcon.activeSelf)
+        {
+            Debug.Log("This civilization is locked.");
+            return;
+        }
+        // GameManager.Instance.StartLevel(civilizationIndex,civilizationLevel-1);
+        CivilizationLevelSelect.Instance.GetCivilizationData(civilizationType.ToString(), civilizationLevel, civilizationIndex);
+    }
+}

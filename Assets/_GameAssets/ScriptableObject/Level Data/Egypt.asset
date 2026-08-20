@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Egypt
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: 14526114abecc2f499bd4fee8333dc2b, type: 2}
+  - {fileID: 11400000, guid: 00c62a41b64eebc46ba18211cb4cb298, type: 2}
+  - {fileID: 11400000, guid: cd8ffbe6d27c9ba4183dd023ecd80170, type: 2}
+  - {fileID: 11400000, guid: 1512b0c276c6d8549b209c715ddb5549, type: 2}
+  - {fileID: 11400000, guid: 109501bde42aaef44aeb6ed61fcecddb, type: 2}
+  - {fileID: 11400000, guid: b759e3553eeeb8949bab72f8bb30c64e, type: 2}
+  - {fileID: 11400000, guid: 922d993d0cffc2b488edbf498aff3d22, type: 2}
+  - {fileID: 11400000, guid: c86dd0c5ad6ff9d419461d006cdf7abd, type: 2}
+  CivilizationName: Egypt
+  civilization: 0
+  backgroundSprite: {fileID: 21300000, guid: 51a9d82f9d981b746846708bd26e2c3f, type: 3}
+  ambienceSound: {fileID: 8300000, guid: 9b980ffcf5c7b4bfc8d1bdb5cc674222, type: 3}

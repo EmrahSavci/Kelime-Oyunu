@@ -13,32 +13,26 @@ MonoBehaviour:
   m_Name: Level 1
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 1
-  civilization: 0
   secretPhrase: "\u0130MHOTEP"
-  completionInfo: "\u0130MHOTEP MEDEN\u0130YET\u0130"
+  completionInfo: "<b>\u0130MHOTEP</b>, Eski M\u0131s\u0131r\u2019\u0131n \xFCnl\xFC
+    mimar ve bilginlerinden biridir. Basamakl\u0131 piramidin yap\u0131m\u0131nda
+    \xF6nemli rol oynam\u0131\u015F, bilim ve mimari alan\u0131ndaki ba\u015Far\u0131lar\u0131yla
+    tan\u0131nm\u0131\u015Ft\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: 29b0a84a2b2ffaf4baa82cfd276ba3b9, type: 3}
   questions:
-  - question: "M\u0131s\u0131r\u0131n ba\u015Fkenti neresidir"
-    answer: "KAH\u0130RE"
-    secretRevealIndices: 
-  - question: "Nil Nehri'nin akt\u0131\u011F\u0131 \xFClke"
-    answer: MISIR
-    secretRevealIndices: 01000000
-  - question: "Firavunlar\u0131n y\xF6netim bi\xE7imi"
-    answer: KRALLIK
-    secretRevealIndices: 02000000
-  - question: "M\u0131s\u0131r'da g\xFCne\u015F tanr\u0131s\u0131"
-    answer: RA
+  - question: "Kan pompalayan organ\u0131m\u0131z?"
+    answer: KALP
     secretRevealIndices: 03000000
-  - question: "\xD6l\xFCleri korudu\u011Funa inan\u0131lan tanr\u0131"
-    answer: "ANUB\u0130S"
-    secretRevealIndices: 04000000
-  - question: "Piramitlerin yap\u0131ld\u0131\u011F\u0131 ta\u015F"
-    answer: "K\u0130RE\xC7"
-    secretRevealIndices: 05000000
-  - question: "Hiyeroglif yaz\u0131s\u0131n\u0131n kullan\u0131ld\u0131\u011F\u0131
-      yer"
-    answer: TAPINAK
-    secretRevealIndices: 06000000
+  - question: "Bir spor t\xFCr\xFC"
+    answer: FUTBOL
+    secretRevealIndices: 0200000004000000
+  - question: "M\u0131s\u0131rdaki dev yap\u0131lara verilen ad"
+    answer: "P\u0130RAM\u0130T"
+    secretRevealIndices: 01000000
+  - question: "U\xE7amayan ama y\xFCzebilen bir ku\u015F"
+    answer: PENGUEN
+    secretRevealIndices: 
+  - question: "I\u015F\u0131k kayna\u011F\u0131muz"
+    answer: "G\xDCNE\u015E"
+    secretRevealIndices: 03000000
   goldReward: 50
-  backgroundSprite: {fileID: 21300000, guid: 2a4dcaac0d2c1344193befb0fec81782, type: 3}
-  ambienceSound: {fileID: 8300000, guid: e299e89dfffa843e3a07594d48f2159b, type: 3}

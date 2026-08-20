@@ -3,29 +3,35 @@ using System.Globalization;
 using UnityEngine;
 using TMPro;
 using System.Collections.Generic;
+using Cysharp.Threading.Tasks;
 
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
     [Header("Level")]
+    [SerializeField] private GameObject GameArea;
+    [SerializeField] private List<LevelDataPool> levelDataPool;
     [SerializeField] private LevelData currentLevel;
 
     [Header("UI")]
     [SerializeField] private TMP_Text levelText;
-    [SerializeField] private TMP_Text goldText;
+    [SerializeField] private TMP_Text civilizationNameText;
     [SerializeField] private Transform questionViewParent;
     [SerializeField] private QuestionView questionView;
     [SerializeField] private List<QuestionView> currentQuestionViewList;
     [SerializeField] private SecretPhraseView secretPhraseView;
-    [SerializeField] private GameObject levelCompletePanel;
+    public List<SecretSlot> secretSlots;
+    [SerializeField] private LevelCompletePanel levelCompletePanel;
     [SerializeField] private TMP_Text completionInfoText;
-
+    [SerializeField] private AutoQuestionScroll autoQuestionScroll;
     [Header("Effects")]
     [SerializeField] private ParticleSystem correctAnswerEffect;
 
+    public int CivilizationIndex = 0;
+    public int CivilizationLevelIndex = 0;
     public int currentQuestionIndex;
     private string currentInput = "";
-    private bool inputLocked;
+    public bool inputLocked;
 
     private readonly CultureInfo trCulture = new CultureInfo("tr-TR");
 
@@ -42,23 +48,31 @@ public class GameManager : MonoBehaviour
     }
     private void Start()
     {
-        StartLevel(currentLevel);
+        
+        
     }
 
-    public void StartLevel(LevelData level)
+    public void StartLevel(int _civilizationIndex,int _civilizationLevelIndex)
     {
-        currentLevel = level;
+        CivilizationIndex = _civilizationIndex;
+        CivilizationLevelIndex= _civilizationLevelIndex;
+        currentLevel = levelDataPool[CivilizationIndex].datas[CivilizationLevelIndex];
         currentQuestionIndex = 0;
         currentInput = "";
         inputLocked = false;
 
-        levelText.text = "SEVİYE " + level.levelNumber;
+        levelText.text = "LEVEL " + currentLevel.levelNumber;
+        civilizationNameText.text=levelDataPool[CivilizationIndex].CivilizationName;
         //levelCompletePanel.SetActive(false);
 
-       // CoinManager.Instance.RefreshGoldUI(goldText);
 
-        secretPhraseView.CreateSecretPhrase(level.secretPhrase);
+       secretSlots.Clear();
+
+        secretPhraseView.CreateSecretPhrase(currentLevel.secretPhrase);
         LoadCurrentQuestion();
+        GameArea.gameObject.SetActive(true);
+
+        
     }
     //Soru panellerini oluşturur ve gösterir
     private void LoadCurrentQuestion()
@@ -72,6 +86,7 @@ public class GameManager : MonoBehaviour
         {
             Destroy(child.gameObject);
         }
+        autoQuestionScroll.questionItems.Clear();
         currentQuestionViewList.Clear();
         for (int i = 0; i < currentLevel.questions.Length; i++)
         {
@@ -85,22 +100,33 @@ public class GameManager : MonoBehaviour
                 question.question,
                 question.answer.Length
             );
+            autoQuestionScroll.questionItems.Add(_questionView.GetComponent<RectTransform>());
+            
         }
         
     }
-
+   public void NextQuestion()
+    {
+        StartLevel(CivilizationIndex, CivilizationLevelIndex);
+    }
     public void OnKeyboardLetterPressed(string letter)
     {
         if (inputLocked) return;
 
+        Vibration.VibratePop();
         QuestionData question = currentLevel.questions[currentQuestionIndex];
 
         if (currentInput.Length >= question.answer.Length)
+        {
+            CheckAnswer();
             return;
-
-        currentInput += NormalizeText(letter);
+        }
+            
+        if (!currentQuestionViewList[currentQuestionIndex].slots[currentInput.Length].isHaveLetter)
+            currentInput += NormalizeText(letter);
+        
         currentQuestionViewList[currentQuestionIndex].SetSlotLetter(currentInput.Length - 1, letter);
-
+        
         if (currentInput.Length == question.answer.Length)
         {
             CheckAnswer();
@@ -119,6 +145,7 @@ public class GameManager : MonoBehaviour
 
     private void CheckAnswer()
     {
+        
         QuestionData question = currentLevel.questions[currentQuestionIndex];
 
         string normalizedInput = NormalizeText(currentInput);
@@ -126,33 +153,68 @@ public class GameManager : MonoBehaviour
 
         if (normalizedInput == normalizedAnswer)
         {
-            StartCoroutine(CorrectAnswerRoutine(question));
+            CorrectAnswerRoutine(question);
         }
         else
         {
             StartCoroutine(WrongAnswerRoutine());
+            Vibration.VibratePeek();
         }
     }
 
-    private IEnumerator CorrectAnswerRoutine(QuestionData question)
+    private async void CorrectAnswerRoutine(QuestionData question)
     {
-        
-        currentInput="";
-        currentQuestionViewList[currentQuestionIndex].PlayCorrectAnimation();
+        inputLocked = true;
+        currentInput ="";
+       await currentQuestionViewList[currentQuestionIndex].PlayCorrectAnimation();
 
         if (correctAnswerEffect != null)
             correctAnswerEffect.Play();
 
-        secretPhraseView.RevealLetters(question.secretRevealIndices);
+        for (int i = 0; i < question.secretRevealIndices.Length;)
+        {
+            SecretKeyAnimation.Instance.SpawnSecretLetterBox(
+    question.answer[question.secretRevealIndices[i]].ToString(),
+    currentQuestionViewList[currentQuestionIndex].slots[question.secretRevealIndices[i]].RectTransform,
+    GetSecretBoxIndex(question.answer[question.secretRevealIndices[i]].ToString()),
+    () =>
+    {
+        secretSlots[GetSecretBoxIndex(question.answer[question.secretRevealIndices[i]].ToString())].Reveal();
+        i++;
+    });
+            await UniTask.Delay(1000);
+        }
+        
 
-        yield return new WaitForSeconds(0.7f);
+        //secretPhraseView.RevealLetters(question.secretRevealIndices);
 
+        await UniTask.Delay(700);
+        inputLocked = false;
         currentQuestionIndex++;
         if (currentQuestionIndex >= currentLevel.questions.Length)
             inputLocked = true;
-        // LoadCurrentQuestion();
-    }
+        //else
+        //    currentQuestionViewList[currentQuestionIndex].ShowBg();
 
+        autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
+        
+        if(currentQuestionIndex >= currentLevel.questions.Length)
+            CompleteLevel();
+        
+            
+    }
+    int GetSecretBoxIndex(string letter)
+    {
+        for(int i=0;i<currentLevel.secretPhrase.Length;i++)
+        {
+            if(currentLevel.secretPhrase[i].ToString().ToUpper(trCulture) == letter.ToUpper(trCulture) && secretSlots[i].IsRevealed==false)
+            {
+                return i;
+                
+            }
+        }
+        return 0;
+    }
     private IEnumerator WrongAnswerRoutine()
     {
         inputLocked = true;
@@ -171,15 +233,21 @@ public class GameManager : MonoBehaviour
     {
         inputLocked = true;
 
-        CoinManager.Instance.AddGold(currentLevel.goldReward);
-        CoinManager.Instance.RefreshGoldUI(goldText);
+        // CoinManager.Instance.AddGold(currentLevel.goldReward);
 
-        levelCompletePanel.SetActive(true);
+        levelCompletePanel.Init(currentLevel.goldReward, currentLevel.secretPhrase, currentLevel.completionInfo,currentLevel.secretPhrasePicture);
+        levelCompletePanel.gameObject.SetActive(true);
 
-        if (completionInfoText != null)
-            completionInfoText.text = currentLevel.completionInfo;
 
-        LevelProgressManager.Instance.CompleteLevel(currentLevel.levelNumber);
+        CivilizationLevelIndex++;
+        if(CivilizationLevelIndex<levelDataPool[CivilizationIndex].datas.Count)
+        {
+            LevelProgressManager.Instance.CompleteLevel(currentLevel.levelNumber, levelDataPool[CivilizationIndex].civilization.ToString());
+        }
+       else
+        {
+            Debug.Log("Tüm seviyeler tamamlandı.");
+        }
     }
 
     public QuestionData GetCurrentQuestion()
@@ -189,11 +257,37 @@ public class GameManager : MonoBehaviour
 
     public void ForceSetInput(string answer)
     {
+        if (inputLocked) return;
         currentInput = NormalizeText(answer);
         currentQuestionViewList[currentQuestionIndex].FillAnswer(answer);
         CheckAnswer();
     }
-
+    public void AddRandomLetter()
+    {
+        if (inputLocked) return;
+        Vibration.VibratePop();
+        QuestionData question = currentLevel.questions[currentQuestionIndex];
+        if (currentInput.Length >= question.answer.Length)
+            return;
+        List<int> emptyIndices = new List<int>();
+        for (int i = 0; i < question.answer.Length; i++)
+        {
+            if (i >= currentInput.Length || string.IsNullOrEmpty(currentInput[i].ToString()))
+            {
+                emptyIndices.Add(i);
+            }
+        }
+        if (emptyIndices.Count == 0)
+            return;
+        int randomIndex = emptyIndices[Random.Range(0, emptyIndices.Count)];
+        string letterToAdd = question.answer[currentInput.Length].ToString();
+        currentInput += NormalizeText(letterToAdd);
+        currentQuestionViewList[currentQuestionIndex].SetSlotLetter(currentInput.Length-1, letterToAdd);
+        if (currentInput.Length == question.answer.Length)
+        {
+            CheckAnswer();
+        }
+    }
     public string NormalizeText(string value)
     {
         return value

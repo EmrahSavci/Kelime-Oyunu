@@ -17,5 +17,6 @@ public class BackspaceButton : MonoBehaviour
     private void OnClick()
     {
         GameManager.Instance.OnBackspacePressed();
+        SoundManager.Instance.PlayKeyClick();
     }
 }

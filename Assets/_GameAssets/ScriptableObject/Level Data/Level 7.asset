@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 7
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 7
+  secretPhrase: TUTANKHAMUN
+  completionInfo: "<b>TUTANKHAMUN</b>, Eski M\u0131s\u0131r\u2019\u0131n gen\xE7
+    ya\u015Fta tahta \xE7\u0131kan firavunlar\u0131ndan biridir. Mezar\u0131 neredeyse
+    bozulmadan bulundu\u011Fu i\xE7in \xE7ok \xFCnl\xFC olmu\u015Ftur. Alt\u0131n
+    maskesi, M\u0131s\u0131r tarihinin en bilinen eserlerinden biridir."
+  secretPhrasePicture: {fileID: 21300000, guid: 51c836b6b92777d4fa1daf1b9d63317e, type: 3}
+  questions:
+  - question: "R\xFCzg\xE2rda u\xE7urulan oyuncak"
+    answer: "U\xE7urtma"
+    secretRevealIndices: 0000000004000000
+  - question: "S\u0131n\u0131fta \xFCzerine yaz\u0131 yaz\u0131lan y\xFCzey"
+    answer: Tahta
+    secretRevealIndices: 03000000
+  - question: "Ye\u015Fil ya da sar\u0131 olabilen tatl\u0131 meyve"
+    answer: Armut
+    secretRevealIndices: 00000000
+  - question: "Koku almam\u0131z\u0131 sa\u011Flayan organ"
+    answer: Burun
+    secretRevealIndices: 04000000
+  - question: "Z\u0131playan ve v\u0131raklayan hayvan"
+    answer: "Kurba\u011Fa"
+    secretRevealIndices: 00000000
+  - question: Yazdan sonra gelen mevsim
+    answer: Sonbahar
+    secretRevealIndices: 05000000
+  - question: "\xDCzerine oturulan uzun mobilya"
+    answer: Kanepe
+    secretRevealIndices: 02000000
+  - question: "Ya\u011Fmurdan sonra olu\u015Fan \u0131slak toprak"
+    answer: "\xC7amur"
+    secretRevealIndices: 02000000
+  - question: "Gece dinlenmek i\xE7in yap\u0131lan \u015Fey"
+    answer: Uyku
+    secretRevealIndices: 03000000
+  - question: "Y\u0131l\u0131n d\xF6rd\xFCnc\xFC ay\u0131"
+    answer: Nisan
+    secretRevealIndices: 00000000
+  goldReward: 50

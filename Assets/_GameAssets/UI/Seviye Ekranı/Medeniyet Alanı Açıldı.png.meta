@@ -116,12 +116,12 @@ TextureImporter:
       name: "Medeniyet Alan\u0131 A\xE7\u0131ld\u0131_0"
       rect:
         serializedVersion: 2
-        x: 108
-        y: 41
-        width: 321
-        height: 430
+        x: 428
+        y: 175
+        width: 1255
+        height: 1702
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

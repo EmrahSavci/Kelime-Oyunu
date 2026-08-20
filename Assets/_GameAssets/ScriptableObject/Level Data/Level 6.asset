@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 6
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  secretPhrase: "NEFERT\u0130T\u0130"
+  completionInfo: "<b>NEFERT\u0130T\u0130</b>, Eski M\u0131s\u0131r\u2019\u0131n
+    en \xFCnl\xFC krali\xE7elerinden biridir. G\xFCzelli\u011Fi, g\xFC\xE7l\xFC duru\u015Fu
+    ve kraliyet ailesindeki \xF6nemli yeriyle tan\u0131nm\u0131\u015Ft\u0131r. M\u0131s\u0131r
+    sanat\u0131nda ve tarihinde unutulmaz bir isim olarak kabul edilir."
+  secretPhrasePicture: {fileID: 21300000, guid: 08b321ee28eba804b8114a98f49a678d, type: 3}
+  questions:
+  - question: "Resim yapma i\u015Fi"
+    answer: "\xC7izim"
+    secretRevealIndices: 01000000
+  - question: "\xDCzerinde ya\u015Fad\u0131\u011F\u0131m\u0131z gezegen"
+    answer: "D\xFCnya"
+    secretRevealIndices: 02000000
+  - question: "Gece kullan\u0131lan \u0131\u015F\u0131k arac\u0131"
+    answer: Fener
+    secretRevealIndices: 01000000
+  - question: "Telli bir m\xFCzik aleti"
+    answer: Gitar
+    secretRevealIndices: 04000000
+  - question: "\u0130\xE7ecekleri s\u0131cak tutan kap"
+    answer: Termos
+    secretRevealIndices: 00000000
+  - question: "Yemek pi\u015Firilen mutfak e\u015Fyas\u0131"
+    answer: Tencere
+    secretRevealIndices: 04000000
+  - question: "Say\u0131larla ilgili okul dersi"
+    answer: Matematik
+    secretRevealIndices: 07000000
+  - question: "Di\u015F temizlemek i\xE7in kullan\u0131lan ara\xE7"
+    answer: "F\u0131r\xE7a"
+    secretRevealIndices: 00000000
+  - question: "Say\u0131larla ilgili okul dersi"
+    answer: Matematik
+    secretRevealIndices: 07000000
+  - question: "Yemek yerken kullan\u0131lan sivri u\xE7lu ara\xE7"
+    answer: "\xC7atal"
+    secretRevealIndices: 02000000
+  goldReward: 50

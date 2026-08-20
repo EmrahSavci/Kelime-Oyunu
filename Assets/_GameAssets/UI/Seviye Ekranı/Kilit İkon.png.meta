@@ -116,12 +116,12 @@ TextureImporter:
       name: "Kilit \u0130kon_0"
       rect:
         serializedVersion: 2
-        x: 33
-        y: 19
-        width: 189
-        height: 190
+        x: 189
+        y: 191
+        width: 646
+        height: 646
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

@@ -32,6 +32,7 @@ public class SecretPhraseView : MonoBehaviour
             }
 
             slots[i] = slot;
+            GameManager.Instance.secretSlots.Add(slot);
         }
     }
 
@@ -43,6 +44,7 @@ public class SecretPhraseView : MonoBehaviour
         {
             if (index < 0 || index >= slots.Length) continue;
 
+            
             slots[index].Reveal();
         }
     }

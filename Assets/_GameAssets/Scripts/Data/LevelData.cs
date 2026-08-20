@@ -6,21 +6,19 @@ using UnityEngine;
 public class LevelData : ScriptableObject
 {
     public int levelNumber;
-    public CivilizationType civilization;
+    
 
-    [Header("Gizli Cümle / Ana Bulmaca")]
+    [Header("Gizli Cümle / Ana Bulmaca")] 
     public string secretPhrase;
-
+    
     [TextArea]
     public string completionInfo;
-
+    public Sprite secretPhrasePicture;
     [Header("Sorular")]
     public QuestionData[] questions;
 
     [Header("Ödül")]
     public int goldReward = 50;
 
-    [Header("Tema")]
-    public Sprite backgroundSprite;
-    public AudioClip ambienceSound;
+    
 }

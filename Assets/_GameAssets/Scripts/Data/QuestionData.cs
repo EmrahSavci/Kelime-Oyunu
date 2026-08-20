@@ -8,7 +8,7 @@ public class QuestionData
     public string question;
 
     public string answer;
-
+    
     [Header("Gizli cümlede açılacak indexler")]
     public int[] secretRevealIndices;
 }
