@@ -4,10 +4,10 @@ using System;
 
 public class CoinManager : MonoBehaviour
 {
-    public static CoinManager Instance { get; private set; }
+    public static CoinManager Instance;
 
     private const string GoldKey = "GOLD";
-    private int gold;
+    public int gold;
     [SerializeField] private TMP_Text goldText;
     private void Awake()
     {

@@ -17,7 +17,7 @@ MonoBehaviour:
   completionInfo: "<b>KEOPS</b>, Eski M\u0131s\u0131r\u2019\u0131n \xF6nemli firavunlar\u0131ndan
     biridir. Gize\u2019deki B\xFCy\xFCk Piramit onun ad\u0131na yap\u0131lm\u0131\u015Ft\u0131r
     ve M\u0131s\u0131r\u2019\u0131n en \xFCnl\xFC yap\u0131lar\u0131ndan biridir."
-  secretPhrasePicture: {fileID: 21300000, guid: b0092c3d126db1449b5fc202ff389558, type: 3}
+  secretPhrasePicture: {fileID: 21300000, guid: 318063e49be70e74cb23c23d677c007f, type: 3}
   questions:
   - question: "Y\xF6n bulmaya yarayan ara\xE7"
     answer: pusula

@@ -18,7 +18,7 @@ MonoBehaviour:
     ya\u015Fta tahta \xE7\u0131kan firavunlar\u0131ndan biridir. Mezar\u0131 neredeyse
     bozulmadan bulundu\u011Fu i\xE7in \xE7ok \xFCnl\xFC olmu\u015Ftur. Alt\u0131n
     maskesi, M\u0131s\u0131r tarihinin en bilinen eserlerinden biridir."
-  secretPhrasePicture: {fileID: 21300000, guid: 51c836b6b92777d4fa1daf1b9d63317e, type: 3}
+  secretPhrasePicture: {fileID: 21300000, guid: 3c8f9cb9b2aa3884fab4f4f911153309, type: 3}
   questions:
   - question: "R\xFCzg\xE2rda u\xE7urulan oyuncak"
     answer: "U\xE7urtma"

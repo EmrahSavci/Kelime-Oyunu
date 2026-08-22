@@ -4,8 +4,8 @@ using TMPro;
 public class HintManager : MonoBehaviour
 {
     [Header("Costs")]
-    [SerializeField] private int revealLetterCost = 20;
-    [SerializeField] private int showAnswerCost = 60;
+    [SerializeField] private int revealLetterCost = 1;
+    [SerializeField] private int showAnswerCost = 1;
     [SerializeField] private TextMeshProUGUI revealLetterCostText;
     [SerializeField] private TextMeshProUGUI showAnswerCostText;
     [Header("References")]

@@ -17,7 +17,7 @@ MonoBehaviour:
   completionInfo: "<b>SAKKARA</b>, Eski M\u0131s\u0131r\u2019\u0131n \xF6nemli mezarl\u0131k
     alanlar\u0131ndan biridir. En \xFCnl\xFC yap\u0131s\u0131, tarihin ilk b\xFCy\xFCk
     ta\u015F yap\u0131lar\u0131ndan say\u0131lan Basamakl\u0131 Piramit\u2019tir."
-  secretPhrasePicture: {fileID: 21300000, guid: fd1b966e8cacb1246aeb74b5fc52122a, type: 3}
+  secretPhrasePicture: {fileID: 21300000, guid: 273e0a00c84a5f3408b179ea982b7e2c, type: 3}
   questions:
   - question: "Yiyeceklerin v\xFCcudumuza verdi\u011Fi enerji birimi"
     answer: kalori

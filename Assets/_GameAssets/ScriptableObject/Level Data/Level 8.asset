@@ -18,7 +18,7 @@ MonoBehaviour:
     b\xF6cek sembol\xFCd\xFCr. Yeniden do\u011Fu\u015Fu, ya\u015Fam\u0131 ve g\xFCne\u015Fin
     hareketini temsil etti\u011Fine inan\u0131l\u0131rd\u0131. Bu y\xFCzden tak\u0131larda,
     m\xFCh\xFCrlerde ve mezar e\u015Fyalar\u0131nda s\u0131k\xE7a kullan\u0131lm\u0131\u015Ft\u0131r."
-  secretPhrasePicture: {fileID: 21300000, guid: 9753af033271e0945b9a3a702fcc0169, type: 3}
+  secretPhrasePicture: {fileID: 21300000, guid: 2d4f70986495bff49ab403cdbfb5f2ef, type: 3}
   questions:
   - question: "Bir elementin en k\xFC\xE7\xFCk yap\u0131 birimi"
     answer: Atom

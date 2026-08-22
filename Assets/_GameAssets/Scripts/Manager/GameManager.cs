@@ -71,7 +71,7 @@ public class GameManager : MonoBehaviour
         secretPhraseView.CreateSecretPhrase(currentLevel.secretPhrase);
         LoadCurrentQuestion();
         GameArea.gameObject.SetActive(true);
-
+        TopPanel.Instance.OnGameInInfoPanel?.Invoke(true);
         
     }
     //Soru panellerini oluşturur ve gösterir
@@ -219,8 +219,9 @@ public class GameManager : MonoBehaviour
     {
         inputLocked = true;
 
+        
         currentQuestionViewList[currentQuestionIndex].PlayWrongAnimation();
-
+        SoundManager.Instance.PlayError();
         yield return new WaitForSeconds(0.4f);
 
         currentInput = "";

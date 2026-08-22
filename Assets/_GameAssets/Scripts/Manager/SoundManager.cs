@@ -7,12 +7,14 @@ public class SoundManager : MonoBehaviour
 
     [SerializeField] private AudioSource musicSource;
     [SerializeField] private AudioSource sounds;
+    [SerializeField] private AudioSource keyClicksounds;
     [SerializeField] private AudioClip keyClickSource;
     [SerializeField] private AudioClip errorSource;
     [SerializeField] private AudioClip successSource;
     [SerializeField] private AudioClip secretSlotSource;
     [SerializeField] private AudioClip completeSource;
     [SerializeField] private AudioClip buttonClickSound;
+   
     [SerializeField] private AudioClip coinEarnSound;
     [SerializeField] private AudioClip coinSpendSound;
 
@@ -52,9 +54,14 @@ public class SoundManager : MonoBehaviour
         if (soundEnable)
         {
             sounds.mute = true;
+            keyClicksounds.mute = true;
         }
         else
+        {
+            keyClicksounds.mute = false;
             sounds.mute = false;
+        }
+            
     }
     public void GetMusicValue()
     {
@@ -95,8 +102,8 @@ public class SoundManager : MonoBehaviour
     }
     public void PlayKeyClick()
     {
-        sounds.clip = keyClickSource;
-        sounds.Play();
+        keyClicksounds.clip = keyClickSource;
+        keyClicksounds.Play();
         
     }
     public void PlayError()
@@ -129,6 +136,7 @@ public class SoundManager : MonoBehaviour
         sounds.clip = coinSpendSound;
         sounds.Play();
     }
+    
     public void PlayMusic()
     {
         

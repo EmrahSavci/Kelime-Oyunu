@@ -1,10 +1,11 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class SecretPhraseView : MonoBehaviour
 {
     [SerializeField] private Transform slotParent;
     [SerializeField] private SecretSlot secretSlotPrefab;
-
+    [SerializeField] private HorizontalLayoutGroup horizontalLayout;
     private string secretPhrase;
     private SecretSlot[] slots;
 
@@ -15,7 +16,10 @@ public class SecretPhraseView : MonoBehaviour
         ClearOldSlots();
 
         slots = new SecretSlot[secretPhrase.Length];
-
+        if(slots.Length >8)
+        {
+            horizontalLayout.childControlWidth = true;
+        }
         for (int i = 0; i < secretPhrase.Length; i++)
         {
             SecretSlot slot = Instantiate(secretSlotPrefab, slotParent);

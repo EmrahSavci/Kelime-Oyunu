@@ -1,5 +1,6 @@
 using System;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class TopPanel : MonoBehaviour
@@ -8,15 +9,20 @@ public class TopPanel : MonoBehaviour
 
     public GameObject civilizationInfoArea;
     public TextMeshProUGUI civilizationInfoText;
+    public TextMeshProUGUI gameInLevelText;
+    public TextMeshProUGUI gameInCivilizationName;
 
     public Action<bool, string> OnInfoPanel;
+    public Action<bool> OnGameInInfoPanel;
     private void OnEnable()
     {
         OnInfoPanel += ShowCivilizationArea;
+        OnGameInInfoPanel += ShowGameInInfo;
     }
     private void OnDisable()
     {
         OnInfoPanel -= ShowCivilizationArea;
+        OnGameInInfoPanel += ShowGameInInfo;
     }
     private void Awake()
     {
@@ -25,6 +31,18 @@ public class TopPanel : MonoBehaviour
     public void ShowCivilizationArea(bool enable,string infoText)
     {
         civilizationInfoArea.SetActive(enable);
+        civilizationInfoText.gameObject.SetActive(enable);
         civilizationInfoText.text = infoText;
+        gameInCivilizationName.gameObject.SetActive(false);
+        gameInLevelText.gameObject.SetActive(false);
+    }
+    public void ShowGameInInfo(bool enable)
+    {
+        civilizationInfoArea.SetActive(enable);
+
+
+        civilizationInfoText.gameObject.SetActive(!enable);
+        gameInCivilizationName.gameObject.SetActive(enable);
+        gameInLevelText.gameObject.SetActive(enable);
     }
 }

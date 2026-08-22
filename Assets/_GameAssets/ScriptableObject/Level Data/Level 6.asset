@@ -18,7 +18,7 @@ MonoBehaviour:
     en \xFCnl\xFC krali\xE7elerinden biridir. G\xFCzelli\u011Fi, g\xFC\xE7l\xFC duru\u015Fu
     ve kraliyet ailesindeki \xF6nemli yeriyle tan\u0131nm\u0131\u015Ft\u0131r. M\u0131s\u0131r
     sanat\u0131nda ve tarihinde unutulmaz bir isim olarak kabul edilir."
-  secretPhrasePicture: {fileID: 21300000, guid: 08b321ee28eba804b8114a98f49a678d, type: 3}
+  secretPhrasePicture: {fileID: 21300000, guid: 43ed5210e47453845929d39d46a95d7d, type: 3}
   questions:
   - question: "Resim yapma i\u015Fi"
     answer: "\xC7izim"

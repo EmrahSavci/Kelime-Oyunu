@@ -18,7 +18,7 @@ MonoBehaviour:
     mimar ve bilginlerinden biridir. Basamakl\u0131 piramidin yap\u0131m\u0131nda
     \xF6nemli rol oynam\u0131\u015F, bilim ve mimari alan\u0131ndaki ba\u015Far\u0131lar\u0131yla
     tan\u0131nm\u0131\u015Ft\u0131r."
-  secretPhrasePicture: {fileID: 21300000, guid: 29b0a84a2b2ffaf4baa82cfd276ba3b9, type: 3}
+  secretPhrasePicture: {fileID: 21300000, guid: 2be2a16d70b7c614a94dd70b273ad0b5, type: 3}
   questions:
   - question: "Kan pompalayan organ\u0131m\u0131z?"
     answer: KALP

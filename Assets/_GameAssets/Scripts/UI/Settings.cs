@@ -9,6 +9,7 @@ public class Settings : MonoBehaviour
     [SerializeField] private Button soundButton;
     [SerializeField] private Button musicButton;
     [SerializeField] private Button vibrationButton;
+    [SerializeField] private Button privacyButton;
 
     [Header("Button Texts")]
     [SerializeField] private TextMeshProUGUI soundButtonText;
@@ -16,6 +17,14 @@ public class Settings : MonoBehaviour
     [SerializeField] private TextMeshProUGUI vibrationButtonText;
     [SerializeField] private Color openTextColor;
     [SerializeField] private Color closeTextColor;
+
+    [SerializeField] private string url = "";
+    [SerializeField] private GameObject menuButton;
+
+    private void OnEnable()
+    {
+       
+    }
     void Start()
     {
         GetSoundValue();
@@ -25,7 +34,10 @@ public class Settings : MonoBehaviour
         soundButton.onClick.AddListener(SoundOff);
         musicButton.onClick.AddListener(MusicOff);
         vibrationButton.onClick.AddListener(VibrationOff);
+
+        privacyButton.onClick.AddListener(OpenPrivacyUrl);
     }
+    #region Settings Buttons
     #region SOUND
     void SoundOff()
     {
@@ -116,4 +128,9 @@ public class Settings : MonoBehaviour
         }
     }
     #endregion
+    #endregion
+    public void OpenPrivacyUrl()
+    {
+        Application.OpenURL(url);
+    }
 }
