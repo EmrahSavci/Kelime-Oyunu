@@ -8,17 +8,25 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioSource musicSource;
     [SerializeField] private AudioSource sounds;
     [SerializeField] private AudioSource keyClicksounds;
-    [SerializeField] private AudioClip keyClickSource;
-    [SerializeField] private AudioClip errorSource;
-    [SerializeField] private AudioClip successSource;
-    [SerializeField] private AudioClip secretSlotSource;
-    [SerializeField] private AudioClip completeSource;
-    [SerializeField] private AudioClip buttonClickSound;
+    
+
+    [SerializeField] private AudioSource errorSounds;
+    
+
+    [SerializeField] private AudioSource succesSounds;
+    
+
+    [SerializeField] private AudioSource secretSounds;
    
-    [SerializeField] private AudioClip coinEarnSound;
-    [SerializeField] private AudioClip coinSpendSound;
+    [SerializeField] private AudioSource completeSounds;
+   
 
+    [SerializeField] private AudioSource buttonSounds;
+    
+   
+   
 
+    [SerializeField] private AudioSource[] soundAudioSources;
     public bool soundEnable = true;
     public bool musicEnable = true;
     void Awake()
@@ -53,13 +61,13 @@ public class SoundManager : MonoBehaviour
         soundEnable = enable;
         if (soundEnable)
         {
-            sounds.mute = true;
-            keyClicksounds.mute = true;
+            for (int i = 0; i < soundAudioSources.Length; i++)
+                soundAudioSources[i].mute = true;
         }
         else
         {
-            keyClicksounds.mute = false;
-            sounds.mute = false;
+            for (int i = 0; i < soundAudioSources.Length; i++)
+                soundAudioSources[i].mute = false;
         }
             
     }
@@ -97,45 +105,39 @@ public class SoundManager : MonoBehaviour
     }
     public void PlayButtonClick()
     {
-        sounds.clip = buttonClickSound;
-        sounds.Play();
+       
+        buttonSounds.Play();
     }
     public void PlayKeyClick()
     {
-        keyClicksounds.clip = keyClickSource;
+        
         keyClicksounds.Play();
         
     }
     public void PlayError()
     {
-        sounds.clip=errorSource;
-        sounds.Play();
+        
+        errorSounds.Play();
     }
     public void PlaySuccess()
     {
-        sounds.clip=successSource;
-        sounds.Play();
+       
+
+        succesSounds.Play();
     }
     public void PlaySecretSlot()
     {
-        sounds.clip = secretSlotSource;
-        sounds.Play();
+      
+
+        secretSounds.Play();
     }
     public void PlayLevelComplete()
     {
-        sounds.clip=completeSource; 
-        sounds.Play();
+        
+
+        completeSounds.Play();
     }
-    public void PlayCoinEarn()
-    {
-        sounds.clip = coinEarnSound;
-        sounds.Play();
-    }
-    public void PlaCoinSpend()
-    {
-        sounds.clip = coinSpendSound;
-        sounds.Play();
-    }
+   
     
     public void PlayMusic()
     {

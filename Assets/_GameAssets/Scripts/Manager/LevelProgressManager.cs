@@ -34,7 +34,7 @@ public class LevelProgressManager : MonoBehaviour
     {
         int completedLevel = GetCompletedLevel(civilationName);
         int completedCivilization = GetCivilizationIndex();
-        if (levelNumber > completedLevel)
+        if (levelNumber >= completedLevel)
         {
             PlayerPrefs.SetInt(civilationName, (levelNumber+1));
             if (levelNumber >= 10 && completedCivilization < PlayerPrefs.GetInt(civilationName, 1))

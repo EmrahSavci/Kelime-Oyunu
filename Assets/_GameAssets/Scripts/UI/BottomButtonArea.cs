@@ -11,7 +11,7 @@ public class BottomButtonArea : MonoBehaviour
     [SerializeField] private Button homeButton;
     [SerializeField] private Button shopButton;
     [SerializeField] private Button mapButton;
-    [SerializeField] private Button buyCoinButton;
+    
     [SerializeField] private Button playButton;
     [Space(10)]
     [Header("Buttons Animation referance")]
@@ -27,7 +27,7 @@ public class BottomButtonArea : MonoBehaviour
         homeButton.onClick.AddListener(() => ClickButton(0));
         shopButton.onClick.AddListener(() => ClickButton(1));
         mapButton.onClick.AddListener(() => ClickButton(2));
-        buyCoinButton.onClick.AddListener(() => ClickButton(1));
+        
         playButton.onClick.AddListener(() => ClickButton(3));
     }
 

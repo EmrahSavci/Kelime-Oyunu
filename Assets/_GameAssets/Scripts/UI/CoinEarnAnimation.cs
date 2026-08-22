@@ -96,10 +96,11 @@ public class CoinEarnAnimation : MonoBehaviour
         GameObject[] spawnedCoins =
             new GameObject[coinSpawnCount];
 
-        Vector2 spawnLocalPosition =
-            RectToLocalPosition(
-                startPosition,
-                coinSpawnParent
+        // startPosition world konumunu doğrudan
+        // coinSpawnParent'ın local konumuna çeviriyoruz.
+        Vector3 spawnLocalPosition =
+            coinSpawnParent.InverseTransformPoint(
+                startPosition.position
             );
 
         for (int i = 0; i < coinSpawnCount; i++)
@@ -107,7 +108,8 @@ public class CoinEarnAnimation : MonoBehaviour
             GameObject coin =
                 Instantiate(
                     coinIcon,
-                    coinSpawnParent
+                    coinSpawnParent,
+                    false
                 );
 
             RectTransform coinRect =
@@ -115,7 +117,9 @@ public class CoinEarnAnimation : MonoBehaviour
 
             coin.SetActive(true);
 
-            coinRect.anchoredPosition =
+            // Coin tam olarak satın alınan ürünün
+            // gönderdiğimiz startPosition noktasında oluşur.
+            coinRect.localPosition =
                 spawnLocalPosition;
 
             coinRect.localScale =
@@ -124,7 +128,8 @@ public class CoinEarnAnimation : MonoBehaviour
             spawnedCoins[i] = coin;
 
             float angle =
-                i * Mathf.PI * 2f / coinSpawnCount;
+                i * Mathf.PI * 2f /
+                coinSpawnCount;
 
             Vector2 spreadDirection =
                 new Vector2(
@@ -132,12 +137,18 @@ public class CoinEarnAnimation : MonoBehaviour
                     Mathf.Sin(angle)
                 );
 
-            Vector2 spreadPosition =
-                spawnLocalPosition +
-                spreadDirection *
+            float randomRadius =
                 UnityEngine.Random.Range(
                     spreadRadius * 0.5f,
                     spreadRadius
+                );
+
+            Vector3 spreadPosition =
+                spawnLocalPosition +
+                new Vector3(
+                    spreadDirection.x * randomRadius,
+                    spreadDirection.y * randomRadius,
+                    0
                 );
 
             LeanTween.scale(
@@ -149,8 +160,8 @@ public class CoinEarnAnimation : MonoBehaviour
                     LeanTweenType.easeOutBack
                 );
 
-            LeanTween.move(
-                    coinRect,
+            LeanTween.moveLocal(
+                    coin,
                     spreadPosition,
                     spreadDuration
                 )
@@ -161,7 +172,6 @@ public class CoinEarnAnimation : MonoBehaviour
 
         return spawnedCoins;
     }
-
     private void MoveSingleCoinToTarget(
         GameObject coin)
     {
