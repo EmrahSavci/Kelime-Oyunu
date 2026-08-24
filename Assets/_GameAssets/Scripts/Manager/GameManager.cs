@@ -234,7 +234,7 @@ public class GameManager : MonoBehaviour
     {
         inputLocked = true;
 
-        // CoinManager.Instance.AddGold(currentLevel.goldReward);
+        InterstitialAdManager.Instance.ShowAd();
 
         levelCompletePanel.Init(currentLevel.goldReward, currentLevel.secretPhrase, currentLevel.completionInfo,currentLevel.secretPhrasePicture);
         levelCompletePanel.gameObject.SetActive(true);

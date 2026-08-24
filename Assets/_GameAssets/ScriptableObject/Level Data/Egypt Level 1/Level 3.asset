@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  secretPhrase: "P\u0130RAM\u0130T"
+  completionInfo: "<b>Piramitler</b>, Antik M\u0131s\u0131r'\u0131n en \xF6nemli
+    simgelerindendir. Firavunlar i\xE7in an\u0131t mezar olarak in\u015Fa edilmi\u015Flerdir.
+    M\u0131s\u0131r'daki Giza Piramitleri, binlerce y\u0131l \xF6nce yap\u0131lm\u0131\u015F
+    olmalar\u0131na ra\u011Fmen g\xFCn\xFCm\xFCzde h\xE2l\xE2 ayaktad\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: 4deb0c1134c149d479c037acd3e8a63a, type: 3}
+  questions:
+  - question: "Siyah ve beyaz tu\u015Flar\u0131na bas\u0131larak \xE7al\u0131nan
+      m\xFCzik aleti hangisidir?"
+    answer: "P\u0130YANO"
+    secretRevealIndices: 00000000
+  - question: "Kabar\u0131k kuyru\u011Fu olan ve a\u011Fa\xE7larda ya\u015Famay\u0131
+      seven hayvan hangisidir?"
+    answer: "S\u0130NCAP"
+    secretRevealIndices: 01000000
+  - question: "Ay veya gezegenlerin y\xFCzeyinde bulunan b\xFCy\xFCk \xE7ukurlara
+      ne ad verilir?"
+    answer: KRATER
+    secretRevealIndices: 01000000
+  - question: "T\xFCrkiye'nin bir b\xF6l\xFCm\xFCn\xFCn de bulundu\u011Fu k\u0131tan\u0131n
+      ad\u0131 nedir?"
+    answer: AVRUPA
+    secretRevealIndices: 05000000
+  - question: "Heykel, zemin ve yap\u0131larda kullan\u0131lan parlak do\u011Fal
+      ta\u015F hangisidir?"
+    answer: MERMER
+    secretRevealIndices: 03000000
+  - question: "Roma, Venedik ve Milano \u015Fehirlerinin bulundu\u011Fu \xFClke hangisidir?"
+    answer: "\u0130TALYA"
+    secretRevealIndices: 0000000001000000
+  goldReward: 10

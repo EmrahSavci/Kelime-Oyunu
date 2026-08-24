@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  secretPhrase: "NEFERT\u0130T\u0130"
+  completionInfo: "<b>NEFERT\u0130T\u0130</b>,Antik M\u0131s\u0131r'\u0131n en \xFCnl\xFC
+    krali\xE7elerinden biridir. Firavun Akhenaton'un e\u015Fidir ve \xF6zellikle
+    g\xFCn\xFCm\xFCze ula\u015Fan \xFCnl\xFC renkli b\xFCst\xFCyle tan\u0131n\u0131r.
+    Ad\u0131n\u0131n yakla\u015F\u0131k olarak \u201CG\xFCzel kad\u0131n geldi\u201D
+    anlam\u0131na geldi\u011Fi kabul edilir"
+  secretPhrasePicture: {fileID: 21300000, guid: 43ed5210e47453845929d39d46a95d7d, type: 3}
+  questions:
+  - question: "Deniz veya g\xF6le do\u011Fru akan b\xFCy\xFCk akarsulara ne ad verilir?"
+    answer: "NEH\u0130R"
+    secretRevealIndices: 0000000001000000
+  - question: "Denizcilere geceleri yol g\xF6stermek i\xE7in \u0131\u015F\u0131k
+      yayan yap\u0131ya ne denir?"
+    answer: FENER
+    secretRevealIndices: 0000000001000000
+  - question: "Tenis oynarken topa vurmak i\xE7in kullan\u0131lan spor arac\u0131n\u0131n
+      ad\u0131 nedir? "
+    answer: RAKET
+    secretRevealIndices: 0000000004000000
+  - question: "Sayfalardan olu\u015Fan ve okumak i\xE7in kullan\u0131lan esere ne
+      denir?"
+    answer: "K\u0130TAP"
+    secretRevealIndices: 01000000
+  - question: "Ge\xE7mi\u015Fte ya\u015Fanan olaylar\u0131 inceleyen bilim dal\u0131na
+      ne denir?"
+    answer: "TAR\u0130H"
+    secretRevealIndices: 00000000
+  - question: "T\xFCrkiye'nin Ege B\xF6lgesi'nde bulunan, \xFClkenin en kalabal\u0131k
+      \u015Fehirlerinden biri hangisidir?"
+    answer: "\u0130ZM\u0130R"
+    secretRevealIndices: 03000000
+  goldReward: 10
