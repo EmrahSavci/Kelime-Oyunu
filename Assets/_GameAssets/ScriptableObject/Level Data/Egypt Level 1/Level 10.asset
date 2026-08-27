@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 10
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  secretPhrase: "F\u0130RAVUNLAR"
+  completionInfo: "<b>F\u0130RAVUNLAR</b>,Antik M\u0131s\u0131r'\u0131n h\xFCk\xFCmdarlar\u0131yd\u0131.
+    \xDClkeyi y\xF6netir, ordulara liderlik eder ve dini t\xF6renlerde \xF6nemli
+    g\xF6revler \xFCstlenirlerdi. Keops, Tutankamun ve Ramses en tan\u0131nm\u0131\u015F
+    firavunlardan baz\u0131lar\u0131d\u0131r "
+  secretPhrasePicture: {fileID: 21300000, guid: 4e7f4c783d68e29459148bff76792565, type: 3}
+  Hint: "M\u0131s\u0131r h\xFCk\xFCmdar\u0131"
+  questions:
+  - question: "Futbol oynayan ki\u015Fiye ne denir?"
+    answer: futbolcu
+    secretRevealIndices: 00000000
+  - question: "\u0130ki tekerlekli ula\u015F\u0131m arac\u0131 nedir?"
+    answer: bisiklet
+    secretRevealIndices: 03000000
+  - question: "Turuncu renkli turun\xE7gil hangisidir? "
+    answer: portakal
+    secretRevealIndices: 02000000
+  - question: "Harita \xE7izen ki\u015Fiye ne denir?"
+    answer: "haritac\u0131"
+    secretRevealIndices: 05000000
+  - question: "Sabah yenilen \xF6\u011F\xFCne ne denir?"
+    answer: "kahvalt\u0131"
+    secretRevealIndices: 03000000
+  - question: "G\xF6ky\xFCz\xFCndeki beyaz olu\u015Fumlar nelerdir?"
+    answer: bulutlar
+    secretRevealIndices: 03000000
+  - question: "Bacaklara giyilen k\u0131yafet nedir?"
+    answer: pantolon
+    secretRevealIndices: 02000000
+  - question: "Helyumla u\xE7abilen nesneler nelerdir?"
+    answer: balonlar
+    secretRevealIndices: 02000000
+  - question: Mor renkli sebze hangisidir?
+    answer: "patl\u0131can"
+    secretRevealIndices: 06000000
+  - question: "Okulda ders anlatan ki\u015Fi kimdir?"
+    answer: "\xF6\u011Fretmen"
+    secretRevealIndices: 02000000
+  goldReward: 10

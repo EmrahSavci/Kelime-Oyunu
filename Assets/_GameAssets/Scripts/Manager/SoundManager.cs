@@ -80,7 +80,7 @@ public class SoundManager : MonoBehaviour
         else
             MusicOff(false);
 
-        PlayMusic();
+        PlayMusic(null);
     }
     public void MusicOff(bool enable)
     {
@@ -139,9 +139,9 @@ public class SoundManager : MonoBehaviour
     }
    
     
-    public void PlayMusic()
+    public void PlayMusic(AudioClip backgroundMusic)
     {
-        
+        musicSource.clip = backgroundMusic;
         musicSource.Play();
     }
 

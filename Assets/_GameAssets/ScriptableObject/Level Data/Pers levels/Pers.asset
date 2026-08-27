@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Pers
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: 41f93aa1fb1c3f443b34f0ec5778251f, type: 2}
+  - {fileID: 11400000, guid: 54aeeaad4767ece419b7cc0395f421b1, type: 2}
+  - {fileID: 11400000, guid: f586ca2eba872cc4e845fb112b0ce699, type: 2}
+  - {fileID: 11400000, guid: e91185c0e80ffb848926704d0c9c4d2a, type: 2}
+  - {fileID: 11400000, guid: 19664016ac101a1469110217f4df6134, type: 2}
+  - {fileID: 11400000, guid: 5cf72b68210ec5c4e95255b4886d3086, type: 2}
+  - {fileID: 11400000, guid: 4b1707bea2b10e346a916b1325d23d88, type: 2}
+  - {fileID: 11400000, guid: a2e99638aafe07745a5e33d1510dddb1, type: 2}
+  - {fileID: 11400000, guid: 41a49982ee2c2774ab1a970e46f6926c, type: 2}
+  - {fileID: 11400000, guid: 56acd4ffc39819d42ad2c75acce164e6, type: 2}
+  CivilizationName: Persia
+  civilization: 1
+  backgroundSprite: {fileID: 21300000, guid: 9e34ac8138eb0e446977172bdaabcf53, type: 3}
+  ambienceSound: {fileID: 8300000, guid: 0cee0c06bd150b145a3128d529bc0859, type: 3}

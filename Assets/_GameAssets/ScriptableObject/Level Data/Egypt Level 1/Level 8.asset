@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 8
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  secretPhrase: AKHENATON
+  completionInfo: "<b>AKHENATON</b>,Antik M\u0131s\u0131r'\u0131n \xF6nemli firavunlar\u0131ndan
+    biridir. Aten adl\u0131 g\xFCne\u015F tanr\u0131s\u0131n\u0131 \xF6ne \xE7\u0131karan
+    b\xFCy\xFCk bir dini de\u011Fi\u015Fim ger\xE7ekle\u015Ftirmi\u015Ftir. \xDCnl\xFC
+    Krali\xE7e Nefertiti'nin e\u015Fidir. "
+  secretPhrasePicture: {fileID: 21300000, guid: 09bbc9b2b18dd1e47aa58121e259a242, type: 3}
+  Hint: "Nefertiti'nin e\u015Fi"
+  questions:
+  - question: Kayak yapan sporcuya ne denir?
+    answer: "kayak\xE7\u0131"
+    secretRevealIndices: 0300000004000000
+  - question: "Hastalar\u0131n tedavi edildi\u011Fi yer neresidir?"
+    answer: hastane
+    secretRevealIndices: 00000000
+  - question: "Ekmek yapan ki\u015Fiye ne denir?"
+    answer: "ekmek\xE7i"
+    secretRevealIndices: 00000000
+  - question: "E\u015Fya ta\u015F\u0131ma i\u015Fine ne denir?"
+    answer: nakliye
+    secretRevealIndices: 00000000
+  - question: "Toprak alt\u0131nda yeti\u015Fen sebze hangisidir?"
+    answer: patates
+    secretRevealIndices: 03000000
+  - question: "Sahnede oynanan sanat dal\u0131 hangisidir?"
+    answer: "T\u0130YATRO"
+    secretRevealIndices: 04000000
+  - question: "Bilgisayar g\xF6r\xFCnt\xFCs\xFCn\xFC g\xF6steren ekran nedir?"
+    answer: "MON\u0130T\xD6R"
+    secretRevealIndices: 01000000
+  - question: "Madrid hangi \xFClkenin ba\u015Fkentidir? "
+    answer: "\u0130SPANYA"
+    secretRevealIndices: 04000000
+  goldReward: 10

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  secretPhrase: "DAR\u0130US"
+  completionInfo: "<b>I. DAR\u0130US</b>,Ahameni\u015F \u0130mparatorlu\u011Fu'nun
+    en g\xFC\xE7l\xFC h\xFCk\xFCmdarlar\u0131ndan biridir. Y\xF6netimi satrapl\u0131klara
+    ay\u0131rm\u0131\u015F, yol ve haberle\u015Fme a\u011F\u0131n\u0131 geli\u015Ftirmi\u015F;
+    Persepolis'teki b\xFCy\xFCk saray kompleksinin yap\u0131m\u0131n\u0131 ba\u015Flatm\u0131\u015Ft\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: c7d1b89efe1b87741a3808bbe089be98, type: 3}
+  Hint: "H\xFCk\xFCmdar"
+  questions:
+  - question: "Ekmek ve yemek pi\u015Firilen kapal\u0131 b\xF6l\xFCme ne denir? "
+    answer: FIRIN
+    secretRevealIndices: 02000000
+  - question: "B\xFCy\xFCk tuzlu su k\xFCtlesine ne denir? "
+    answer: "DEN\u0130Z"
+    secretRevealIndices: 00000000
+  - question: "Halka bi\xE7imindeki susaml\u0131 yiyecek hangisidir? "
+    answer: "S\u0130M\u0130T"
+    secretRevealIndices: 03000000
+  - question: "G\xF6ky\xFCz\xFCndeki beyaz veya gri olu\u015Fum nedir? "
+    answer: BULUT
+    secretRevealIndices: 01000000
+  - question: "\xC7i\u011Fnenen tatl\u0131 ve esnek yiyecek hangisidir? "
+    answer: SAKIZ
+    secretRevealIndices: 00000000
+  - question: "Yaz\u0131 yazmaya yarayan ara\xE7 nedir?"
+    answer: KALEM
+    secretRevealIndices: 01000000
+  goldReward: 10

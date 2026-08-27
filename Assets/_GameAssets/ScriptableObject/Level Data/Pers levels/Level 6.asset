@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 6
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  secretPhrase: "AHAMEN\u0130\u015E"
+  completionInfo: "<b>AHAMEN\u0130\u015E</b>, M\xD6 550-330 aras\u0131nda h\xFCk\xFCm
+    s\xFCren ilk b\xFCy\xFCk Pers hanedan\u0131n\u0131n ad\u0131d\u0131r. B\xFCy\xFCk
+    Kiros ile ba\u015Flayan bu d\xF6nem; Darius, Serhas ve di\u011Fer krallar zaman\u0131nda
+    geni\u015F bir y\xF6netim, yol ve saray sistemi olu\u015Fturmu\u015Ftur."
+  secretPhrasePicture: {fileID: 21300000, guid: 21046a712f34ce1468dcfd64af6570e9, type: 3}
+  Hint: Pers haneden ismi
+  questions:
+  - question: "Do\u011Franm\u0131\u015F sebzelerin kar\u0131\u015Ft\u0131r\u0131lmas\u0131yla
+      yap\u0131lan yiyecek nedir? "
+    answer: SALATA
+    secretRevealIndices: 01000000
+  - question: "Ge\xE7mi\u015Ften kalan an\u0131 veya e\u015Fyaya ne denir? "
+    answer: HATIRA
+    secretRevealIndices: 00000000
+  - question: "K\xFCrek veya yelkenle ilerleyen k\xFC\xE7\xFCk tekne nedir? "
+    answer: SANDAL
+    secretRevealIndices: 01000000
+  - question: "A\u011Fa\xE7larda ya\u015Fayan, insana benzeyen hayvan hangisidir? "
+    answer: MAYMUN
+    secretRevealIndices: 00000000
+  - question: "Atmosfere girerken \u0131\u015F\u0131k izi olu\u015Fturan g\xF6k cismi
+      nedir? "
+    answer: METEOR
+    secretRevealIndices: 03000000
+  - question: "\xC7ay veya kahve i\xE7ilen k\xFC\xE7\xFCk kap nedir? "
+    answer: "F\u0130NCAN"
+    secretRevealIndices: 02000000
+  - question: "Roma \u015Fehrinin bulundu\u011Fu \xFClke hangisidir?"
+    answer: "\u0130TALYA"
+    secretRevealIndices: 00000000
+  - question: "Elde ta\u015F\u0131narak ayd\u0131nlatma sa\u011Flayan alevli ara\xE7
+      nedir? "
+    answer: "ME\u015EALE"
+    secretRevealIndices: 00000000
+  goldReward: 10

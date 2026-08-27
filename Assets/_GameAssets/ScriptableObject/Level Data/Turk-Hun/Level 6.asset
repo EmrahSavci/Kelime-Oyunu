@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 6
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  secretPhrase: "AT\u0130LLAHAN"
+  completionInfo: "<b>AT\u0130LLA HAN</b>,5. y\xFCzy\u0131lda Avrupa Hun Devleti'nin
+    en g\xFC\xE7l\xFC h\xFCk\xFCmdar\u0131d\u0131r. Do\u011Fu ve Bat\u0131 Roma \xFCzerine
+    d\xFCzenledi\u011Fi seferlerle Avrupa siyasetinde b\xFCy\xFCk etki yaratm\u0131\u015Ft\u0131r.
+    434-453 y\u0131llar\u0131 aras\u0131nda h\xFCk\xFCm s\xFCrm\xFC\u015Ft\xFCr."
+  secretPhrasePicture: {fileID: 21300000, guid: 5d620f53ada6f234185ca165068e6963, type: 3}
+  Hint: "Avrupa'n\u0131n g\xFC\xE7l\xFC h\xFCk\xFCmdar\u0131"
+  questions:
+  - question: "Tanr\u0131ya y\xF6nelerek yap\u0131lan din\xEE davran\u0131\u015F
+      nedir? "
+    answer: ibadet
+    secretRevealIndices: 00000000
+  - question: "Vurularak \xE7al\u0131nan b\xFCy\xFCk davul t\xFCr\xFC nedir? "
+    answer: tamtam
+    secretRevealIndices: 03000000
+  - question: "Hristiyanlar\u0131n ibadet etti\u011Fi yap\u0131 nedir? "
+    answer: kilise
+    secretRevealIndices: 02000000
+  - question: "\xDCzerinde \xE7ok say\u0131da a\u011Fa\xE7 bulunan yer nas\u0131ld\u0131r? "
+    answer: "a\u011Fa\xE7l\u0131"
+    secretRevealIndices: 02000000
+  - question: "Taneleri elemek i\xE7in kullan\u0131lan delikli ara\xE7 nedir? "
+    answer: kalbur
+    secretRevealIndices: 02000000
+  - question: "\u0130ki miktar aras\u0131ndaki orana ne denir? "
+    answer: nispet
+    secretRevealIndices: 03000000
+  - question: "Y\u0131k\u0131lm\u0131\u015F eski yap\u0131 kal\u0131nt\u0131s\u0131na
+      ne denir? "
+    answer: harabe
+    secretRevealIndices: 0000000003000000
+  - question: 'Keskin kokulu tohum baharat hangisidir? '
+    answer: anason
+    secretRevealIndices: 02000000
+  goldReward: 10

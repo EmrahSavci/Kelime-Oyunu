@@ -1,11 +1,12 @@
 public enum CivilizationType
 {
     Egypt,
-    Persia,
-    Greece,
-    Rome,
+    Persia, 
     China,
     Turks,
+    Mongolia,
+    Greece,
+    Rome,
     Slavs,
     Anatolia,
     Viking,

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Turk-Hun
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: 5dd39403a57e8694eb2bde17ccbc4d1a, type: 2}
+  - {fileID: 11400000, guid: 7e3b2ef1de7237748b1ed63c21e57449, type: 2}
+  - {fileID: 11400000, guid: 5a7e23f8a4bea584aabf934545ea1973, type: 2}
+  - {fileID: 11400000, guid: 0005790c9934bfc46b9f34a64514cb19, type: 2}
+  - {fileID: 11400000, guid: 47dd6dab96572af4abcb4f69fbd72a71, type: 2}
+  - {fileID: 11400000, guid: bd7e1909a5feb5e4280871136b90ff60, type: 2}
+  - {fileID: 11400000, guid: 0fd63040f0649c644b7539f8d45d92ac, type: 2}
+  - {fileID: 11400000, guid: f86714dc32ab88e409829c944d075479, type: 2}
+  - {fileID: 11400000, guid: 06364beaa951f8f43ace286c7192b1f4, type: 2}
+  - {fileID: 11400000, guid: 89fafaae969ead24391149cc39314d7b, type: 2}
+  CivilizationName: Hun
+  civilization: 3
+  backgroundSprite: {fileID: 21300000, guid: 69372350d3b3ba74796a502274c9e830, type: 3}
+  ambienceSound: {fileID: 8300000, guid: 0cee0c06bd150b145a3128d529bc0859, type: 3}

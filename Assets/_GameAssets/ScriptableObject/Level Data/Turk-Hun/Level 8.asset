@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 8
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  secretPhrase: "DEM\u0130RC\u0130L\u0130K"
+  completionInfo: "<b>DEM\u0130RC\u0130L\u0130K</b> demirin ate\u015Fte \u0131s\u0131t\u0131l\u0131p
+    d\xF6v\xFClerek ara\xE7, silah ve s\xFCs e\u015Fyas\u0131na d\xF6n\xFC\u015Ft\xFCr\xFClmesi
+    sanat\u0131d\u0131r. Bozk\u0131r toplumlar\u0131nda sa\u011Flam silahlar ve at
+    donan\u0131mlar\u0131 \xFCretmek b\xFCy\xFCk \xF6nem ta\u015F\u0131rd\u0131.
+    Metal i\u015F\xE7ili\u011Fi hem g\xFCnl\xFCk ya\u015Fam\u0131 hem de asker\xEE
+    g\xFCc\xFC desteklemi\u015Ftir."
+  secretPhrasePicture: {fileID: 21300000, guid: 59cc1ebde577f6d46a2bbf564b5b3489, type: 3}
+  Hint: "Ate\u015Fle \u015Fekillenen zanaat"
+  questions:
+  - question: "Havadaki nem yo\u011Funlu\u011Funa ne denir? "
+    answer: "r\xFCtubet"
+    secretRevealIndices: 00000000
+  - question: "G\xFCvenli olma durumuna ne denir? "
+    answer: emniyet
+    secretRevealIndices: 05000000
+  - question: "Gemide \xE7al\u0131\u015Fan meslek sahibi kimdir? "
+    answer: denizci
+    secretRevealIndices: 00000000
+  - question: "Motorla \xE7al\u0131\u015Fan ara\xE7 nas\u0131ld\u0131r? "
+    answer: motorlu
+    secretRevealIndices: 00000000
+  - question: "Bir olay\u0131n ger\xE7ekle\u015Febilme olas\u0131l\u0131\u011F\u0131
+      nedir? "
+    answer: ihtimal
+    secretRevealIndices: 03000000
+  - question: "\xDCcret kar\u015F\u0131l\u0131\u011F\u0131nda kullan\u0131lacak \u015Fey
+      nas\u0131ld\u0131r? "
+    answer: "K\u0130RALIK"
+    secretRevealIndices: 0100000006000000
+  - question: "Kemiklerin i\xE7indeki yumu\u015Fak dokular nelerdir? "
+    answer: "\u0130L\u0130KLER"
+    secretRevealIndices: 0000000001000000
+  - question: "Ameliyatla ilgili t\u0131p alan\u0131 nas\u0131ld\u0131r? "
+    answer: cerrahi
+    secretRevealIndices: 00000000
+  goldReward: 10

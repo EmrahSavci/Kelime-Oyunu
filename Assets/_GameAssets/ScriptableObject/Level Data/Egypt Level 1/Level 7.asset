@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 7
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 7
+  secretPhrase: KLEOPATRA
+  completionInfo: "<b>KLEOPATRA</b>, Antik M\u0131s\u0131r'\u0131n en \xFCnl\xFC
+    h\xFCk\xFCmdarlar\u0131ndan biridir. M\u0131s\u0131r'\u0131n son d\xF6nemlerinde
+    krali\xE7e olarak h\xFCk\xFCm s\xFCrm\xFC\u015F; zek\xE2s\u0131, siyasi yetene\u011Fi
+    ve Roma'n\u0131n \xF6nemli liderleriyle kurdu\u011Fu ili\u015Fkilerle tarihe
+    ge\xE7mi\u015Ftir. "
+  secretPhrasePicture: {fileID: 21300000, guid: 6c3b26622e0393444984775fbedeb2fa, type: 3}
+  Hint: "M\u0131s\u0131r krali\xE7esi"
+  questions:
+  - question: "Avustralya'da ya\u015Fayan z\u0131playan hayvan hangisidir?"
+    answer: KANGURU
+    secretRevealIndices: 00000000
+  - question: "Tropik b\xF6lgelerde yeti\u015Fen uzun a\u011Fa\xE7 hangisidir?"
+    answer: "PALM\u0130YE"
+    secretRevealIndices: 02000000
+  - question: "G\xFCne\u015F Sistemi'nin en b\xFCy\xFCk gezegeni hangisidir?"
+    answer: "J\xDCP\u0130TER"
+    secretRevealIndices: 05000000
+  - question: "B\xFCy\xFCk su k\xFCtlelerine ne denir? "
+    answer: OKYANUS
+    secretRevealIndices: 00000000
+  - question: "Sar\u0131 merkezli beyaz \xE7i\xE7ek hangisidir? "
+    answer: PAPATYA
+    secretRevealIndices: 02000000
+  - question: "\u015Eah ve piyonlarla oynanan oyun hangisidir?"
+    answer: "SATRAN\xC7"
+    secretRevealIndices: 04000000
+  - question: "\xDCfleyerek \xE7al\u0131nan bak\u0131r \xE7alg\u0131 hangisidir?"
+    answer: TROMPET
+    secretRevealIndices: 00000000
+  - question: "Seyahat i\xE7in kullan\u0131lan \xE7ekilebilir ara\xE7 hangisidir?"
+    answer: KARAVAN
+    secretRevealIndices: 0200000005000000
+  goldReward: 10

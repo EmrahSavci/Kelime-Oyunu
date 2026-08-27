@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 10
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  secretPhrase: "MO\u011EOLDEVLET\u0130"
+  completionInfo: " <b>MO\u011EOL DEVLET\u0130</b>,1206'da Cengiz Han'\u0131n \xF6nderli\u011Finde
+    birle\u015Fen bozk\u0131r boylar\u0131yla kuruldu. K\u0131sa s\xFCrede Asya ve
+    Avrupa'n\u0131n geni\u015F bir b\xF6l\xFCm\xFCne yay\u0131ld\u0131. Y\xF6netim,
+    asker\xEE \xF6rg\xFCtlenme ve haberle\u015Fme a\u011F\u0131, geni\u015F topraklar\u0131n
+    denetlenmesinde \xF6nemli rol oynad\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: 73ad02d12d815c343ad44d4142990ea0, type: 3}
+  Hint: "Avrasya'n\u0131n b\xFCy\xFCk bozk\u0131r g\xFCc\xFC"
+  questions:
+  - question: "Yiyecekleri d\xFC\u015F\xFCk s\u0131cakl\u0131kta tutan cihaz nedir?"
+    answer: "so\u011Futucu"
+    secretRevealIndices: 0100000002000000
+  - question: "Kendili\u011Finden \xE7al\u0131\u015Fan d\xFCzenek nas\u0131ld\u0131r? "
+    answer: otomatik
+    secretRevealIndices: 02000000
+  - question: "Par\xE7alar\u0131 birle\u015Ftiren i\u015F\xE7i kimdir? "
+    answer: "montajc\u0131"
+    secretRevealIndices: 00000000
+  - question: "Mal ve kaynak ta\u015F\u0131may\u0131 planlayan alan nedir? "
+    answer: lojistik
+    secretRevealIndices: 00000000
+  - question: "\xDClkesini yurt d\u0131\u015F\u0131nda temsil eden g\xF6revli kimdir? "
+    answer: diplomat
+    secretRevealIndices: 00000000
+  - question: "Para ve \xFCretimle ilgili durum nas\u0131ld\u0131r?"
+    answer: ekonomik
+    secretRevealIndices: 00000000
+  - question: "Bilgi ta\u015F\u0131yan d\xFCz tabelalar nelerdir? "
+    answer: levhalar
+    secretRevealIndices: 0000000002000000
+  - question: "Elektrik ak\u0131m\u0131n\u0131 ge\xE7irmeyen par\xE7a nedir? "
+    answer: izolator
+    secretRevealIndices: 00000000
+  - question: "Teknik i\u015Flerde uzman yard\u0131mc\u0131 personel kimdir? "
+    answer: tekniker
+    secretRevealIndices: 00000000
+  - question: "Bir e\u015Fyay\u0131 kullanarak y\u0131pratmak ne demektir? "
+    answer: eksitmek
+    secretRevealIndices: 00000000
+  goldReward: 10

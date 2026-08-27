@@ -14,6 +14,7 @@ public class LevelData : ScriptableObject
     [TextArea]
     public string completionInfo;
     public Sprite secretPhrasePicture;
+    public string Hint;
     [Header("Sorular")]
     public QuestionData[] questions;
 

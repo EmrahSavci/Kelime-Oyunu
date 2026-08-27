@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  secretPhrase: "MO\u011EOL"
+  completionInfo: " <b>Mo\u011Follar</b>, Orta Asya bozk\u0131rlar\u0131nda ya\u015Fayan
+    ve 13. y\xFCzy\u0131lda b\xFCy\xFCk bir imparatorluk kuran topluluklard\u0131r.
+    Atl\u0131 sava\u015F\xE7\u0131l\u0131klar\u0131, hareketli ya\u015Famlar\u0131
+    ve g\xFC\xE7l\xFC boy \xF6rg\xFCtlenmeleriyle tan\u0131nd\u0131lar. Birle\u015Fmeleri
+    Cengiz Han d\xF6neminde h\u0131z kazand\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: 68b6eb94f2b335c4fb2cc70c8302eacd, type: 3}
+  Hint: "Bozk\u0131r\u0131n sava\u015F\xE7\u0131 halk\u0131"
+  questions:
+  - question: "Giysiyi kapatan k\xFC\xE7\xFCk par\xE7a nedir? "
+    answer: "d\xFC\u011Fme"
+    secretRevealIndices: 02000000
+  - question: "Olgunla\u015Fmam\u0131\u015F ek\u015Fi \xFCz\xFCm nedir? "
+    answer: koruk
+    secretRevealIndices: 01000000
+  - question: "\u0130ki kabuklu deniz \xFCr\xFCn\xFC nedir? "
+    answer: midye
+    secretRevealIndices: 00000000
+  - question: "Ara\xE7lar\u0131n tan\u0131t\u0131m numaras\u0131 bulunan levha nedir? "
+    answer: plaka
+    secretRevealIndices: 01000000
+  - question: "Yap\u0131y\u0131 ta\u015F\u0131yan dikey destek nedir? "
+    answer: kolon
+    secretRevealIndices: 03000000
+  goldReward: 10

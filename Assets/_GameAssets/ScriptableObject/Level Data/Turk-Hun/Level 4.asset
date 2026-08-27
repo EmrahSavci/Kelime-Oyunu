@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 4
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 4
+  secretPhrase: HUNLAR
+  completionInfo: "<b>HUNLAR</b>, Orta Asya'da ve daha sonra Avrupa'da g\xFC\xE7l\xFC
+    siyasi topluluklar kuran sava\u015F\xE7\u0131 bozk\u0131r halklar\u0131d\u0131r.
+    Atl\u0131 ok\xE7uluklar\u0131, hareketli ordular\u0131 ve boylar\u0131 bir araya
+    getiren y\xF6netimleriyle tan\u0131n\u0131rlar. \xC7in ve Roma kaynaklar\u0131
+    Hunlar hakk\u0131nda \xF6nemli bilgiler verir."
+  secretPhrasePicture: {fileID: 21300000, guid: 1a68c69ef3ad8944d81b07e00f4d2673, type: 3}
+  Hint: "Bozk\u0131r\u0131n sava\u015F\xE7\u0131 halk\u0131"
+  questions:
+  - question: "\xC7i\xE7eklerin salg\u0131lad\u0131\u011F\u0131 tatl\u0131 s\u0131v\u0131
+      nedir? "
+    answer: NEKTAR
+    secretRevealIndices: 00000000
+  - question: "Halka bildirilen k\u0131sa bilgiye ne denir? "
+    answer: DUYURU
+    secretRevealIndices: 03000000
+  - question: "Bir yerden ba\u015Fka yere yap\u0131lan toplu g\xF6\xE7e ne denir? "
+    answer: "H\u0130CRET"
+    secretRevealIndices: 00000000
+  - question: "Uzun bacakl\u0131 g\xF6\xE7men ku\u015F hangisidir? "
+    answer: LEYLEK
+    secretRevealIndices: 00000000
+  - question: "Tehlike ihtimali ta\u015F\u0131yan durum nas\u0131ld\u0131r? "
+    answer: "R\u0130SKL\u0130"
+    secretRevealIndices: 00000000
+  - question: "Resim yap\u0131lan kal\u0131n dokuma y\xFCzey nedir? "
+    answer: KANVAS
+    secretRevealIndices: 04000000
+  goldReward: 10

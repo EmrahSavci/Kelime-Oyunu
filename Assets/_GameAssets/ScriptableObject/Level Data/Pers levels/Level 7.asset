@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 7
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 7
+  secretPhrase: KRALYOLU
+  completionInfo: "<b>KRAL YOLU</b>,Ahameni\u015F \u0130mparatorlu\u011Fu'nun \xF6nemli
+    haberle\u015Fme ve ula\u015F\u0131m a\u011F\u0131yd\u0131. I. Darius d\xF6neminde
+    d\xFCzenlenen yolun en bilinen b\xF6l\xFCm\xFC Susa ile Sardis'i ba\u011Fl\u0131yor,
+    kraliyet habercilerinin uzak b\xF6lgelere daha h\u0131zl\u0131 ula\u015Fmas\u0131n\u0131
+    sa\u011Fl\u0131yordu."
+  secretPhrasePicture: {fileID: 21300000, guid: 6f78e380efaac6049bd1cb946b03ac2c, type: 3}
+  Hint: "Ula\u015F\u0131m yolu"
+  questions:
+  - question: "Odaya \u0131\u015F\u0131k ve hava girmesini sa\u011Flayan caml\u0131
+      a\xE7\u0131kl\u0131k nedir? "
+    answer: PENCERE
+    secretRevealIndices: 05000000
+  - question: "Hastalar\u0131n tedavi edildi\u011Fi kurum neresidir? "
+    answer: HASTANE
+    secretRevealIndices: 01000000
+  - question: "Uzak ki\u015Filerle konu\u015Fmay\u0131 sa\u011Flayan ileti\u015Fim
+      arac\u0131 nedir? "
+    answer: TELEFON
+    secretRevealIndices: 02000000
+  - question: "Binalardaki odalar\u0131 birbirine ba\u011Flayan uzun ge\xE7it nedir? "
+    answer: "KOR\u0130DOR"
+    secretRevealIndices: 05000000
+  - question: "\u0130pu\xE7lar\u0131yla kelimelerin bulundu\u011Fu zihin oyunu nedir? "
+    answer: BULMACA
+    secretRevealIndices: 01000000
+  - question: "Oyuncular\u0131n sahnede canland\u0131rma yapt\u0131\u011F\u0131 sanat
+      dal\u0131 nedir? "
+    answer: "T\u0130YATRO"
+    secretRevealIndices: 02000000
+  - question: "E\u015Fyalar\u0131 bir yerden ba\u015Fka yere ta\u015F\u0131ma i\u015Fine
+      ne denir? "
+    answer: "NAKL\u0130YE"
+    secretRevealIndices: 03000000
+  - question: "Avustralya'da ya\u015Fayan keseli hayvan hangisidir? "
+    answer: KANGURU
+    secretRevealIndices: 00000000
+  goldReward: 10

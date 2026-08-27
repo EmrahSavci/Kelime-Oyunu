@@ -20,7 +20,8 @@ MonoBehaviour:
     tan\u0131nm\u0131\u015Ft\u0131r."
   secretPhrasePicture: {fileID: 21300000, guid: 2be2a16d70b7c614a94dd70b273ad0b5, type: 3}
   questions:
-  - question: "Kan pompalayan organ\u0131m\u0131z?"
+  - question: "Ka\u011F\u0131t, karton veya ah\u015Fap gibi malzemeleri birbirine
+      yap\u0131\u015Ft\u0131rmak i\xE7in kullan\u0131lan maddeye ne denir?"
     answer: KALP
     secretRevealIndices: 03000000
   - question: "Bir spor t\xFCr\xFC"

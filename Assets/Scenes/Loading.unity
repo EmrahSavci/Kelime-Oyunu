@@ -664,7 +664,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a124ac81b716704b8454ce156d29107, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RewardedAdManager
-  useTestAds: 1
+  useTestAds: 0
   androidAdUnitId: ca-app-pub-5613110978718874/1295128696
   iosAdUnitId: ca-app-pub-5613110978718874/5042802010
 --- !u!1 &1496532293
@@ -757,7 +757,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91123786ee3dca34da3411549026d49b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InterstitialAdManager
-  useTestAds: 1
+  useTestAds: 0
   androidAdUnitId: ca-app-pub-5613110978718874/6084420946
   iosAdUnitId: ca-app-pub-5613110978718874/5182508013
 --- !u!1 &1737283878

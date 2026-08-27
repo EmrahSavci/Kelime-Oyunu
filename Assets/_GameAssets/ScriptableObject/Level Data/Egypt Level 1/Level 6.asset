@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 6
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  secretPhrase: TUTANKAMUN
+  completionInfo: "<b>TUTANKAMUN</b>, Antik M\u0131s\u0131r'\u0131n en \xFCnl\xFC
+    firavunlar\u0131ndan biridir. \xC7ok gen\xE7 ya\u015Fta tahta \xE7\u0131km\u0131\u015Ft\u0131r.
+    Onu \xF6zellikle \xFCnl\xFC yapan \u015Fey, mezar\u0131n\u0131n 1922 y\u0131l\u0131nda
+    b\xFCy\xFCk \xF6l\xE7\xFCde bozulmadan bulunmas\u0131d\u0131r. Mezar\u0131ndan
+    \xE7\u0131kar\u0131lan alt\u0131n \xF6l\xFCm maskesi, g\xFCn\xFCm\xFCzde Antik
+    M\u0131s\u0131r'\u0131n en tan\u0131nm\u0131\u015F eserlerinden biridir"
+  secretPhrasePicture: {fileID: 21300000, guid: 3c8f9cb9b2aa3884fab4f4f911153309, type: 3}
+  Hint: "M\u0131s\u0131r\u0131n en \xFCnl\xFC firavunu"
+  questions:
+  - question: "Ka\u011F\u0131t, karton veya ah\u015Fap gibi malzemeleri birbirine
+      yap\u0131\u015Ft\u0131rmak i\xE7in kullan\u0131lan maddeye ne denir?"
+    answer: tutkal
+    secretRevealIndices: 0000000001000000
+  - question: "Uzaydan gelip D\xFCnya atmosferine girerken parlak bir iz olu\u015Fturan
+      g\xF6k ta\u015F\u0131na ne denir?"
+    answer: METEOR
+    secretRevealIndices: 02000000
+  - question: "Ba\u015Fkenti Ottawa olan \xFClke hangisidir?"
+    answer: KANADA
+    secretRevealIndices: 03000000
+  - question: "Nehirlerde dallar ve a\u011Fa\xE7 par\xE7alar\u0131 kullanarak baraj
+      yapmas\u0131yla tan\u0131nan hayvan hangisidir? "
+    answer: KUNDUZ
+    secretRevealIndices: 02000000
+  - question: "T\xFCrkiye'de \xF6zellikle Sivas ile \xF6zde\u015Fle\u015Fmi\u015F
+      b\xFCy\xFCk ve g\xFC\xE7l\xFC k\xF6pek \u0131rk\u0131n\u0131n ad\u0131 nedir?"
+    answer: KANGAL
+    secretRevealIndices: 00000000
+  - question: "\u0130spanya'n\u0131n ba\u015Fkenti olan \u015Fehir hangisidir?"
+    answer: "MADR\u0130D"
+    secretRevealIndices: 01000000
+  - question: "Bir evde yemeklerin haz\u0131rland\u0131\u011F\u0131 b\xF6l\xFCme
+      ne denir?"
+    answer: MUTFAK
+    secretRevealIndices: 0000000001000000
+  - question: "G\xFCne\u015F Sistemi'nde G\xFCne\u015F'e en uzak sekizinci gezegen
+      hangisidir?"
+    answer: "NEPT\xDCN"
+    secretRevealIndices: 05000000
+  goldReward: 10

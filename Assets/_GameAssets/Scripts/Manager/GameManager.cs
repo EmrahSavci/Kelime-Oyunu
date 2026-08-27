@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
 
     [Header("UI")]
     [SerializeField] private TMP_Text levelText;
+    [SerializeField] private TMP_Text hintText;
     [SerializeField] private TMP_Text civilizationNameText;
     [SerializeField] private Transform questionViewParent;
     [SerializeField] private QuestionView questionView;
@@ -64,7 +65,7 @@ public class GameManager : MonoBehaviour
         levelText.text = "LEVEL " + currentLevel.levelNumber;
         civilizationNameText.text=levelDataPool[CivilizationIndex].CivilizationName;
         //levelCompletePanel.SetActive(false);
-
+        hintText.text = currentLevel.Hint;
 
        secretSlots.Clear();
 
@@ -72,7 +73,7 @@ public class GameManager : MonoBehaviour
         LoadCurrentQuestion();
         GameArea.gameObject.SetActive(true);
         TopPanel.Instance.OnGameInInfoPanel?.Invoke(true);
-        
+        SoundManager.Instance.PlayMusic(levelDataPool[CivilizationIndex].ambienceSound);
     }
     //Soru panellerini oluşturur ve gösterir
     private void LoadCurrentQuestion()

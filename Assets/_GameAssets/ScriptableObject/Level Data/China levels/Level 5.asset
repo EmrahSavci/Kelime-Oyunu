@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 5
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 5
+  secretPhrase: EJDERHA
+  completionInfo: "<b>EJDERHA</b>,\xC7in k\xFClt\xFCr\xFCnde g\xFC\xE7, bereket ve
+    iyi \u015Fansla ili\u015Fkilendirilen \xF6nemli bir simgedir. Ya\u011Fmur ve
+    suyla ba\u011Flant\u0131l\u0131 kabul edilmi\u015F; tarih boyunca imparatorluk
+    g\xFCc\xFCn\xFC temsil eden motiflerden biri olmu\u015Ftur"
+  secretPhrasePicture: {fileID: 21300000, guid: b04ee43b5c0ef8749be81a7d3afcd3b2, type: 3}
+  Hint: "\xC7in i\xE7in \xF6nemli simge"
+  questions:
+  - question: "\u0130pliklerin \xE7apraz ge\xE7irilmesiyle yap\u0131lan kuma\u015F
+      nedir? "
+    answer: dokuma
+    secretRevealIndices: 00000000
+  - question: "Suyu kirlerden temizleme i\u015Flemine ne denir? "
+    answer: "ar\u0131tma"
+    secretRevealIndices: 00000000
+  - question: "Bilgi ve beceri kazand\u0131rma s\xFCreci nedir? "
+    answer: "e\u011Fitim"
+    secretRevealIndices: 00000000
+  - question: "Anlamca birbirinin tersi olan \u015Fey nas\u0131ld\u0131r? "
+    answer: "kar\u015F\u0131t"
+    secretRevealIndices: 02000000
+  - question: "Beklenen sonu\xE7 al\u0131nmay\u0131nca ya\u015Fanan \xFCz\xFCnt\xFC
+      nedir? "
+    answer: "h\xFCsran"
+    secretRevealIndices: 00000000
+  - question: "Ola\u011Fan\xFCst\xFC olaylar i\xE7eren eski \xF6yk\xFC nedir? \t"
+    answer: efsane
+    secretRevealIndices: 00000000
+  - question: "S\u0131cak su p\xFCsk\xFCrten masaj havuzu nedir? "
+    answer: jakuzi
+    secretRevealIndices: 00000000
+  goldReward: 10

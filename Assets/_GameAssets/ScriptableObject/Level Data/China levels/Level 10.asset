@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 10
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  secretPhrase: "YASAK\u015EEH\u0130R"
+  completionInfo: "<b>YASAK \u015EEH\u0130R</b>,Pekin'de Ming ve Qing hanedanlar\u0131n\u0131n
+    imparatorluk saray\u0131 olarak kullan\u0131lan b\xFCy\xFCk bir yap\u0131 toplulu\u011Fudur.
+    15. y\xFCzy\u0131lda in\u015Fa edilmi\u015F; giri\u015Fin s\u0131k\u0131 bi\xE7imde
+    denetlenmesi nedeniyle bu adla an\u0131lm\u0131\u015Ft\u0131r. G\xFCn\xFCm\xFCzde
+    Saray M\xFCzesi olarak hizmet verir."
+  secretPhrasePicture: {fileID: 21300000, guid: ea2d42e88de20ca4f85d0ae1b461e93b, type: 3}
+  Hint: "\u0130mparatorluk saray\u0131"
+  questions:
+  - question: "Bir \xF6yk\xFCy\xFC aktaran ki\u015Fi veya sese ne denir? "
+    answer: "anlat\u0131c\u0131"
+    secretRevealIndices: 03000000
+  - question: "B\xFCk\xFCl\xFCp eski h\xE2line d\xF6nme \xF6zelli\u011Fi nedir? "
+    answer: esneklik
+    secretRevealIndices: 03000000
+  - question: "\u0130ki yar\u0131s\u0131 birbirinin aynas\u0131 olan \u015Fekil nas\u0131ld\u0131r?"
+    answer: simetri
+    secretRevealIndices: 00000000
+  - question: "Bir yerin deniz seviyesine g\xF6re y\xFCksekli\u011Fi nedir? "
+    answer: "y\xFCkselti"
+    secretRevealIndices: 00000000
+  - question: "E\u011Fitim ve ara\u015Ft\u0131rmayla ilgili \xE7al\u0131\u015Fma
+      nas\u0131ld\u0131r?"
+    answer: akademik
+    secretRevealIndices: 02000000
+  - question: "Bir hedef i\xE7in kurulan uzun vadeli plan nedir? "
+    answer: strateji
+    secretRevealIndices: 02000000
+  - question: "Bir davran\u0131\u015Fa verilen yan\u0131t veya bedel nedir?"
+    answer: "kar\u015F\u0131l\u0131k"
+    secretRevealIndices: 00000000
+  - question: "Bir eserin g\xFC\xE7l\xFC ve zay\u0131f y\xF6nlerini inceleyen yaz\u0131
+      nedir? "
+    answer: "ele\u015Ftiri"
+    secretRevealIndices: 03000000
+  - question: "Uyumlu titre\u015Fimlerle ilgili yap\u0131 nas\u0131ld\u0131r? "
+    answer: harmonik
+    secretRevealIndices: 00000000
+  - question: "Ger\xE7ekte olmayan\u0131 varm\u0131\u015F gibi g\xF6steren yan\u0131lsama
+      nedir? "
+    answer: "ill\xFCzyon"
+    secretRevealIndices: 00000000
+  goldReward: 10

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 10
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  secretPhrase: "\xD6L\xDCMS\xDCZLER"
+  completionInfo: "<b>\xD6L\xDCMS\xDCZLER</b>, Herodot'un anlat\u0131m\u0131nda Ahameni\u015F
+    ordusundaki se\xE7kin 10.000 ki\u015Filik birliktir. Bir asker ayr\u0131ld\u0131\u011F\u0131nda
+    yerine hemen yenisi getirildi\u011Fi i\xE7in say\u0131lar\u0131n\u0131n s\xFCrekli
+    ayn\u0131 kald\u0131\u011F\u0131 ve bu nedenle bu adla an\u0131ld\u0131klar\u0131
+    aktar\u0131l\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: c902e21aed4c907478b162f5005a4f1d, type: 3}
+  Hint: "Se\xE7kin askeri birlik"
+  questions:
+  - question: "Okulda ders anlatan ki\u015Fi kimdir?"
+    answer: "\xF6\u011Fretmen"
+    secretRevealIndices: 00000000
+  - question: "Pedalla s\xFCr\xFClen iki tekerlekli ara\xE7 nedir?"
+    answer: bisiklet
+    secretRevealIndices: 05000000
+  - question: "Yap\u0131, makine veya sistem tasarlayan uzman kimdir? "
+    answer: "m\xFChendis"
+    secretRevealIndices: 01000000
+  - question: 'Sesi kaydetmeye veya iletmeye yarayan cihaz nedir? '
+    answer: mikrofon
+    secretRevealIndices: 00000000
+  - question: "Oturmak i\xE7in kullan\u0131lan arkal\u0131kl\u0131 e\u015Fya nedir? "
+    answer: sandalye
+    secretRevealIndices: 00000000
+  - question: "Ayn\u0131 okul veya kurumdaki ki\u015Filerin giydi\u011Fi ortak k\u0131yafet
+      nedir? "
+    answer: "\xFCniforma"
+    secretRevealIndices: 00000000
+  - question: "Bir olay\u0131 dikkatle izleyip kaydeden ki\u015Fiye ne denir? "
+    answer: "g\xF6zlemci"
+    secretRevealIndices: 02000000
+  - question: 'Bacaklara giyilen uzun giysi nedir? '
+    answer: pantolon
+    secretRevealIndices: 05000000
+  - question: "Sekiz kenarl\u0131 geometrik \u015Fekle ne denir? "
+    answer: sekizgen
+    secretRevealIndices: 01000000
+  - question: "Turuncu renkli turun\xE7gil hangisidir? "
+    answer: portakal
+    secretRevealIndices: 02000000
+  goldReward: 10

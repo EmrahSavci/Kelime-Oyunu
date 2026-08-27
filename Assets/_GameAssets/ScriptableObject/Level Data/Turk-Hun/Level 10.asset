@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 10
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  secretPhrase: "HUN DEVLET\u0130"
+  completionInfo: "<b>HUN DEVLET\u0130</b>ordunun on, y\xFCz, bin ve on bin ki\u015Filik
+    birliklere ayr\u0131lmas\u0131d\u0131r. T\xFCrk-Hun asker\xEE gelene\u011Finde
+    Mete Han ile ili\u015Fkilendirilen bu d\xFCzen, komuta zincirini g\xFC\xE7lendirmi\u015Ftir.
+    Birliklerin h\u0131zl\u0131 toplanmas\u0131n\u0131 ve sava\u015F alan\u0131nda
+    d\xFCzenli hareket etmesini sa\u011Flam\u0131\u015Ft\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: c4245bcfbcba5e840b0375a1b3ba3951, type: 3}
+  Hint: "Bozk\u0131rdaki b\xFCy\xFCk g\xFC\xE7"
+  questions:
+  - question: "S\u0131v\u0131 bas\u0131nc\u0131yla \xE7al\u0131\u015Fan sistem nas\u0131ld\u0131r? "
+    answer: hidrolik
+    secretRevealIndices: 00000000
+  - question: "Bir kurama dayanan yakla\u015F\u0131m nas\u0131ld\u0131r? "
+    answer: kuramsal
+    secretRevealIndices: 01000000
+  - question: "Sinir sistemi hastal\u0131klar\u0131n\u0131 inceleyen dal nedir? "
+    answer: "n\xF6roloji"
+    secretRevealIndices: 00000000
+  - question: "Belirli bir s\u0131ras\u0131 olmayan \u015Fey nas\u0131ld\u0131r? "
+    answer: "d\xFCzensiz"
+    secretRevealIndices: 00000000
+  - question: "Bir yerdeki t\xFCm varl\u0131klar\u0131n ayr\u0131nt\u0131l\u0131
+      listesi nedir? "
+    answer: envanter
+    secretRevealIndices: 00000000
+  - question: "Beklenen \xFCretimi sa\u011Flamayan s\xFCre\xE7 nas\u0131ld\u0131r? "
+    answer: verimsiz
+    secretRevealIndices: 00000000
+  - question: "Resm\xEE kullan\u0131m izni bulunan \xFCr\xFCn nas\u0131ld\u0131r? "
+    answer: "lisansl\u0131"
+    secretRevealIndices: 00000000
+  - question: "B\xFCt\xFCn insanl\u0131\u011F\u0131 kapsayan de\u011Fer nas\u0131ld\u0131r? "
+    answer: evrensel
+    secretRevealIndices: 03000000
+  - question: "Kesin bir anlam\u0131 belirlenmemi\u015F kavram nas\u0131ld\u0131r? "
+    answer: "tan\u0131ms\u0131z"
+    secretRevealIndices: 00000000
+  - question: "Bir i\u015Flemin uygulan\u0131\u015F\u0131yla ilgili y\xF6ntem nas\u0131ld\u0131r? "
+    answer: "i\u015Flemsel"
+    secretRevealIndices: 00000000
+  goldReward: 10
