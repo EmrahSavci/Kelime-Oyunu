@@ -10,7 +10,7 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
     [SerializeField] private CanvasGroup myCanvasGroup;
     [SerializeField] private Button levelStartButton;
     [SerializeField] private TextMeshProUGUI levelText;
-
+   
     [Space(10)]
     [Header("Data Info")]
     [SerializeField] private string civilizationName;
@@ -37,7 +37,7 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
         levelIndex = currentLevel;
         civilizationLevel = civilizationIndex;
 
-        levelText.text = "Level " + currentLevel.ToString();
+        levelText.text = "Seviye " + currentLevel.ToString();
 
         ShowTopArea();
         OpenPanel();

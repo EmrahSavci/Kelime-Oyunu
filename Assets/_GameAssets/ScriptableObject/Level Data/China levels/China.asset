@@ -16,4 +16,4 @@ MonoBehaviour:
   CivilizationName: China
   civilization: 2
   backgroundSprite: {fileID: 21300000, guid: ff1b357add2d86c41877a30727132e5a, type: 3}
-  ambienceSound: {fileID: 8300000, guid: 0cee0c06bd150b145a3128d529bc0859, type: 3}
+  ambienceSound: {fileID: 8300000, guid: 90953001cbff5e24e8ea3ecfce23d615, type: 3}

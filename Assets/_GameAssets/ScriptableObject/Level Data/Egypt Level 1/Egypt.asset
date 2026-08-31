@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Egypt
   m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
   datas:
-  - {fileID: 11400000, guid: 11d05428c6623294eb5b927ce8524d43, type: 2}
   - {fileID: 11400000, guid: 8d2916a088c717e4fbab1a059eeb03ab, type: 2}
-  - {fileID: 11400000, guid: cfc487f7c9ff39c4c82de62174a8bad9, type: 2}
   - {fileID: 11400000, guid: d7ce653544192e543a9cf814482e68dd, type: 2}
+  - {fileID: 11400000, guid: cfc487f7c9ff39c4c82de62174a8bad9, type: 2}
+  - {fileID: 11400000, guid: 11d05428c6623294eb5b927ce8524d43, type: 2}
   - {fileID: 11400000, guid: 9d4ffdb333116cd49a9dddac0e359e9c, type: 2}
   - {fileID: 11400000, guid: 4287f83c6b4966340b160306ff7902b2, type: 2}
   - {fileID: 11400000, guid: afb1231d54e239c489d805869f52c24e, type: 2}

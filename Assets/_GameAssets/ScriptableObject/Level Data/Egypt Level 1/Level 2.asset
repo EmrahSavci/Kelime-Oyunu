@@ -13,28 +13,32 @@ MonoBehaviour:
   m_Name: Level 2
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 2
-  secretPhrase: "\u0130MHOTEP"
-  completionInfo: "<b>\u0130MHOTEP</b>, Antik M\u0131s\u0131r\u2019da ya\u015Fam\u0131\u015F
-    \xF6nemli bir mimar, devlet adam\u0131 ve bilgindir. Firavun Djoser\u2019in veziri
-    olarak g\xF6rev yapm\u0131\u015Ft\u0131r. Sakkara\u2019daki Basamakl\u0131 Piramit\u2019in
-    tasar\u0131mc\u0131s\u0131 kabul edilir. \xD6l\xFCm\xFCnden y\xFCzy\u0131llar
-    sonra bilgelik ve \u015Fifa ile ili\u015Fkilendirilerek tanr\u0131la\u015Ft\u0131r\u0131lm\u0131\u015Ft\u0131r"
-  secretPhrasePicture: {fileID: 21300000, guid: 2be2a16d70b7c614a94dd70b273ad0b5, type: 3}
-  Hint: "Firavunlar\u0131n \xFCnl\xFC mimar\u0131"
+  secretPhrase: "OS\u0130R\u0130S"
+  completionInfo: "<b>OS\u0130R\u0130S</b>, Antik M\u0131s\u0131r mitolojisinin en
+    \xF6nemli tanr\u0131lar\u0131ndan biridir. \xD6l\xFCmden sonraki ya\u015Fam\u0131n
+    ve yeniden do\u011Fu\u015Fun tanr\u0131s\u0131 olarak kabul edilirdi. M\u0131s\u0131rl\u0131lar,
+    \xF6len insanlar\u0131n \xF6l\xFCmden sonraki ya\u015Famlar\u0131nda Osiris'in
+    kar\u015F\u0131s\u0131na \xE7\u0131kaca\u011F\u0131na inan\u0131rlard\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: 90653efb14e1c1743ac328acf2f3bad9, type: 3}
+  Hint: "M\u0131s\u0131r\u0131n mitoleojik tanr\u0131s\u0131"
   questions:
-  - question: "Bir yap\u0131n\u0131n d\u0131\u015F y\xFCz\xFCne ne denir?"
-    answer: CEPHE
-    secretRevealIndices: 0100000002000000
-  - question: "\xC7ok h\u0131zl\u0131 u\xE7an y\u0131rt\u0131c\u0131 ku\u015F hangisidir?"
-    answer: "\u015EAH\u0130N"
-    secretRevealIndices: 02000000
-  - question: "Bir i\u015Fi yapmay\u0131 bildiren k\u0131sa emre ne denir?"
-    answer: KOMUT
+  - question: "Suyun d\xF6nerek olu\u015Fturdu\u011Fu ak\u0131nt\u0131ya ne denir? "
+    answer: girdap
     secretRevealIndices: 01000000
-  - question: "Binalar\u0131n plan\u0131n\u0131 \xE7izen meslek sahibi kimdir?"
-    answer: "M\u0130MAR"
-    secretRevealIndices: 0100000002000000
-  - question: "\u0130nsan veya y\xFCk ta\u015F\u0131maya yarayan ara\xE7 nedir?"
-    answer: "TA\u015EIT"
-    secretRevealIndices: 04000000
+  - question: "Ayn\u0131 t\xFCr canl\u0131lar\u0131n birlikte ya\u015Fad\u0131\u011F\u0131
+      topluluk nedir?"
+    answer: koloni
+    secretRevealIndices: 03000000
+  - question: "Bir d\xFC\u015F\xFCnceyi anlatan s\xF6z b\xFCt\xFCn\xFCne ne denir? "
+    answer: "S\xD6YLEM"
+    secretRevealIndices: 00000000
+  - question: "Birlikte yol alan y\xFCk hayvanlar\u0131 toplulu\u011Fu nedir? "
+    answer: kervan
+    secretRevealIndices: 02000000
+  - question: "Dizi korumak i\xE7in tak\u0131lan koruyucu nedir? "
+    answer: Dizlik
+    secretRevealIndices: 01000000
+  - question: "E\u015Fya saklanan kapakl\u0131 b\xFCy\xFCk kutu nedir?"
+    answer: "sand\u0131k"
+    secretRevealIndices: 00000000
   goldReward: 10

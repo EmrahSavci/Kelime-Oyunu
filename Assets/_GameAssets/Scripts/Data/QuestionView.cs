@@ -6,14 +6,34 @@ using System.Threading.Tasks;
 
 public class QuestionView : MonoBehaviour
 {
+    Button questionButton;
+    bool isCompletedQuestion = false;
     [Header("UI")]
     [SerializeField] private TMP_Text questionNumberText;
     [SerializeField] private TMP_Text questionText;
     [SerializeField] private Transform answerSlotParent;
     [SerializeField] private AnswerSlot answerSlotPrefab;
     [SerializeField] private Sprite selectedBg;
+    [SerializeField] private GameObject background;
     public AnswerSlot[] slots;
 
+    [Header("Letter Box Colors")]
+    [SerializeField] private Color greenColor;
+    [SerializeField] private Color redColor;
+    void Start()
+    {
+        questionButton=GetComponent<Button>();
+        questionButton.onClick.AddListener(SelectQuestion);
+    }
+    void SelectQuestion()
+    {
+        if (isCompletedQuestion)
+            return;
+
+        int index = transform.GetSiblingIndex();
+        GameManager.Instance.SelectQuestionPanel(index);
+        ShowBg(true);
+    }
     public void CreateQuestion(int number, string question, int answerLength)
     {
         questionNumberText.text = number.ToString();
@@ -29,15 +49,14 @@ public class QuestionView : MonoBehaviour
             slot.SetLetter("");
             slots[i] = slot;
         }
-        //if(number==1)
-        //    ShowBg();
+        if (number == 1)
+            ShowBg(true);
     }
 
-    //public void ShowBg()
-    //{
-    //    if (selectedBg != null) 
-    //        selectedBg.SetActive(true);
-    //}
+    public void ShowBg(bool enable)
+    {
+        background.SetActive(enable);
+    }
 
     public void SetSlotLetter(int index, string letter)
     {
@@ -75,7 +94,8 @@ public class QuestionView : MonoBehaviour
 
     public async Task PlayCorrectAnimation()
     {
-        
+        isCompletedQuestion = true;
+        questionButton.interactable = false;
        SoundManager.Instance.PlaySuccess();
         StartCoroutine(ScaleRoutine(1.15f));
     }
@@ -92,6 +112,7 @@ public class QuestionView : MonoBehaviour
         {
             slot.ScaleAnimation(1.2f);
             slot.PlaySparkEffect();
+            slot.ChangeColor(greenColor,35);
             yield return new WaitForSeconds(0.1f);
         }
 
@@ -116,7 +137,12 @@ public class QuestionView : MonoBehaviour
     private IEnumerator ShakeRoutine()
     {
         Vector3 startPos = transform.localPosition;
-
+        foreach (AnswerSlot slot in slots)
+        {
+            
+            slot.ChangeColor(redColor,35);
+            
+        }
         for (int i = 0; i < 8; i++)
         {
             float offset = i % 2 == 0 ? 12f : -12f;

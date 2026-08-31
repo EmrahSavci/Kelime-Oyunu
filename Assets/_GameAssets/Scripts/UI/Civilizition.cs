@@ -15,13 +15,13 @@ public class Civilizition : MonoBehaviour
     [SerializeField] private GameObject completedIcon;
     [SerializeField] private Button button;
     [Header("Civilization Info")]
-    [SerializeField] private TextMeshProUGUI levelText; 
-
+    [SerializeField] private TextMeshProUGUI levelText;
+    [SerializeField] private string civilizationName;
     public int civilizationIndex=10;
     public int civilizationLevel=0;
     void Start()
     {
-        civilizationNameText.text = civilizationType.ToString();
+        civilizationNameText.text = civilizationName.ToString();
         button.onClick.AddListener(OnCivilizationClicked);
     }
 
@@ -42,6 +42,6 @@ public class Civilizition : MonoBehaviour
             return;
         }
         // GameManager.Instance.StartLevel(civilizationIndex,civilizationLevel-1);
-        CivilizationLevelSelect.Instance.GetCivilizationData(civilizationType.ToString(), civilizationLevel, civilizationIndex);
+        CivilizationLevelSelect.Instance.GetCivilizationData(civilizationName, civilizationLevel, civilizationIndex);
     }
 }

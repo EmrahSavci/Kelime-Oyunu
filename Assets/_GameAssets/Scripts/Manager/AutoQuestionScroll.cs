@@ -24,7 +24,7 @@ public class AutoQuestionScroll : MonoBehaviour
         if (scrollRect == null || content == null)
             return;
 
-        if (questionItems == null || questionItems.Count == 0)
+        if (questionItems == null)
             return;
 
         if (questionIndex < 0 || questionIndex >= questionItems.Count)

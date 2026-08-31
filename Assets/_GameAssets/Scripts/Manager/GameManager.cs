@@ -31,6 +31,7 @@ public class GameManager : MonoBehaviour
     public int CivilizationIndex = 0;
     public int CivilizationLevelIndex = 0;
     public int currentQuestionIndex;
+    public int correctAnswerCount = 0;
     private string currentInput = "";
     public bool inputLocked;
 
@@ -59,10 +60,11 @@ public class GameManager : MonoBehaviour
         CivilizationLevelIndex= _civilizationLevelIndex;
         currentLevel = levelDataPool[CivilizationIndex].datas[CivilizationLevelIndex];
         currentQuestionIndex = 0;
+        correctAnswerCount = 0;
         currentInput = "";
         inputLocked = false;
 
-        levelText.text = "LEVEL " + currentLevel.levelNumber;
+        levelText.text = "SEVİYE " + currentLevel.levelNumber;
         civilizationNameText.text=levelDataPool[CivilizationIndex].CivilizationName;
         //levelCompletePanel.SetActive(false);
         hintText.text = currentLevel.Hint;
@@ -78,7 +80,7 @@ public class GameManager : MonoBehaviour
     //Soru panellerini oluşturur ve gösterir
     private void LoadCurrentQuestion()
     {
-        if (currentQuestionIndex >= currentLevel.questions.Length)
+        if (correctAnswerCount >= currentLevel.questions.Length)
         {
             CompleteLevel();
             return;
@@ -109,6 +111,12 @@ public class GameManager : MonoBehaviour
    public void NextQuestion()
     {
         StartLevel(CivilizationIndex, CivilizationLevelIndex);
+    }
+    public void SelectQuestionPanel(int index)
+    {
+        currentQuestionViewList[currentQuestionIndex].ShowBg(false);
+        currentQuestionIndex = index;
+        autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
     }
     public void OnKeyboardLetterPressed(string letter)
     {
@@ -191,15 +199,22 @@ public class GameManager : MonoBehaviour
 
         await UniTask.Delay(700);
         inputLocked = false;
+        currentQuestionViewList[currentQuestionIndex].ShowBg(false);
+
         currentQuestionIndex++;
         if (currentQuestionIndex >= currentLevel.questions.Length)
+            currentQuestionIndex = currentLevel.questions.Length - 1;
+
+            correctAnswerCount++;
+        if (correctAnswerCount >= currentLevel.questions.Length)
             inputLocked = true;
-        //else
-        //    currentQuestionViewList[currentQuestionIndex].ShowBg();
+        else
+            currentQuestionViewList[currentQuestionIndex].ShowBg(true);
 
         autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
-        
-        if(currentQuestionIndex >= currentLevel.questions.Length)
+
+       
+        if(correctAnswerCount >= currentLevel.questions.Length)
             CompleteLevel();
         
             

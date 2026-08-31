@@ -24,6 +24,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d31db16d884d6fc4996442b276c7f140, type: 2}
   - {fileID: 11400000, guid: 86862293c97cacc4289eb07fd8b9eed9, type: 2}
   CivilizationName: "Mo\u011Fol"
-  civilization: 0
+  civilization: 4
   backgroundSprite: {fileID: 21300000, guid: 9fed34ed70c76e14990251f0a9ea8d31, type: 3}
-  ambienceSound: {fileID: 8300000, guid: 0cee0c06bd150b145a3128d529bc0859, type: 3}
+  ambienceSound: {fileID: 8300000, guid: 5a4e85bd02ed3d0449d9fe5724bd8b96, type: 3}

@@ -19,9 +19,14 @@ public class SecretPhraseView : MonoBehaviour
         if(slots.Length >8)
         {
             horizontalLayout.childControlWidth = true;
+            horizontalLayout.childForceExpandWidth = true;
         }
         else
+        {
             horizontalLayout.childControlWidth = false;
+            horizontalLayout.childForceExpandWidth = false;
+        }
+            
         for (int i = 0; i < secretPhrase.Length; i++)
         {
             SecretSlot slot = Instantiate(secretSlotPrefab, slotParent);
