@@ -7,10 +7,12 @@ public class UIManager : MonoBehaviour
     public void OpenCurrentCivilizationLevelSelectPanel()
     {
        
-        string civilizationName = PlayerPrefs.GetString("CivilizationName", "Egypt");
+        string civilizationName = PlayerPrefs.GetString(SaveData.civilizationNameKey, "Egypt");
         int level = PlayerPrefs.GetInt(civilizationName, 1);
-        CivilizationLevelSelect.Instance.GetCivilizationData(civilizationName, level, PlayerPrefs.GetInt("Civilization", 0));
-        
+        int civilizationIndex = PlayerPrefs.GetInt(SaveData.civilizationNameKey, 0);
+
+        CivilizationLevelSelect.Instance.GetCivilizationData(civilizationName, level, civilizationIndex);
+        BannerAdManager.Instance.HideBanner();
 
     }
 }

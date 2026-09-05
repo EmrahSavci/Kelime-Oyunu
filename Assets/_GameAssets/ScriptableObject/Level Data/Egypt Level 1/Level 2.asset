@@ -13,32 +13,28 @@ MonoBehaviour:
   m_Name: Level 2
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 2
-  secretPhrase: "OS\u0130R\u0130S"
-  completionInfo: "<b>OS\u0130R\u0130S</b>, Antik M\u0131s\u0131r mitolojisinin en
-    \xF6nemli tanr\u0131lar\u0131ndan biridir. \xD6l\xFCmden sonraki ya\u015Fam\u0131n
-    ve yeniden do\u011Fu\u015Fun tanr\u0131s\u0131 olarak kabul edilirdi. M\u0131s\u0131rl\u0131lar,
-    \xF6len insanlar\u0131n \xF6l\xFCmden sonraki ya\u015Famlar\u0131nda Osiris'in
-    kar\u015F\u0131s\u0131na \xE7\u0131kaca\u011F\u0131na inan\u0131rlard\u0131."
-  secretPhrasePicture: {fileID: 21300000, guid: 90653efb14e1c1743ac328acf2f3bad9, type: 3}
-  Hint: "M\u0131s\u0131r\u0131n mitoleojik tanr\u0131s\u0131"
+  secretPhrase: "PAP\u0130R\xDCS"
+  completionInfo: "<b>PAP\u0130R\xDCS</b>, Eski M\u0131s\u0131rl\u0131lar\u0131n
+    yaz\u0131 yazmak i\xE7in kulland\u0131klar\u0131 \xF6nemli bir malzemeydi. Nil
+    Nehri \xE7evresinde yeti\u015Fen papir\xFCs bitkisinin saplar\u0131ndan yap\u0131l\u0131rd\u0131.
+    Resm\xEE belgeler, din\xEE metinler ve g\xFCnl\xFCk bilgiler papir\xFCslerin
+    \xFCzerine kaydedilirdi."
+  secretPhrasePicture: {fileID: 21300000, guid: 504c378ab685c8f4c9a67838c2cb37f2, type: 3}
+  Hint: "Eski M\u0131s\u0131r yaz\u0131 malzemesi"
   questions:
-  - question: "Suyun d\xF6nerek olu\u015Fturdu\u011Fu ak\u0131nt\u0131ya ne denir? "
-    answer: girdap
-    secretRevealIndices: 01000000
-  - question: "Ayn\u0131 t\xFCr canl\u0131lar\u0131n birlikte ya\u015Fad\u0131\u011F\u0131
-      topluluk nedir?"
-    answer: koloni
-    secretRevealIndices: 03000000
-  - question: "Bir d\xFC\u015F\xFCnceyi anlatan s\xF6z b\xFCt\xFCn\xFCne ne denir? "
-    answer: "S\xD6YLEM"
+  - question: "I\u015F\u0131\u011F\u0131 k\u0131ran saydam ara\xE7"
+    answer: prizma
     secretRevealIndices: 00000000
-  - question: "Birlikte yol alan y\xFCk hayvanlar\u0131 toplulu\u011Fu nedir? "
-    answer: kervan
-    secretRevealIndices: 02000000
-  - question: "Dizi korumak i\xE7in tak\u0131lan koruyucu nedir? "
-    answer: Dizlik
-    secretRevealIndices: 01000000
-  - question: "E\u015Fya saklanan kapakl\u0131 b\xFCy\xFCk kutu nedir?"
-    answer: "sand\u0131k"
+  - question: "M\u0131s\u0131r\u2019\u0131n \xFCnl\xFC insan ba\u015Fl\u0131 heykeli"
+    answer: Sfenks
     secretRevealIndices: 00000000
+  - question: "Ger\xE7ekle\u015Ftirilmesi d\xFC\u015F\xFCn\xFClen plan"
+    answer: "tasar\u0131"
+    secretRevealIndices: 01000000
+  - question: "Kabar\u0131k kuyruklu, a\u011Fa\xE7larda ya\u015Fayan sevimli hayvan"
+    answer: Sincap
+    secretRevealIndices: 0100000005000000
+  - question: "Temizlikte kullan\u0131lan, suyu emen malzeme"
+    answer: "S\xFCnger"
+    secretRevealIndices: 0100000005000000
   goldReward: 10

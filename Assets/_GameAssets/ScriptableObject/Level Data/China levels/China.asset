@@ -12,7 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
   m_Name: China
   m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
-  datas: []
+  datas:
+  - {fileID: 11400000, guid: 1748e334f0b2e89478f0f69be1835c7f, type: 2}
+  - {fileID: 11400000, guid: 4eeacbea6da2f3e44ac1b3edc17ff69e, type: 2}
+  - {fileID: 11400000, guid: 95ea87e5ba0f3a2428160e6f566bd26d, type: 2}
+  - {fileID: 11400000, guid: 808e6e24ea835274d85b51ba0fe2d621, type: 2}
+  - {fileID: 11400000, guid: 8933b9711c5cc164598b6910bb967eba, type: 2}
+  - {fileID: 11400000, guid: 7b0d6e444725c7f4b89c979d7c32d7ad, type: 2}
+  - {fileID: 11400000, guid: 86dc6b87883b5ca4d9f4e560ac5431d4, type: 2}
+  - {fileID: 11400000, guid: 5a561928100e9584698d5c82105eb597, type: 2}
+  - {fileID: 11400000, guid: a8d3f16046467e84b90ffa9bce701863, type: 2}
+  - {fileID: 11400000, guid: 175861633bb61d440ba2e79dbd76ca04, type: 2}
   CivilizationName: China
   civilization: 2
   backgroundSprite: {fileID: 21300000, guid: ff1b357add2d86c41877a30727132e5a, type: 3}

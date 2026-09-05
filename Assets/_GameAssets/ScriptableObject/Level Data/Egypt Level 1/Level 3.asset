@@ -22,26 +22,22 @@ MonoBehaviour:
   Hint: "An\u0131t Mezar"
   questions:
   - question: "Siyah ve beyaz tu\u015Flar\u0131na bas\u0131larak \xE7al\u0131nan
-      m\xFCzik aleti hangisidir?"
+      m\xFCzik aleti"
     answer: "P\u0130YANO"
-    secretRevealIndices: 00000000
-  - question: "Kabar\u0131k kuyru\u011Fu olan ve a\u011Fa\xE7larda ya\u015Famay\u0131
-      seven hayvan hangisidir?"
-    answer: "S\u0130NCAP"
-    secretRevealIndices: 01000000
-  - question: "Ay veya gezegenlerin y\xFCzeyinde bulunan b\xFCy\xFCk \xE7ukurlara
-      ne ad verilir?"
+    secretRevealIndices: 0000000001000000
+  - question: "G\xFCnleri ve aylar\u0131 g\xF6steren \xE7izelge"
+    answer: takvim
+    secretRevealIndices: 05000000
+  - question: "Ay\u2019\u0131n y\xFCzeyindeki b\xFCy\xFCk \xE7ukurlar"
     answer: KRATER
     secretRevealIndices: 01000000
-  - question: "T\xFCrkiye'nin bir b\xF6l\xFCm\xFCn\xFCn de bulundu\u011Fu k\u0131tan\u0131n
-      ad\u0131 nedir?"
-    answer: AVRUPA
-    secretRevealIndices: 05000000
-  - question: "Heykel, zemin ve yap\u0131larda kullan\u0131lan parlak do\u011Fal
-      ta\u015F hangisidir?"
-    answer: MERMER
-    secretRevealIndices: 03000000
-  - question: "Roma, Venedik ve Milano \u015Fehirlerinin bulundu\u011Fu \xFClke hangisidir?"
-    answer: "\u0130TALYA"
+  - question: "Yery\xFCz\xFCndeki y\xFCksek kara \u015Fekilleri"
+    answer: "da\u011Flar"
+    secretRevealIndices: 04000000
+  - question: "Boya ile tablo yapan sanat\xE7\u0131"
+    answer: ressam
+    secretRevealIndices: 
+  - question: "Uzun \xE7eneli, y\u0131rt\u0131c\u0131 b\xFCy\xFCk s\xFCr\xFCngen"
+    answer: timsah
     secretRevealIndices: 0000000001000000
   goldReward: 10

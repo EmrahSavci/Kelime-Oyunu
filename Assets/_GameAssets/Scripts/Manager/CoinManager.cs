@@ -9,6 +9,8 @@ public class CoinManager : MonoBehaviour
     private const string GoldKey = "GOLD";
     public int gold;
     [SerializeField] private TMP_Text goldText;
+
+    public Action OnChangeCoin;
     private void Awake()
     {
         if (Instance != null)
@@ -51,6 +53,8 @@ public class CoinManager : MonoBehaviour
     {
         if (goldText != null)
             goldText.text = gold.ToString();
+
+        OnChangeCoin?.Invoke();
     }
 
     private void Save()

@@ -1,9 +1,10 @@
-using System.Collections;
-using System.Globalization;
-using UnityEngine;
-using TMPro;
-using System.Collections.Generic;
 using Cysharp.Threading.Tasks;
+using System.Collections;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Reflection;
+using TMPro;
+using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
@@ -35,6 +36,9 @@ public class GameManager : MonoBehaviour
     private string currentInput = "";
     public bool inputLocked;
 
+    public int interstitialAdsShowCount = 0;
+
+    [SerializeField] private int interstitialMaxAdsShowCount = 2;
     private readonly CultureInfo trCulture = new CultureInfo("tr-TR");
 
     void Awake()
@@ -74,8 +78,11 @@ public class GameManager : MonoBehaviour
         secretPhraseView.CreateSecretPhrase(currentLevel.secretPhrase);
         LoadCurrentQuestion();
         GameArea.gameObject.SetActive(true);
+        autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
+
         TopPanel.Instance.OnGameInInfoPanel?.Invoke(true);
         SoundManager.Instance.PlayMusic(levelDataPool[CivilizationIndex].ambienceSound);
+        BannerAdManager.Instance.ShowBanner();
     }
     //Soru panellerini oluşturur ve gösterir
     private void LoadCurrentQuestion()
@@ -111,6 +118,7 @@ public class GameManager : MonoBehaviour
    public void NextQuestion()
     {
         StartLevel(CivilizationIndex, CivilizationLevelIndex);
+       
     }
     public void SelectQuestionPanel(int index)
     {
@@ -249,8 +257,15 @@ public class GameManager : MonoBehaviour
     private void CompleteLevel()
     {
         inputLocked = true;
+        interstitialAdsShowCount++;
+        if(BannerAdManager.Instance!=null)
+            BannerAdManager.Instance.HideBanner();
 
-        InterstitialAdManager.Instance.ShowAd();
+        if (InterstitialAdManager.Instance!=null && interstitialAdsShowCount>=interstitialMaxAdsShowCount )
+        {
+            InterstitialAdManager.Instance.ShowAd();
+        }
+        
 
         levelCompletePanel.Init(currentLevel.goldReward, currentLevel.secretPhrase, currentLevel.completionInfo,currentLevel.secretPhrasePicture);
         levelCompletePanel.gameObject.SetActive(true);

@@ -32,7 +32,7 @@ MonoBehaviour:
     secretRevealIndices: 00000000
   - question: "Benekli k\xFCrk\xFCyle tan\u0131nan b\xFCy\xFCk y\u0131rt\u0131c\u0131
       hangisidir? "
-    answer: 'LEOPAR '
+    answer: leopar
     secretRevealIndices: 05000000
   - question: "Bitkilerin yeti\u015Fti\u011Fi yer kabu\u011Funun \xFCst b\xF6l\xFCm\xFC
       nedir?"

@@ -181,7 +181,7 @@ public class InterstitialAdManager : MonoBehaviour
                 // Sonraki reklamı hazırla
                 LoadAd();
 
-
+                GameManager.Instance.interstitialAdsShowCount = 0;
                 callback?.Invoke();
             });
         };

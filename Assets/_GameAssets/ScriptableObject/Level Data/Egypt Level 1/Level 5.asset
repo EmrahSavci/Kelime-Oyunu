@@ -22,30 +22,26 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 273e0a00c84a5f3408b179ea982b7e2c, type: 3}
   Hint: "Basamakl\u0131 piramit"
   questions:
-  - question: "Film izlemek i\xE7in gidilen, b\xFCy\xFCk perdeli g\xF6sterim yerine
-      ne denir?"
-    answer: "S\u0130NEMA"
+  - question: "T\xFCrkiye'nin ba\u015Fkenti"
+    answer: ankara
     secretRevealIndices: 00000000
-  - question: "T\xFCrkiye'nin ba\u015Fkenti olan \u015Fehir hangisidir?"
-    answer: ANKARA
-    secretRevealIndices: 03000000
-  - question: "Deniz veya g\xF6l k\u0131y\u0131s\u0131nda bulunan, genellikle kumlarla
-      kapl\u0131 alana ne denir?"
+  - question: "Y\xF6n bulmaya yarayan ara\xE7"
+    answer: pusula
+    secretRevealIndices: 02000000
+  - question: "Deniz kenar\u0131ndaki kumla kapl\u0131 alan"
     answer: KUMSAL
     secretRevealIndices: 00000000
-  - question: "Turuncu-siyah \xE7izgileriyle tan\u0131nan b\xFCy\xFCk y\u0131rt\u0131c\u0131
-      hayvan hangisidir? "
-    answer: KAPLAN
+  - question: "Yiyeceklerin enerji de\u011Ferini g\xF6steren \xF6l\xE7\xFC birimi"
+    answer: kalori
     secretRevealIndices: 00000000
-  - question: "M\u0131s\u0131r, Kenya ve Nijerya'n\u0131n bulundu\u011Fu k\u0131ta
-      hangisidir?"
-    answer: "AFR\u0130KA"
-    secretRevealIndices: 00000000
-  - question: "Havan\u0131n h\u0131zl\u0131 \u015Fekilde hareket etmesine ne ad verilir? "
-    answer: "R\xDCZGAR"
-    secretRevealIndices: 05000000
-  - question: "D\u0131\u015F\u0131 sert ve dikenli, i\xE7i sar\u0131 olan tropikal
-      meyve hangisidir?"
-    answer: ANANAS
+  - question: "Geyi\u011Fe benzeyen zarif hayvan"
+    answer: karaca
     secretRevealIndices: 02000000
+  - question: "Hakk\u0131 g\xF6zetme, e\u015Fit ve do\u011Fru davranma ilkesi"
+    answer: adalet
+    secretRevealIndices: 02000000
+  - question: "Birine g\xFC\xE7l\xFCk veya s\u0131k\u0131nt\u0131 an\u0131nda yap\u0131lan
+      destek"
+    answer: "yard\u0131m"
+    secretRevealIndices: 01000000
   goldReward: 10

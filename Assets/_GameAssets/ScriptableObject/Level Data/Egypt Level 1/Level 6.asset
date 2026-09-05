@@ -23,34 +23,29 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 3c8f9cb9b2aa3884fab4f4f911153309, type: 3}
   Hint: "M\u0131s\u0131r\u0131n en \xFCnl\xFC firavunu"
   questions:
-  - question: "Ka\u011F\u0131t, karton veya ah\u015Fap gibi malzemeleri birbirine
-      yap\u0131\u015Ft\u0131rmak i\xE7in kullan\u0131lan maddeye ne denir?"
-    answer: tutkal
+  - question: "\xD6zg\xFCrl\xFC\u011F\xFC elinden al\u0131nm\u0131\u015F ki\u015Fi"
+    answer: tutsak
     secretRevealIndices: 0000000001000000
-  - question: "Uzaydan gelip D\xFCnya atmosferine girerken parlak bir iz olu\u015Fturan
-      g\xF6k ta\u015F\u0131na ne denir?"
-    answer: METEOR
-    secretRevealIndices: 02000000
-  - question: "Ba\u015Fkenti Ottawa olan \xFClke hangisidir?"
-    answer: KANADA
-    secretRevealIndices: 03000000
-  - question: "Nehirlerde dallar ve a\u011Fa\xE7 par\xE7alar\u0131 kullanarak baraj
-      yapmas\u0131yla tan\u0131nan hayvan hangisidir? "
-    answer: KUNDUZ
-    secretRevealIndices: 02000000
-  - question: "T\xFCrkiye'de \xF6zellikle Sivas ile \xF6zde\u015Fle\u015Fmi\u015F
-      b\xFCy\xFCk ve g\xFC\xE7l\xFC k\xF6pek \u0131rk\u0131n\u0131n ad\u0131 nedir?"
-    answer: KANGAL
+  - question: "A\u011F\u0131rl\u0131k \xF6l\xE7mek i\xE7in kullan\u0131lan alet"
+    answer: terazi
     secretRevealIndices: 00000000
-  - question: "\u0130spanya'n\u0131n ba\u015Fkenti olan \u015Fehir hangisidir?"
-    answer: "MADR\u0130D"
+  - question: "K\xF6yden b\xFCy\xFCk, \u015Fehirden k\xFC\xE7\xFCk yerle\u015Fim"
+    answer: kasaba
     secretRevealIndices: 01000000
-  - question: "Bir evde yemeklerin haz\u0131rland\u0131\u011F\u0131 b\xF6l\xFCme
-      ne denir?"
+  - question: "\xC7ama\u015F\u0131r\u0131 ipe tutturmaya yarayan ara\xE7"
+    answer: mandal
+    secretRevealIndices: 02000000
+  - question: "A\u011F\u0131r ve yumu\u015Fak bir meta"
+    answer: "kur\u015Fun"
+    secretRevealIndices: 00000000
+  - question: "Eski M\u0131s\u0131r\u2019da yap\u0131larda kullan\u0131lan ta\u015F
+      t\xFCr\xFC"
+    answer: granit
+    secretRevealIndices: 0200000003000000
+  - question: "Bir evde yemeklerin haz\u0131rland\u0131\u011F\u0131 b\xF6l\xFCm"
     answer: MUTFAK
     secretRevealIndices: 0000000001000000
-  - question: "G\xFCne\u015F Sistemi'nde G\xFCne\u015F'e en uzak sekizinci gezegen
-      hangisidir?"
-    answer: "NEPT\xDCN"
-    secretRevealIndices: 05000000
+  - question: "Parmaklar\u0131n avuca kapanm\u0131\u015F h\xE2li"
+    answer: Yumruk
+    secretRevealIndices: 0200000003000000
   goldReward: 10

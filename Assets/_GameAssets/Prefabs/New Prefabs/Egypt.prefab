@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Level 21
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1461eab3678500e4a87cc6aba6987221, type: 2}
   m_sharedMaterial: {fileID: 3800533968428179705, guid: 1461eab3678500e4a87cc6aba6987221, type: 2}
@@ -322,8 +322,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -1.25}
-  m_SizeDelta: {x: 246.02, y: 81.1}
+  m_AnchoredPosition: {x: -2.75, y: 7.79}
+  m_SizeDelta: {x: 377.31, y: 99.18}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8131360447994069243
 CanvasRenderer:
@@ -380,10 +380,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 82.6
+  m_fontSize: 72
   m_fontSizeBase: 82.6
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 16
@@ -642,7 +642,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -877999133929213437, guid: db1d446f34bab5f43aa2ff04c9df335f, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d5e8128e2f74dfa458d52929f3e1ad85, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -688,8 +688,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.74, y: -0.78}
-  m_SizeDelta: {x: 935.27, y: 550.23}
+  m_AnchoredPosition: {x: 0, y: -0.78}
+  m_SizeDelta: {x: 900, y: 550.23}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3886555034783284147
 CanvasRenderer:
@@ -870,16 +870,28 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
+        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
+        m_MethodName: Play
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
-          m_BoolArgument: 1
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CivilizationSelectPanel, Assembly-CSharp
+        m_MethodName: OpenSelectLevelCanvas
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &3833984156417375099
 MonoBehaviour:
@@ -901,6 +913,7 @@ MonoBehaviour:
   completedIcon: {fileID: 446888138571828111}
   button: {fileID: 3527437748381783333}
   levelText: {fileID: 700876759023158545}
+  civilizationName: "M\u0131s\u0131r"
   civilizationIndex: 10
   civilizationLevel: 0
 --- !u!114 &5343778573800140433
@@ -924,7 +937,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7707068851192386117}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 22100000, guid: 316423f91a1684ed0bf9571fb8d3f8bd, type: 2}
   m_CullingMode: 0

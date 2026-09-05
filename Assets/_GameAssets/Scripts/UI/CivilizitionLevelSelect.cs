@@ -51,6 +51,7 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
     void LoadLevel()
     {
         GameManager.Instance.StartLevel(civilizationLevel, levelIndex - 1);
+       
     }
 
    

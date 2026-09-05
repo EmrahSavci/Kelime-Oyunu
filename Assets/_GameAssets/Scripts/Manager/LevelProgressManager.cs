@@ -23,24 +23,29 @@ public class LevelProgressManager : MonoBehaviour
 
     public int GetCompletedLevel(string key)
     {
-        return PlayerPrefs.GetInt(key,10);
+        return PlayerPrefs.GetInt(key,0);
     }
     public int GetCivilizationIndex()
     {
-        return PlayerPrefs.GetInt(SaveData.civilization,10);
+        return PlayerPrefs.GetInt(SaveData.civilization,1 );
     }
-    
+    public string GetCivilizationName(string key)
+    {
+        return PlayerPrefs.GetString(SaveData.civilizationNameKey, key);
+    }
     public void CompleteLevel(int levelNumber,string civilationName)
     {
         int completedLevel = GetCompletedLevel(civilationName);
         int completedCivilization = GetCivilizationIndex();
+        string civilizationName = GetCivilizationName(civilationName);
+        PlayerPrefs.SetString(SaveData.civilizationNameKey, civilizationName);//son girilen medeniyet ismini kaydetmek için
         if (levelNumber >= completedLevel)
         {
             PlayerPrefs.SetInt(civilationName, (levelNumber+1));
             if (levelNumber >= 0 && completedCivilization < PlayerPrefs.GetInt(civilationName, 1))
             {
                 PlayerPrefs.SetInt(SaveData.civilization, (completedCivilization + 1));
-                PlayerPrefs.SetString(SaveData.civilizationNameKey, civilationName);
+               
             }
                
 
@@ -52,7 +57,7 @@ public class LevelProgressManager : MonoBehaviour
     {
         for (int i = 0; i < civilizitions.Count; i++)
         {
-            if(PlayerPrefs.GetInt(civilizitions[i].civilizationType.ToString(), 10) >= 1 || civilizitions[i].civilizationType==CivilizationType.Egypt)
+            if(PlayerPrefs.GetInt(civilizitions[i].civilizationType.ToString(), 0) >= 1 || civilizitions[i].civilizationType==CivilizationType.Egypt)
             {
                 civilizitions[i].SetCivilizationInfo(PlayerPrefs.GetInt(civilizitions[i].civilizationType.ToString(), 1), true);
             }

@@ -22,19 +22,19 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 2be2a16d70b7c614a94dd70b273ad0b5, type: 3}
   Hint: "Firavunlar\u0131n \xFCnl\xFC mimar\u0131"
   questions:
-  - question: "Bir yap\u0131n\u0131n d\u0131\u015F y\xFCz\xFCne ne denir?"
+  - question: "Bir yap\u0131n\u0131n d\u0131\u015F y\xFCz\xFC"
     answer: CEPHE
     secretRevealIndices: 0100000002000000
-  - question: "\xC7ok h\u0131zl\u0131 u\xE7an y\u0131rt\u0131c\u0131 ku\u015F hangisidir?"
+  - question: "\xC7ok h\u0131zl\u0131 u\xE7an y\u0131rt\u0131c\u0131 bir ku\u015F "
     answer: "\u015EAH\u0130N"
     secretRevealIndices: 02000000
-  - question: "Bir i\u015Fi yapmay\u0131 bildiren k\u0131sa emre ne denir?"
+  - question: "Bir i\u015Fi yapmay\u0131 bildiren k\u0131sa emir"
     answer: KOMUT
-    secretRevealIndices: 01000000
-  - question: "Binalar\u0131n plan\u0131n\u0131 \xE7izen meslek sahibi kimdir?"
-    answer: "M\u0130MAR"
     secretRevealIndices: 0100000002000000
-  - question: "\u0130nsan veya y\xFCk ta\u015F\u0131maya yarayan ara\xE7 nedir?"
+  - question: "Binalar\u0131n plan\u0131n\u0131 \xE7izen meslek"
+    answer: "M\u0130MAR"
+    secretRevealIndices: 02000000
+  - question: "\u0130nsan veya y\xFCk ta\u015F\u0131maya yarayan ara\xE7"
     answer: "TA\u015EIT"
     secretRevealIndices: 04000000
   goldReward: 10

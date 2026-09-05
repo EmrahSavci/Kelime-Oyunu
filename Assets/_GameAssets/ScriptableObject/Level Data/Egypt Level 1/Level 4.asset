@@ -22,27 +22,22 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 43ed5210e47453845929d39d46a95d7d, type: 3}
   Hint: "M\u0131s\u0131r'\u0131n krali\xE7esi"
   questions:
-  - question: "Deniz veya g\xF6le do\u011Fru akan b\xFCy\xFCk akarsulara ne ad verilir?"
-    answer: "NEH\u0130R"
+  - question: "Kurnazl\u0131\u011F\u0131yla tan\u0131nan yabani bir hayvan"
+    answer: tilki
     secretRevealIndices: 0000000001000000
-  - question: "Denizcilere geceleri yol g\xF6stermek i\xE7in \u0131\u015F\u0131k
-      yayan yap\u0131ya ne denir?"
-    answer: FENER
-    secretRevealIndices: 0000000001000000
-  - question: "Tenis oynarken topa vurmak i\xE7in kullan\u0131lan spor arac\u0131n\u0131n
-      ad\u0131 nedir? "
-    answer: RAKET
-    secretRevealIndices: 0000000004000000
-  - question: "Sayfalardan olu\u015Fan ve okumak i\xE7in kullan\u0131lan esere ne
-      denir?"
-    answer: "K\u0130TAP"
+  - question: "Deneyde incelenen canl\u0131"
+    answer: denek
     secretRevealIndices: 01000000
-  - question: "Ge\xE7mi\u015Fte ya\u015Fanan olaylar\u0131 inceleyen bilim dal\u0131na
-      ne denir?"
-    answer: "TAR\u0130H"
+  - question: "Soluk al\u0131rken i\xE7eri \xE7ekilen hava"
+    answer: nefes
+    secretRevealIndices: 0000000002000000
+  - question: Giysi diken meslek
+    answer: Terzi
+    secretRevealIndices: 01000000
+  - question: "Duvara as\u0131lan \xE7er\xE7eveli resim"
+    answer: Tablo
     secretRevealIndices: 00000000
-  - question: "T\xFCrkiye'nin Ege B\xF6lgesi'nde bulunan, \xFClkenin en kalabal\u0131k
-      \u015Fehirlerinden biri hangisidir?"
-    answer: "\u0130ZM\u0130R"
-    secretRevealIndices: 03000000
+  - question: "S\u0131rt\u0131 dikenlerle kapl\u0131 k\xFC\xE7\xFCk hayvan"
+    answer: kirpi
+    secretRevealIndices: 0100000002000000
   goldReward: 10

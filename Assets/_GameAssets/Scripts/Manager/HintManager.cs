@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class HintManager : MonoBehaviour
 {
@@ -10,11 +11,25 @@ public class HintManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI showAnswerCostText;
     [Header("References")]
     [SerializeField] private GameManager gameManager;
+    [SerializeField] private Button hintLetterButton;
+    [SerializeField] private Button showAnswerButton;
+    int currentCoinAmount;
 
+    private void OnEnable()
+    {
+        if (CoinManager.Instance != null)
+            CoinManager.Instance.OnChangeCoin += ControllButtonSpendValue;
+    }
+    private void OnDisable()
+    {
+        if(CoinManager.Instance != null)
+            CoinManager.Instance.OnChangeCoin -= ControllButtonSpendValue;
+    }
     private void Start()
     {
         revealLetterCostText.text = revealLetterCost.ToString();
         showAnswerCostText.text =showAnswerCost.ToString();
+        ControllButtonSpendValue();
     }
     public void RevealOneLetter()
     {
@@ -30,7 +45,8 @@ public class HintManager : MonoBehaviour
 
 
         gameManager.AddRandomLetter();
-        Debug.Log("Harf açma sistemi burada geliştirilebilir.");
+
+        ControllButtonSpendValue();
     }
 
     public void ShowAnswer()
@@ -48,5 +64,13 @@ public class HintManager : MonoBehaviour
        
 
         gameManager.ForceSetInput(question.answer);
+
+        ControllButtonSpendValue();
+    }
+    void ControllButtonSpendValue()
+    {
+        currentCoinAmount = CoinManager.Instance.GetGold();
+        hintLetterButton.interactable = currentCoinAmount >= revealLetterCost ? true : false;
+        showAnswerButton.interactable = currentCoinAmount >= showAnswerCost ? true : false;
     }
 }
