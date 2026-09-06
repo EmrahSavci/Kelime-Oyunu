@@ -22,34 +22,34 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 9896397834107864cbd51c31e9b3668a, type: 3}
   Hint: "Mete'nin asker\xEE d\xFCzeni"
   questions:
-  - question: "Bir i\u015Fi yapmaya karar vermi\u015F ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Bir i\u015Fi yapmaya karar vermi\u015F ki\u015Fi "
     answer: niyetli
     secretRevealIndices: 00000000
-  - question: "Kuvvet ve hareketle ilgili sistem nas\u0131ld\u0131r? "
+  - question: 'Kuvvet ve hareketle ilgili sistem '
     answer: mekanik
     secretRevealIndices: 00000000
-  - question: "Kendi kendini y\xF6netme yetkisine ne denir? "
+  - question: "Kendi kendini y\xF6netme yetkisine "
     answer: otonomi
     secretRevealIndices: 00000000
-  - question: "Bilgileri s\u0131k s\u0131k hat\u0131rlayamayan ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Bilgileri s\u0131k s\u0131k hat\u0131rlayamayan ki\u015Fi "
     answer: unutkan
     secretRevealIndices: 02000000
-  - question: "Bir \xFCr\xFCn\xFCn yap\u0131m\u0131nda kullan\u0131lan madde nedir? "
+  - question: "Bir \xFCr\xFCn\xFCn yap\u0131m\u0131nda kullan\u0131lan madde "
     answer: malzeme
     secretRevealIndices: 02000000
-  - question: "Bask\u0131 alt\u0131nda gergin ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Bask\u0131 alt\u0131nda gergin ki\u015Fi "
     answer: stresli
     secretRevealIndices: 04000000
-  - question: "Kar\u015F\u0131l\u0131kl\u0131 yap\u0131lan konu\u015Fmaya ne denir? "
+  - question: "Kar\u015F\u0131l\u0131kl\u0131 yap\u0131lan konu\u015Fma "
     answer: "s\xF6yle\u015Fi"
     secretRevealIndices: 00000000
-  - question: "Ki\u015Filer aras\u0131ndaki ba\u011Flant\u0131ya ne denir? "
+  - question: "Ki\u015Filer aras\u0131ndaki ba\u011Flant\u0131 "
     answer: irtibat
     secretRevealIndices: 03000000
-  - question: "Bir metni ba\u015Fka dile \xE7evirme i\u015Fi nedir? "
-    answer: "terc\xFCbe"
+  - question: "Bir metni ba\u015Fka dile \xE7evirme i\u015Fi "
+    answer: "terc\xFCme"
     secretRevealIndices: 00000000
-  - question: "Maddi veya manevi k\u0131ymeti y\xFCksek \u015Fey nas\u0131ld\u0131r? "
+  - question: "Maddi veya manevi k\u0131ymeti y\xFCksek \u015Fey "
     answer: "de\u011Ferli"
     secretRevealIndices: 01000000
   goldReward: 10

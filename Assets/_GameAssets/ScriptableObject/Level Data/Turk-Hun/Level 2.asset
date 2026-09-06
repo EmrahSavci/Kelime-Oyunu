@@ -25,19 +25,19 @@ MonoBehaviour:
   - question: "Kalbin at\u0131\u015F ritmine ne denir? "
     answer: NABIZ
     secretRevealIndices: 00000000
-  - question: "G\xF6vdeye giyilen k\u0131sa \xFCst giysi nedir? "
+  - question: "G\xF6vdeye giyilen k\u0131sa \xFCst giysi "
     answer: CEKET
     secretRevealIndices: 01000000
-  - question: "Bankadan geri \xF6denmek \xFCzere al\u0131nan para nedir? "
+  - question: "Bankadan geri \xF6denmek \xFCzere al\u0131nan para "
     answer: "KRED\u0130"
     secretRevealIndices: 02000000
-  - question: "Bir odan\u0131n \xFCst y\xFCzeyi nedir? "
+  - question: "Bir odan\u0131n \xFCst y\xFCzeyi "
     answer: TAVAN
     secretRevealIndices: 00000000
-  - question: "Ritim ve seslerden olu\u015Fan sanat dal\u0131 nedir? "
+  - question: "Ritim ve seslerden olu\u015Fan sanat dal\u0131 "
     answer: "M\xDCZ\u0130K"
     secretRevealIndices: 00000000
-  - question: "Zihinde canland\u0131r\u0131lan d\xFC\u015F\xFCnceye ne denir? "
+  - question: "Zihinde canland\u0131r\u0131lan d\xFC\u015F\xFCnce "
     answer: HAYAL
     secretRevealIndices: 0000000003000000
   goldReward: 10

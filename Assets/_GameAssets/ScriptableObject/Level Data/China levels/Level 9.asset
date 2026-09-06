@@ -21,15 +21,13 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 54af8c91867651f468d24b2cd8885956, type: 3}
   Hint: Takvim
   questions:
-  - question: "Uyu\u015Fmayan iki durum aras\u0131ndaki kar\u015F\u0131tl\u0131k
-      nedir?"
+  - question: "Uyu\u015Fmayan iki durum aras\u0131ndaki kar\u015F\u0131tl\u0131k"
     answer: "\xE7eli\u015Fki"
     secretRevealIndices: 00000000
-  - question: "Bir \xFCr\xFCn\xFCn fiyat\u0131nda yap\u0131lan d\xFC\u015F\xFC\u015F
-      nedir? "
+  - question: "Bir \xFCr\xFCn\xFCn fiyat\u0131nda yap\u0131lan d\xFC\u015F\xFC\u015F "
     answer: indirim
     secretRevealIndices: 03000000
-  - question: "Bir sistemde d\xFCzensizli\u011Fin \xF6l\xE7\xFCs\xFC nedir?"
+  - question: "Bir sistemde d\xFCzensizli\u011Fin \xF6l\xE7\xFCs\xFC"
     answer: "ENTROP\u0130"
     secretRevealIndices: 01000000
   - question: "Kar\u015F\u0131 kenar\u0131n kom\u015Fu kenara oran\u0131 nedir?"
@@ -41,16 +39,16 @@ MonoBehaviour:
   - question: "Hareketle ilgili enerji t\xFCr\xFCne ne denir? "
     answer: kinetik
     secretRevealIndices: 00000000
-  - question: "Bir cismin s\xFCrekli hareketine ne denir? "
+  - question: "Bir cismin s\xFCrekli hareketi "
     answer: "DEV\u0130N\u0130M"
     secretRevealIndices: 02000000
-  - question: "Zaman i\xE7inde toplanan de\u011Fer veya bilgi nedir? "
+  - question: "Zaman i\xE7inde toplanan de\u011Fer veya bilgi "
     answer: birikim
     secretRevealIndices: 01000000
-  - question: "Bir kavram\u0131 ba\u015Fka kavramla anlatma sanat\u0131 nedir? "
+  - question: "Bir kavram\u0131 ba\u015Fka kavramla anlatma sanat\u0131 "
     answer: metafor
     secretRevealIndices: 00000000
-  - question: "Sanatta do\u011Fan\u0131n taklit edilmesi kavram\u0131 nedir? "
+  - question: "Sanatta do\u011Fan\u0131n taklit edilmesi kavram\u0131 "
     answer: "M\u0130MES\u0130S"
     secretRevealIndices: 01000000
   goldReward: 10

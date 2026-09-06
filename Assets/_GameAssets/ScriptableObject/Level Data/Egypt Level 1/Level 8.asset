@@ -39,7 +39,7 @@ MonoBehaviour:
   - question: "Sahnede oynanan sanat dal\u0131 hangisidir?"
     answer: "T\u0130YATRO"
     secretRevealIndices: 04000000
-  - question: "Bilgisayar g\xF6r\xFCnt\xFCs\xFCn\xFC g\xF6steren ekran nedir?"
+  - question: "Bilgisayar g\xF6r\xFCnt\xFCs\xFCn\xFC g\xF6steren ekran"
     answer: "MON\u0130T\xD6R"
     secretRevealIndices: 01000000
   - question: "Madrid hangi \xFClkenin ba\u015Fkentidir? "

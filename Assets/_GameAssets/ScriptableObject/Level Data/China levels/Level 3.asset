@@ -24,17 +24,17 @@ MonoBehaviour:
   - question: "Ger\xE7ek olmayan haber nas\u0131l adland\u0131r\u0131l\u0131r? "
     answer: uyduru
     secretRevealIndices: 03000000
-  - question: "Nak\u0131\u015Fta kuma\u015F\u0131 geren yuvarlak ara\xE7 nedir? "
+  - question: "Nak\u0131\u015Fta kuma\u015F\u0131 geren yuvarlak ara\xE7 "
     answer: kasnak
     secretRevealIndices: 02000000
-  - question: "Belirli i\u015Fe yarayan yard\u0131mc\u0131 par\xE7aya ne denir? "
+  - question: "Belirli i\u015Fe yarayan yard\u0131mc\u0131 par\xE7a "
     answer: aparat
     secretRevealIndices: 02000000
-  - question: "Memleketten uzakta ya\u015Fanan yere ne denir? "
+  - question: "Memleketten uzakta ya\u015Fanan yer "
     answer: gurbet
     secretRevealIndices: 01000000
   - question: "Mal ve hizmetlerin al\u0131n\u0131p sat\u0131ld\u0131\u011F\u0131
-      ortam nedir? "
+      ortam "
     answer: piyasa
     secretRevealIndices: 00000000
   - question: "Kat kat yaprakl\u0131 sebze hangisidir? "

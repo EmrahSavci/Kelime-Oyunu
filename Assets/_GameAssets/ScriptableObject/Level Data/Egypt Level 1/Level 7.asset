@@ -22,13 +22,13 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 6c3b26622e0393444984775fbedeb2fa, type: 3}
   Hint: "M\u0131s\u0131r krali\xE7esi"
   questions:
-  - question: "Avustralya'da ya\u015Fayan z\u0131playan hayvan hangisidir?"
+  - question: "Avustralya'da ya\u015Fayan z\u0131playan hayvan"
     answer: KANGURU
     secretRevealIndices: 00000000
-  - question: "Tropik b\xF6lgelerde yeti\u015Fen uzun a\u011Fa\xE7 hangisidir?"
+  - question: "Tropik b\xF6lgelerde yeti\u015Fen uzun a\u011Fa\xE7"
     answer: "PALM\u0130YE"
     secretRevealIndices: 02000000
-  - question: "G\xFCne\u015F Sistemi'nin en b\xFCy\xFCk gezegeni hangisidir?"
+  - question: "G\xFCne\u015F Sistemi'nin en b\xFCy\xFCk gezegeni"
     answer: "J\xDCP\u0130TER"
     secretRevealIndices: 05000000
   - question: "B\xFCy\xFCk su k\xFCtlelerine ne denir? "
@@ -43,7 +43,7 @@ MonoBehaviour:
   - question: "\xDCfleyerek \xE7al\u0131nan bak\u0131r \xE7alg\u0131 hangisidir?"
     answer: TROMPET
     secretRevealIndices: 00000000
-  - question: "Seyahat i\xE7in kullan\u0131lan \xE7ekilebilir ara\xE7 hangisidir?"
+  - question: "Seyahat i\xE7in kullan\u0131lan \xE7ekilebilir ara\xE7"
     answer: KARAVAN
     secretRevealIndices: 0200000005000000
   goldReward: 10

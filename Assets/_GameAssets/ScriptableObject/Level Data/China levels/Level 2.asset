@@ -20,22 +20,22 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 69a42d17d1283d44289c1749b6560469, type: 3}
   Hint: "Y\xF6netim bi\xE7imi"
   questions:
-  - question: "Ses kayd\u0131 yap\u0131lan manyetik bantl\u0131 ara\xE7 nedir?"
+  - question: "Ses kayd\u0131 yap\u0131lan manyetik bantl\u0131 ara\xE7"
     answer: kaset
     secretRevealIndices: 01000000
   - question: "Olgun \xFCr\xFCnlerin tarladan toplanmas\u0131na ne denir? "
     answer: hasat
     secretRevealIndices: 0000000001000000
-  - question: "Bir odan\u0131n dik s\u0131n\u0131r y\xFCzeyi nedir?"
+  - question: "Bir odan\u0131n dik s\u0131n\u0131r y\xFCzeyi"
     answer: duvar
     secretRevealIndices: 00000000
-  - question: "S\u0131rayla yap\u0131lan bekleme g\xF6revine ne denir? "
+  - question: "S\u0131rayla yap\u0131lan bekleme g\xF6revi "
     answer: "n\xF6bet"
     secretRevealIndices: 00000000
   - question: "Y\u0131l\u0131n d\xF6rd\xFCnc\xFC ay\u0131 hangisidir? "
     answer: nisan
     secretRevealIndices: 04000000
-  - question: "Tren beklenen y\xFCkseltilmi\u015F alana ne denir?\t"
+  - question: "Tren beklenen y\xFCkseltilmi\u015F alan\t"
     answer: peron
     secretRevealIndices: 01000000
   goldReward: 10

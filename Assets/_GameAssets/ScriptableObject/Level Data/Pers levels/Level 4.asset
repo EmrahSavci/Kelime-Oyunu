@@ -22,22 +22,22 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 79a2d72010ea7e445aa112ca70bdb0ee, type: 3}
   Hint: "Pers h\xFCk\xFCmdar\u0131"
   questions:
-  - question: "V\xFCcudu \xF6rten tek par\xE7a k\u0131yafete ne denir? "
+  - question: "V\xFCcudu \xF6rten tek par\xE7a k\u0131yafet "
     answer: "ELB\u0130SE"
     secretRevealIndices: 00000000
-  - question: "Daire \xE7izmeye yarayan ara\xE7 nedir?"
+  - question: "Daire \xE7izmeye yarayan ara\xE7"
     answer: "S\u0130RK\xDCL"
     secretRevealIndices: 00000000
   - question: "Resim yapan sanat\xE7\u0131ya ne denir? "
     answer: RESSAM
     secretRevealIndices: 02000000
-  - question: "Birini sevindirmek i\xE7in verilen \u015Feye ne denir? "
+  - question: "Birini sevindirmek i\xE7in verilen \u015Fey "
     answer: "HED\u0130YE"
     secretRevealIndices: 00000000
-  - question: "Bir \xFClkeyi temsil eden renkli sembol nedir? "
+  - question: "Bir \xFClkeyi temsil eden renkli sembol "
     answer: BAYRAK
     secretRevealIndices: 01000000
-  - question: "Foto\u011Fraf \xE7ekmeye yarayan cihaz nedir? "
+  - question: "Foto\u011Fraf \xE7ekmeye yarayan cihaz "
     answer: KAMERA
     secretRevealIndices: 05000000
   goldReward: 10

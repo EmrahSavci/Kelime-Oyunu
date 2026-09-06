@@ -22,30 +22,28 @@ MonoBehaviour:
   Hint: Pers haneden ismi
   questions:
   - question: "Do\u011Franm\u0131\u015F sebzelerin kar\u0131\u015Ft\u0131r\u0131lmas\u0131yla
-      yap\u0131lan yiyecek nedir? "
+      yap\u0131lan yiyecek "
     answer: SALATA
     secretRevealIndices: 01000000
-  - question: "Ge\xE7mi\u015Ften kalan an\u0131 veya e\u015Fyaya ne denir? "
+  - question: "Ge\xE7mi\u015Ften kalan an\u0131 veya e\u015Fya "
     answer: HATIRA
     secretRevealIndices: 00000000
-  - question: "K\xFCrek veya yelkenle ilerleyen k\xFC\xE7\xFCk tekne nedir? "
+  - question: "K\xFCrek veya yelkenle ilerleyen k\xFC\xE7\xFCk tekne "
     answer: SANDAL
     secretRevealIndices: 01000000
-  - question: "A\u011Fa\xE7larda ya\u015Fayan, insana benzeyen hayvan hangisidir? "
+  - question: "A\u011Fa\xE7larda ya\u015Fayan, insana benzeyen hayvan "
     answer: MAYMUN
     secretRevealIndices: 00000000
-  - question: "Atmosfere girerken \u0131\u015F\u0131k izi olu\u015Fturan g\xF6k cismi
-      nedir? "
+  - question: "Atmosfere girerken \u0131\u015F\u0131k izi olu\u015Fturan g\xF6k cismi "
     answer: METEOR
     secretRevealIndices: 03000000
-  - question: "\xC7ay veya kahve i\xE7ilen k\xFC\xE7\xFCk kap nedir? "
+  - question: "\xC7ay veya kahve i\xE7ilen k\xFC\xE7\xFCk kap "
     answer: "F\u0130NCAN"
     secretRevealIndices: 02000000
-  - question: "Roma \u015Fehrinin bulundu\u011Fu \xFClke hangisidir?"
+  - question: "Roma \u015Fehrinin bulundu\u011Fu \xFClke"
     answer: "\u0130TALYA"
     secretRevealIndices: 00000000
-  - question: "Elde ta\u015F\u0131narak ayd\u0131nlatma sa\u011Flayan alevli ara\xE7
-      nedir? "
+  - question: "Elde ta\u015F\u0131narak ayd\u0131nlatma sa\u011Flayan alevli ara\xE7 "
     answer: "ME\u015EALE"
     secretRevealIndices: 00000000
   goldReward: 10

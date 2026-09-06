@@ -22,29 +22,28 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 2f365d1afb539c6469a4d35d35d8febf, type: 3}
   Hint: "Mevsimlik ya\u015Fam bi\xE7imi"
   questions:
-  - question: "Belirli i\u015Fi yapmakla y\xFCk\xFCml\xFC ki\u015Fi kimdir? "
+  - question: "Belirli i\u015Fi yapmakla y\xFCk\xFCml\xFC ki\u015Fi "
     answer: "G\xD6REVL\u0130"
     secretRevealIndices: 00000000
-  - question: "Toplum i\xE7indeki g\xF6rg\xFC e\u011Fitimine ne denir? "
+  - question: "Toplum i\xE7indeki g\xF6rg\xFC e\u011Fitimi "
     answer: "TERB\u0130YE"
     secretRevealIndices: 01000000
-  - question: "\xDCzerinde paralel \xE7izgiler bulunan y\xFCzey nas\u0131ld\u0131r? "
+  - question: "\xDCzerinde paralel \xE7izgiler bulunan y\xFCzey "
     answer: "\xC7\u0130ZG\u0130L\u0130"
     secretRevealIndices: 00000000
-  - question: "Planl\u0131 bir yap\u0131 i\xE7inde birle\u015Fmi\u015F topluluk nas\u0131ld\u0131r? "
+  - question: "Planl\u0131 bir yap\u0131 i\xE7inde birle\u015Fmi\u015F topluluk "
     answer: "\xD6RG\xDCTL\xDC"
     secretRevealIndices: 00000000
-  - question: "A\xE7\u0131lmas\u0131 engellenmi\u015F kap\u0131 nas\u0131ld\u0131r? "
+  - question: "A\xE7\u0131lmas\u0131 engellenmi\u015F kap\u0131 "
     answer: "K\u0130L\u0130TL\u0130"
     secretRevealIndices: 0000000003000000
-  - question: "Bir konuda g\xF6r\xFC\u015F a\xE7\u0131klayan yaz\u0131l\u0131 metin
-      nedir? "
+  - question: "Bir konuda g\xF6r\xFC\u015F a\xE7\u0131klayan yaz\u0131l\u0131 metin "
     answer: "B\u0130LD\u0130R\u0130"
     secretRevealIndices: 00000000
-  - question: "Herkesin ayn\u0131 haklara sahip olmas\u0131 nedir? "
+  - question: "Herkesin ayn\u0131 haklara sahip olmas\u0131 "
     answer: "E\u015E\u0130TL\u0130K"
     secretRevealIndices: 00000000
-  - question: "Bir g\xF6reve uygun olma yeterlili\u011Fi nedir? "
+  - question: "Bir g\xF6reve uygun olma yeterlili\u011Fi "
     answer: "L\u0130YAKAT"
     secretRevealIndices: 00000000
   goldReward: 10

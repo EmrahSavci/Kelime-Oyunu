@@ -22,36 +22,36 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 9ab3f23b92246684f94f7cadf3d48e24, type: 3}
   Hint: Perslerin toren merkezi
   questions:
-  - question: "Sar\u0131 merkezli, beyaz yaprakl\u0131 \xE7i\xE7ek hangisidir?"
+  - question: "Sar\u0131 merkezli, beyaz yaprakl\u0131 \xE7i\xE7ek"
     answer: PAPATYA
     secretRevealIndices: 00000000
-  - question: "Ba\u015Fkenti Madrid olan \xFClke hangisidir? "
+  - question: "Ba\u015Fkenti Madrid olan \xFClke "
     answer: "\u0130SPANYA"
     secretRevealIndices: 01000000
-  - question: "\xDCfleyerek \xE7al\u0131nan bak\u0131r m\xFCzik aleti hangisidir? "
+  - question: "\xDCfleyerek \xE7al\u0131nan bak\u0131r m\xFCzik aleti "
     answer: TROMPET
     secretRevealIndices: 01000000
   - question: "Dikenli kabu\u011Fu i\xE7inde yenilebilir tohumu bulunan a\u011Fa\xE7
-      meyvesi nedir?"
+      meyvesi"
     answer: KESTANE
     secretRevealIndices: 01000000
-  - question: "Sap\u0131 ve yapraklar\u0131 yemeklerde kullan\u0131lan sebze hangisidir? "
+  - question: "Sap\u0131 ve yapraklar\u0131 yemeklerde kullan\u0131lan sebze "
     answer: "KEREV\u0130Z"
     secretRevealIndices: 02000000
-  - question: "Ma\u011Fazada m\xFC\u015Fterilerin \xF6demesini alan g\xF6revli kimdir?"
+  - question: "Ma\u011Fazada m\xFC\u015Fterilerin \xF6demesini alan g\xF6revli"
     answer: "KAS\u0130YER "
     secretRevealIndices: 02000000
   - question: "\u015Eifal\u0131 s\u0131cak sular\u0131n \xE7evresinde kurulan dinlenme
-      yeri nedir? "
+      yeri "
     answer: KAPLICA
     secretRevealIndices: 02000000
-  - question: "Tropik b\xF6lgelerde yeti\u015Fen uzun g\xF6vdeli a\u011Fa\xE7 hangisidir? "
+  - question: "Tropik b\xF6lgelerde yeti\u015Fen uzun g\xF6vdeli a\u011Fa\xE7 "
     answer: "PALM\u0130YE"
     secretRevealIndices: 00000000
-  - question: "Bir yere konuk olarak gelen ki\u015Fiye ne denir? "
+  - question: "Bir yere konuk olarak gelen ki\u015Fi "
     answer: "M\u0130SAF\u0130R"
     secretRevealIndices: 05000000
-  - question: "K\u0131talar\u0131 ay\u0131ran b\xFCy\xFCk su k\xFCtlesi nedir? "
+  - question: "K\u0131talar\u0131 ay\u0131ran b\xFCy\xFCk su k\xFCtlesi "
     answer: OKYANUS
     secretRevealIndices: 00000000
   goldReward: 10

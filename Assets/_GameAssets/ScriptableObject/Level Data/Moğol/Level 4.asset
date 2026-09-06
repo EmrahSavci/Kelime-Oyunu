@@ -22,10 +22,10 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 24b1f70ecdfa52c4f859050fc8cb5af7, type: 3}
   Hint: "Eski Mo\u011Fol ba\u015Fkenti"
   questions:
-  - question: "G\xF6z kapa\u011F\u0131ndaki k\u0131sa k\u0131llar nedir? "
+  - question: "G\xF6z kapa\u011F\u0131ndaki k\u0131sa k\u0131llar "
     answer: kirpik
     secretRevealIndices: 05000000
-  - question: "Ordudaki en y\xFCksek r\xFCtbelerden biri nedir? "
+  - question: "Ordudaki en y\xFCksek r\xFCtbelerden biri "
     answer: "mar\u015Fal"
     secretRevealIndices: 0100000002000000
   - question: "\xC7ok yolcu ta\u015F\u0131yan kara arac\u0131 nedir? "
@@ -34,10 +34,10 @@ MonoBehaviour:
   - question: "Bir yere k\u0131sa s\xFCreli gitme eylemi nedir? "
     answer: "u\u011Frama"
     secretRevealIndices: 0000000002000000
-  - question: "Keskin g\xF6zl\xFC b\xFCy\xFCk y\u0131rt\u0131c\u0131 ku\u015F hangisidir?"
+  - question: "Keskin g\xF6zl\xFC b\xFCy\xFCk y\u0131rt\u0131c\u0131 ku\u015F"
     answer: kartal
     secretRevealIndices: 0000000001000000
-  - question: "Yere konan yumu\u015Fak oturma deste\u011Fi nedir? "
+  - question: "Yere konan yumu\u015Fak oturma deste\u011Fi "
     answer: minder
     secretRevealIndices: 00000000
   goldReward: 10

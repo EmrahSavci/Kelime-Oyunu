@@ -23,26 +23,25 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: b2ed2020d39cfea4aa21d9367480ab3f, type: 3}
   Hint: "G\xFCvenli ticaret d\xF6nemi"
   questions:
-  - question: "Y\xFCzeyi ini\u015Fli \xE7\u0131k\u0131\u015Fl\u0131 olan \u015Fey
-      nas\u0131ld\u0131r? "
+  - question: "Y\xFCzeyi ini\u015Fli \xE7\u0131k\u0131\u015Fl\u0131 olan \u015Fey "
     answer: DALGALI
     secretRevealIndices: 02000000
-  - question: "En uygun sonucu veren durum nas\u0131ld\u0131r? "
+  - question: 'En uygun sonucu veren durum '
     answer: optimal
     secretRevealIndices: 00000000
-  - question: "\xDCzerinde d\xFC\u011F\xFCmler bulunan ip nas\u0131ld\u0131r?"
+  - question: "\xDCzerinde d\xFC\u011F\xFCmler bulunan ip"
     answer: "d\xFC\u011F\xFCml\xFC"
     secretRevealIndices: 02000000
-  - question: "Belirli s\u0131radaki komutlar b\xFCt\xFCn\xFC nedir?"
+  - question: "Belirli s\u0131radaki komutlar b\xFCt\xFCn\xFC"
     answer: program
     secretRevealIndices: 02000000
-  - question: "Ayd\u0131nlatmas\u0131 olmayan yer nas\u0131ld\u0131r?"
+  - question: "Ayd\u0131nlatmas\u0131 olmayan yer"
     answer: "\u0131\u015F\u0131ks\u0131z"
     secretRevealIndices: 0100000002000000
-  - question: "Bir b\xFCt\xFCn\xFC olu\u015Fturan par\xE7alardan biri nedir? "
+  - question: "Bir b\xFCt\xFCn\xFC olu\u015Fturan par\xE7alardan biri "
     answer: "bile\u015Fen"
     secretRevealIndices: 00000000
-  - question: "Bilginin ba\u015Fka yere iletilmesi nedir? "
+  - question: "Bilginin ba\u015Fka yere iletilmesi "
     answer: "aktar\u0131m"
     secretRevealIndices: 00000000
   - question: "Tehlike ta\u015F\u0131mayan durum nas\u0131ld\u0131r?"
@@ -51,8 +50,7 @@ MonoBehaviour:
   - question: "En d\xFC\u015F\xFCk de\u011Fer nedir?"
     answer: minumum
     secretRevealIndices: 00000000
-  - question: "I\u015F\u0131\u011F\u0131n ortam de\u011Fi\u015Ftirirken y\xF6n de\u011Fi\u015Ftirmesi
-      nedir? "
+  - question: "I\u015F\u0131\u011F\u0131n ortam de\u011Fi\u015Ftirirken y\xF6n de\u011Fi\u015Ftirmesi "
     answer: "k\u0131r\u0131lma"
     secretRevealIndices: 03000000
   goldReward: 10

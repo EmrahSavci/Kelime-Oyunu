@@ -22,27 +22,27 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 5e1814d5245e4b04eb8974c232b849f5, type: 3}
   Hint: "Devlet dan\u0131\u015Fma meclisi"
   questions:
-  - question: "Yem olarak da kullan\u0131lan baklagil hangisidir? "
+  - question: "Yem olarak da kullan\u0131lan baklagil "
     answer: "BUR\xC7AK"
     secretRevealIndices: 0100000002000000
-  - question: "A\u011F\u0131r y\xFCkleri tartan b\xFCy\xFCk terazi nedir? "
+  - question: "A\u011F\u0131r y\xFCkleri tartan b\xFCy\xFCk terazi "
     answer: KANTAR
     secretRevealIndices: 00000000
   - question: "S\xFCr\xFCn\xFCn yaz\u0131n \xE7\u0131kar\u0131ld\u0131\u011F\u0131
-      y\xFCksek otlak nedir? "
+      y\xFCksek otlak "
     answer: YAYLAK
     secretRevealIndices: 02000000
-  - question: "Duyu organlar\u0131nda tepki olu\u015Fturan etken nedir? "
+  - question: "Duyu organlar\u0131nda tepki olu\u015Fturan etken "
     answer: UYARAN
     secretRevealIndices: 00000000
-  - question: "D\xFC\u015F\xFCk kaliteli kahverengi k\xF6m\xFCr t\xFCr\xFC nedir? "
+  - question: "D\xFC\u015F\xFCk kaliteli kahverengi k\xF6m\xFCr t\xFCr\xFC "
     answer: "L\u0130NY\u0130T"
     secretRevealIndices: 00000000
   - question: "Ustan\u0131n \xE7al\u0131\u015Ft\u0131\u011F\u0131 d\xFCz i\u015F
-      y\xFCzeyi nedir? "
+      y\xFCzeyi "
     answer: TEZGAH
     secretRevealIndices: 00000000
-  - question: "S\xFCrt\xFCnmeyle y\xFCzeyin zamanla kayb\u0131 nedir? "
+  - question: "S\xFCrt\xFCnmeyle y\xFCzeyin zamanla kayb\u0131 "
     answer: "A\u015EINMA"
     secretRevealIndices: 05000000
   goldReward: 10

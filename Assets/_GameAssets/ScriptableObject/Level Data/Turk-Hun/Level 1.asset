@@ -24,17 +24,16 @@ MonoBehaviour:
   - question: "Sar\u0131 etli tropik meyve hangisidir? "
     answer: mango
     secretRevealIndices: 00000000
-  - question: "Da\u011F\u0131n veya yolun i\xE7inden ge\xE7en kapal\u0131 ge\xE7it
-      nedir? "
+  - question: "Da\u011F\u0131n veya yolun i\xE7inden ge\xE7en kapal\u0131 ge\xE7it "
     answer: "t\xFCnel"
     secretRevealIndices: 01000000
-  - question: "Yemek servis edilen d\xFCz kap nedir? "
+  - question: "Yemek servis edilen d\xFCz kap "
     answer: tabak
     secretRevealIndices: 00000000
-  - question: "Bebekleri uyutmak i\xE7in s\xF6ylenen ezgi nedir? "
+  - question: "Bebekleri uyutmak i\xE7in s\xF6ylenen ezgi "
     answer: ninni
     secretRevealIndices: 02000000
-  - question: "Sert kabuklu, i\xE7i k\u0131vr\u0131ml\u0131 yemi\u015F nedir? "
+  - question: "Sert kabuklu, i\xE7i k\u0131vr\u0131ml\u0131 yemi\u015F "
     answer: ceviz
     secretRevealIndices: 01000000
   goldReward: 10

@@ -21,23 +21,22 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 763d198dfe8b45141989139359c6b37c, type: 3}
   Hint: "B\xFCy\xFCk imparatorluk kurucusu"
   questions:
-  - question: "\u0130lerlemeyi durduran \u015Feye ne denir? "
+  - question: "\u0130lerlemeyi durduran \u015Fey "
     answer: engel
     secretRevealIndices: 01000000
-  - question: "Bir olay\u0131n yol a\xE7t\u0131\u011F\u0131 kay\u0131p nedir? "
+  - question: "Bir olay\u0131n yol a\xE7t\u0131\u011F\u0131 kay\u0131p "
     answer: 'zarar '
     secretRevealIndices: 00000000
-  - question: "Denize do\u011Fru akan b\xFCy\xFCk su yolu nedir? "
+  - question: "Denize do\u011Fru akan b\xFCy\xFCk su yolu "
     answer: nehir
     secretRevealIndices: 00000000
-  - question: "I\u015F\u0131\u011F\u0131n \xF6n\xFCndeki cismin karanl\u0131k izi
-      nedir? "
+  - question: "I\u015F\u0131\u011F\u0131n \xF6n\xFCndeki cismin karanl\u0131k izi "
     answer: "g\xF6lge"
     secretRevealIndices: 00000000
-  - question: "Paras\u0131n\u0131 harcamaktan ka\xE7\u0131nan ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Paras\u0131n\u0131 harcamaktan ka\xE7\u0131nan ki\u015Fi "
     answer: cimri
     secretRevealIndices: 00000000
-  - question: "Masallardaki sihirli i\xE7ecek nedir?"
+  - question: "Masallardaki sihirli i\xE7ecek"
     answer: iksir
     secretRevealIndices: 03000000
   goldReward: 10

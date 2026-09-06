@@ -22,19 +22,19 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 68b6eb94f2b335c4fb2cc70c8302eacd, type: 3}
   Hint: "Bozk\u0131r\u0131n sava\u015F\xE7\u0131 halk\u0131"
   questions:
-  - question: "Giysiyi kapatan k\xFC\xE7\xFCk par\xE7a nedir? "
+  - question: "Giysiyi kapatan k\xFC\xE7\xFCk par\xE7a "
     answer: "d\xFC\u011Fme"
     secretRevealIndices: 02000000
-  - question: "Olgunla\u015Fmam\u0131\u015F ek\u015Fi \xFCz\xFCm nedir? "
+  - question: "Olgunla\u015Fmam\u0131\u015F ek\u015Fi \xFCz\xFCm "
     answer: koruk
     secretRevealIndices: 01000000
-  - question: "\u0130ki kabuklu deniz \xFCr\xFCn\xFC nedir? "
+  - question: "\u0130ki kabuklu deniz \xFCr\xFCn\xFC "
     answer: midye
     secretRevealIndices: 00000000
-  - question: "Ara\xE7lar\u0131n tan\u0131t\u0131m numaras\u0131 bulunan levha nedir? "
+  - question: "Ara\xE7lar\u0131n tan\u0131t\u0131m numaras\u0131 bulunan levha "
     answer: plaka
     secretRevealIndices: 01000000
-  - question: "Yap\u0131y\u0131 ta\u015F\u0131yan dikey destek nedir? "
+  - question: "Yap\u0131y\u0131 ta\u015F\u0131yan dikey destek "
     answer: kolon
     secretRevealIndices: 03000000
   goldReward: 10

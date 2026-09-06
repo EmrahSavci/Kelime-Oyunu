@@ -20,25 +20,22 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 6a7c5308d408d46408597343fef0b716, type: 3}
   Hint: "Perslerde idari i\u015Flerden sorumlu ki\u015Fi"
   questions:
-  - question: "\u0130\xE7eceklerin s\u0131cakl\u0131\u011F\u0131n\u0131 koruyan kap
-      nedir? "
+  - question: "\u0130\xE7eceklerin s\u0131cakl\u0131\u011F\u0131n\u0131 koruyan kap "
     answer: 'TERMOS '
     secretRevealIndices: 00000000
-  - question: "Peteklerde ya\u015Fayan bal \xFCretici canl\u0131lar nelerdir? "
+  - question: "Peteklerde ya\u015Fayan bal \xFCretici canl\u0131lar "
     answer: ARILAR
     secretRevealIndices: 04000000
-  - question: 'Su koymaya yarayan kulplu kaba ne denir? '
+  - question: 'Su koymaya yarayan kulplu kap '
     answer: "S\xDCRAH\u0130"
     secretRevealIndices: 00000000
-  - question: "Benekli k\xFCrk\xFCyle tan\u0131nan b\xFCy\xFCk y\u0131rt\u0131c\u0131
-      hangisidir? "
+  - question: "Benekli k\xFCrk\xFCyle tan\u0131nan b\xFCy\xFCk y\u0131rt\u0131c\u0131 "
     answer: leopar
     secretRevealIndices: 05000000
-  - question: "Bitkilerin yeti\u015Fti\u011Fi yer kabu\u011Funun \xFCst b\xF6l\xFCm\xFC
-      nedir?"
+  - question: "Bitkilerin yeti\u015Fti\u011Fi yer kabu\u011Funun \xFCst b\xF6l\xFCm\xFC"
     answer: TOPRAK
     secretRevealIndices: 02000000
-  - question: "Ba\u015Fkenti Luanda olan Afrika \xFClkesi hangisidir? "
+  - question: "Ba\u015Fkenti Luanda olan Afrika \xFClkesi "
     answer: ANGOLA
     secretRevealIndices: 00000000
   goldReward: 10

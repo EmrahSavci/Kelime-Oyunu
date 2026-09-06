@@ -21,27 +21,25 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: b04ee43b5c0ef8749be81a7d3afcd3b2, type: 3}
   Hint: "\xC7in i\xE7in \xF6nemli simge"
   questions:
-  - question: "\u0130pliklerin \xE7apraz ge\xE7irilmesiyle yap\u0131lan kuma\u015F
-      nedir? "
+  - question: "\u0130pliklerin \xE7apraz ge\xE7irilmesiyle yap\u0131lan kuma\u015F "
     answer: dokuma
     secretRevealIndices: 00000000
-  - question: "Suyu kirlerden temizleme i\u015Flemine ne denir? "
+  - question: "Suyu kirlerden temizleme i\u015Flemi "
     answer: "ar\u0131tma"
     secretRevealIndices: 00000000
-  - question: "Bilgi ve beceri kazand\u0131rma s\xFCreci nedir? "
+  - question: "Bilgi ve beceri kazand\u0131rma s\xFCreci "
     answer: "e\u011Fitim"
     secretRevealIndices: 00000000
-  - question: "Anlamca birbirinin tersi olan \u015Fey nas\u0131ld\u0131r? "
+  - question: "Anlamca birbirinin tersi olan \u015Fey "
     answer: "kar\u015F\u0131t"
     secretRevealIndices: 02000000
-  - question: "Beklenen sonu\xE7 al\u0131nmay\u0131nca ya\u015Fanan \xFCz\xFCnt\xFC
-      nedir? "
+  - question: "Beklenen sonu\xE7 al\u0131nmay\u0131nca ya\u015Fanan \xFCz\xFCnt\xFC "
     answer: "h\xFCsran"
     secretRevealIndices: 00000000
-  - question: "Ola\u011Fan\xFCst\xFC olaylar i\xE7eren eski \xF6yk\xFC nedir? \t"
+  - question: "Ola\u011Fan\xFCst\xFC olaylar i\xE7eren eski \xF6yk\xFC\t"
     answer: efsane
     secretRevealIndices: 00000000
-  - question: "S\u0131cak su p\xFCsk\xFCrten masaj havuzu nedir? "
+  - question: "S\u0131cak su p\xFCsk\xFCrten masaj havuzu "
     answer: jakuzi
     secretRevealIndices: 00000000
   goldReward: 10

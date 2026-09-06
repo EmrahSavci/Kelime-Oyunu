@@ -21,22 +21,22 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: c7d1b89efe1b87741a3808bbe089be98, type: 3}
   Hint: "H\xFCk\xFCmdar"
   questions:
-  - question: "Ekmek ve yemek pi\u015Firilen kapal\u0131 b\xF6l\xFCme ne denir? "
+  - question: "Ekmek ve yemek pi\u015Firilen kapal\u0131 b\xF6l\xFCm "
     answer: FIRIN
     secretRevealIndices: 02000000
   - question: "B\xFCy\xFCk tuzlu su k\xFCtlesine ne denir? "
     answer: "DEN\u0130Z"
     secretRevealIndices: 00000000
-  - question: "Halka bi\xE7imindeki susaml\u0131 yiyecek hangisidir? "
+  - question: "Halka bi\xE7imindeki susaml\u0131 yiyecek "
     answer: "S\u0130M\u0130T"
     secretRevealIndices: 03000000
-  - question: "G\xF6ky\xFCz\xFCndeki beyaz veya gri olu\u015Fum nedir? "
+  - question: "G\xF6ky\xFCz\xFCndeki beyaz veya gri olu\u015Fum "
     answer: BULUT
     secretRevealIndices: 01000000
-  - question: "\xC7i\u011Fnenen tatl\u0131 ve esnek yiyecek hangisidir? "
+  - question: "\xC7i\u011Fnenen tatl\u0131 ve esnek yiyecek "
     answer: SAKIZ
     secretRevealIndices: 00000000
-  - question: "Yaz\u0131 yazmaya yarayan ara\xE7 nedir?"
+  - question: "Yaz\u0131 yazmaya yarayan ara\xE7"
     answer: KALEM
     secretRevealIndices: 01000000
   goldReward: 10

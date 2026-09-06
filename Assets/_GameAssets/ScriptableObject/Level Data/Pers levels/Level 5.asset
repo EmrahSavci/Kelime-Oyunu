@@ -21,23 +21,23 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 652d4e327c923814cae0a8c0b9ab461e, type: 3}
   Hint: "\u0130ran halk\u0131"
   questions:
-  - question: "S\xFCtten yap\u0131lan tuzlu yiyecek hangisidir? "
+  - question: "S\xFCtten yap\u0131lan tuzlu yiyecek "
     answer: "PEYN\u0130R"
     secretRevealIndices: 01000000
-  - question: "Y\xF6n bulmak i\xE7in kullan\u0131lan ara\xE7 nedir? "
+  - question: "Y\xF6n bulmak i\xE7in kullan\u0131lan ara\xE7 "
     answer: PUSULA
     secretRevealIndices: 02000000
   - question: "\u015Eapkal\u0131 yap\u0131s\u0131yla tan\u0131nan, baz\u0131 t\xFCrleri
-      yenilen canl\u0131 nedir? "
+      yenilen canl\u0131 "
     answer: MANTAR
     secretRevealIndices: 05000000
-  - question: "Turuncu-siyah \xE7izgili b\xFCy\xFCk y\u0131rt\u0131c\u0131 hangisidir?"
+  - question: "Turuncu-siyah \xE7izgili b\xFCy\xFCk y\u0131rt\u0131c\u0131"
     answer: KAPLAN
     secretRevealIndices: 02000000
-  - question: "Uzun boyunlu Afrika hayvan\u0131 hangisidir?"
+  - question: "Uzun boyunlu Afrika hayvan\u0131"
     answer: "Z\xDCRAFA"
     secretRevealIndices: 02000000
-  - question: "D\xFCnyan\u0131n en b\xFCy\xFCk deniz memelisi hangisidir?"
+  - question: "D\xFCnyan\u0131n en b\xFCy\xFCk deniz memelisi"
     answer: "BAL\u0130NA"
     secretRevealIndices: 02000000
   - question: "Daire bi\xE7imindeki kapal\u0131 \u015Fekle ne denir?"

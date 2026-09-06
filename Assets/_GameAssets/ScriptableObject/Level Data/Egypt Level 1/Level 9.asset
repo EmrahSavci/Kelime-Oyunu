@@ -24,19 +24,19 @@ MonoBehaviour:
   - question: "Haber toplayan ki\u015Fiye ne denir?"
     answer: "HABERC\u0130"
     secretRevealIndices: 00000000
-  - question: "\xC7\xF6mlek yap\u0131m\u0131nda kullan\u0131lan malzeme nedir?"
+  - question: "\xC7\xF6mlek yap\u0131m\u0131nda kullan\u0131lan malzeme"
     answer: "SERAM\u0130K"
     secretRevealIndices: 05000000
-  - question: "Bilgisayar programlar\u0131n\u0131n genel ad\u0131 nedir?"
+  - question: "Bilgisayar programlar\u0131n\u0131n genel ad\u0131"
     answer: YAZILIM
     secretRevealIndices: 00000000
   - question: "U\xE7amayan kutup ku\u015Fu hangisidir?"
     answer: PENGUEN
     secretRevealIndices: 05000000
-  - question: "Koloni halinde ya\u015Fayan b\xF6cek hangisidir?"
+  - question: "Koloni halinde ya\u015Fayan b\xF6cek"
     answer: KARINCA
     secretRevealIndices: 02000000
-  - question: "K\u0131talar\u0131 ay\u0131ran b\xFCy\xFCk su k\xFCtlesi nedir? "
+  - question: "K\u0131talar\u0131 ay\u0131ran b\xFCy\xFCk su k\xFCtlesi "
     answer: OKYANUS
     secretRevealIndices: 00000000
   - question: "Avustralya'n\u0131n z\u0131playan hayvan\u0131 hangisidir?"
@@ -45,7 +45,7 @@ MonoBehaviour:
   - question: "Tropik b\xF6lgelerde yeti\u015Fen a\u011Fa\xE7 hangisidir?"
     answer: "PALM\u0130YE"
     secretRevealIndices: 0200000004000000
-  - question: "\u015Eiddetli r\xFCzg\xE2rl\u0131 hava olay\u0131 nedir? "
+  - question: "\u015Eiddetli r\xFCzg\xE2rl\u0131 hava olay\u0131 "
     answer: FIRTINA
     secretRevealIndices: 00000000
   goldReward: 10

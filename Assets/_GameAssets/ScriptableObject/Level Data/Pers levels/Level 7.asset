@@ -23,31 +23,30 @@ MonoBehaviour:
   Hint: "Ula\u015F\u0131m yolu"
   questions:
   - question: "Odaya \u0131\u015F\u0131k ve hava girmesini sa\u011Flayan caml\u0131
-      a\xE7\u0131kl\u0131k nedir? "
+      a\xE7\u0131kl\u0131k "
     answer: PENCERE
     secretRevealIndices: 05000000
-  - question: "Hastalar\u0131n tedavi edildi\u011Fi kurum neresidir? "
+  - question: "Hastalar\u0131n tedavi edildi\u011Fi kurum "
     answer: HASTANE
     secretRevealIndices: 01000000
   - question: "Uzak ki\u015Filerle konu\u015Fmay\u0131 sa\u011Flayan ileti\u015Fim
-      arac\u0131 nedir? "
+      arac\u0131 "
     answer: TELEFON
     secretRevealIndices: 02000000
-  - question: "Binalardaki odalar\u0131 birbirine ba\u011Flayan uzun ge\xE7it nedir? "
+  - question: "Binalardaki odalar\u0131 birbirine ba\u011Flayan uzun ge\xE7it "
     answer: "KOR\u0130DOR"
     secretRevealIndices: 05000000
-  - question: "\u0130pu\xE7lar\u0131yla kelimelerin bulundu\u011Fu zihin oyunu nedir? "
+  - question: "\u0130pu\xE7lar\u0131yla kelimelerin bulundu\u011Fu zihin oyunu "
     answer: BULMACA
     secretRevealIndices: 01000000
   - question: "Oyuncular\u0131n sahnede canland\u0131rma yapt\u0131\u011F\u0131 sanat
-      dal\u0131 nedir? "
+      dal\u0131 "
     answer: "T\u0130YATRO"
     secretRevealIndices: 02000000
-  - question: "E\u015Fyalar\u0131 bir yerden ba\u015Fka yere ta\u015F\u0131ma i\u015Fine
-      ne denir? "
+  - question: "E\u015Fyalar\u0131 bir yerden ba\u015Fka yere ta\u015F\u0131ma i\u015Fi "
     answer: "NAKL\u0130YE"
     secretRevealIndices: 03000000
-  - question: "Avustralya'da ya\u015Fayan keseli hayvan hangisidir? "
+  - question: "Avustralya'da ya\u015Fayan keseli hayvan "
     answer: KANGURU
     secretRevealIndices: 00000000
   goldReward: 10

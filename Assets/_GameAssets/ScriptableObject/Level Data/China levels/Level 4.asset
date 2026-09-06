@@ -28,16 +28,16 @@ MonoBehaviour:
   - question: "Kayg\u0131l\u0131 ve rahat olmayan ki\u015Fi nas\u0131ld\u0131r? "
     answer: gergin
     secretRevealIndices: 03000000
-  - question: "B\xFCy\xFCk sava\u015F gemileri toplulu\u011Funa ne denir? \t"
+  - question: "B\xFCy\xFCk sava\u015F gemileri toplulu\u011Fu \t"
     answer: armada
     secretRevealIndices: 03000000
-  - question: "A\xE7\u0131k havada yap\u0131lan yemekli geziye ne denir? "
+  - question: "A\xE7\u0131k havada yap\u0131lan yemekli gezi "
     answer: piknik
     secretRevealIndices: 00000000
-  - question: "Hareket enerjisini elektri\u011Fe \xE7eviren d\xFCzenek nedir? "
+  - question: "Hareket enerjisini elektri\u011Fe \xE7eviren d\xFCzenek "
     answer: dinamo
     secretRevealIndices: 00000000
-  - question: "M\xFCzisyenlerin topluluk \xF6n\xFCndeki g\xF6sterisi nedir? "
+  - question: "M\xFCzisyenlerin topluluk \xF6n\xFCndeki g\xF6sterisi "
     answer: konser
     secretRevealIndices: 01000000
   goldReward: 10

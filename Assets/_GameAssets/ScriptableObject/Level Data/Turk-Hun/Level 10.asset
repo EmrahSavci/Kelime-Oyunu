@@ -22,35 +22,35 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: c4245bcfbcba5e840b0375a1b3ba3951, type: 3}
   Hint: "Bozk\u0131rdaki b\xFCy\xFCk g\xFC\xE7"
   questions:
-  - question: "S\u0131v\u0131 bas\u0131nc\u0131yla \xE7al\u0131\u015Fan sistem nas\u0131ld\u0131r? "
+  - question: "S\u0131v\u0131 bas\u0131nc\u0131yla \xE7al\u0131\u015Fan sistem "
     answer: hidrolik
     secretRevealIndices: 00000000
-  - question: "Bir kurama dayanan yakla\u015F\u0131m nas\u0131ld\u0131r? "
+  - question: "Bir kurama dayanan yakla\u015F\u0131m "
     answer: kuramsal
     secretRevealIndices: 01000000
-  - question: "Sinir sistemi hastal\u0131klar\u0131n\u0131 inceleyen dal nedir? "
+  - question: "Sinir sistemi hastal\u0131klar\u0131n\u0131 inceleyen dal "
     answer: "n\xF6roloji"
     secretRevealIndices: 00000000
-  - question: "Belirli bir s\u0131ras\u0131 olmayan \u015Fey nas\u0131ld\u0131r? "
+  - question: "Belirli bir s\u0131ras\u0131 olmayan \u015Fey "
     answer: "d\xFCzensiz"
     secretRevealIndices: 00000000
   - question: "Bir yerdeki t\xFCm varl\u0131klar\u0131n ayr\u0131nt\u0131l\u0131
-      listesi nedir? "
+      listesi "
     answer: envanter
     secretRevealIndices: 00000000
-  - question: "Beklenen \xFCretimi sa\u011Flamayan s\xFCre\xE7 nas\u0131ld\u0131r? "
+  - question: "Beklenen \xFCretimi sa\u011Flamayan s\xFCre\xE7 "
     answer: verimsiz
     secretRevealIndices: 00000000
-  - question: "Resm\xEE kullan\u0131m izni bulunan \xFCr\xFCn nas\u0131ld\u0131r? "
+  - question: "Resm\xEE kullan\u0131m izni bulunan \xFCr\xFCn "
     answer: "lisansl\u0131"
     secretRevealIndices: 00000000
-  - question: "B\xFCt\xFCn insanl\u0131\u011F\u0131 kapsayan de\u011Fer nas\u0131ld\u0131r? "
+  - question: "B\xFCt\xFCn insanl\u0131\u011F\u0131 kapsayan de\u011Fer "
     answer: evrensel
     secretRevealIndices: 03000000
-  - question: "Kesin bir anlam\u0131 belirlenmemi\u015F kavram nas\u0131ld\u0131r? "
+  - question: "Kesin bir anlam\u0131 belirlenmemi\u015F kavram "
     answer: "tan\u0131ms\u0131z"
     secretRevealIndices: 00000000
-  - question: "Bir i\u015Flemin uygulan\u0131\u015F\u0131yla ilgili y\xF6ntem nas\u0131ld\u0131r? "
+  - question: "Bir i\u015Flemin uygulan\u0131\u015F\u0131yla ilgili y\xF6ntem "
     answer: "i\u015Flemsel"
     secretRevealIndices: 00000000
   goldReward: 10

@@ -35,7 +35,7 @@ MonoBehaviour:
   - question: "\xC7ama\u015F\u0131r\u0131 ipe tutturmaya yarayan ara\xE7"
     answer: mandal
     secretRevealIndices: 02000000
-  - question: "A\u011F\u0131r ve yumu\u015Fak bir meta"
+  - question: "A\u011F\u0131r ve yumu\u015Fak bir metal"
     answer: "kur\u015Fun"
     secretRevealIndices: 00000000
   - question: "Eski M\u0131s\u0131r\u2019da yap\u0131larda kullan\u0131lan ta\u015F

@@ -22,37 +22,34 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: ea2d42e88de20ca4f85d0ae1b461e93b, type: 3}
   Hint: "\u0130mparatorluk saray\u0131"
   questions:
-  - question: "Bir \xF6yk\xFCy\xFC aktaran ki\u015Fi veya sese ne denir? "
+  - question: "Bir \xF6yk\xFCy\xFC aktaran ki\u015Fi veya sese "
     answer: "anlat\u0131c\u0131"
     secretRevealIndices: 03000000
-  - question: "B\xFCk\xFCl\xFCp eski h\xE2line d\xF6nme \xF6zelli\u011Fi nedir? "
+  - question: "B\xFCk\xFCl\xFCp eski h\xE2line d\xF6nme \xF6zelli\u011Fi "
     answer: esneklik
     secretRevealIndices: 03000000
-  - question: "\u0130ki yar\u0131s\u0131 birbirinin aynas\u0131 olan \u015Fekil nas\u0131ld\u0131r?"
+  - question: "\u0130ki yar\u0131s\u0131 birbirinin aynas\u0131 olan \u015Fekil"
     answer: simetri
     secretRevealIndices: 00000000
-  - question: "Bir yerin deniz seviyesine g\xF6re y\xFCksekli\u011Fi nedir? "
+  - question: "Bir yerin deniz seviyesine g\xF6re y\xFCksekli\u011Fi "
     answer: "y\xFCkselti"
     secretRevealIndices: 00000000
-  - question: "E\u011Fitim ve ara\u015Ft\u0131rmayla ilgili \xE7al\u0131\u015Fma
-      nas\u0131ld\u0131r?"
+  - question: "E\u011Fitim ve ara\u015Ft\u0131rmayla ilgili \xE7al\u0131\u015Fma"
     answer: akademik
     secretRevealIndices: 02000000
-  - question: "Bir hedef i\xE7in kurulan uzun vadeli plan nedir? "
+  - question: "Bir hedef i\xE7in kurulan uzun vadeli plan "
     answer: strateji
     secretRevealIndices: 02000000
-  - question: "Bir davran\u0131\u015Fa verilen yan\u0131t veya bedel nedir?"
+  - question: "Bir davran\u0131\u015Fa verilen yan\u0131t veya bedel"
     answer: "kar\u015F\u0131l\u0131k"
     secretRevealIndices: 00000000
-  - question: "Bir eserin g\xFC\xE7l\xFC ve zay\u0131f y\xF6nlerini inceleyen yaz\u0131
-      nedir? "
+  - question: "Bir eserin g\xFC\xE7l\xFC ve zay\u0131f y\xF6nlerini inceleyen yaz\u0131 "
     answer: "ele\u015Ftiri"
     secretRevealIndices: 03000000
-  - question: "Uyumlu titre\u015Fimlerle ilgili yap\u0131 nas\u0131ld\u0131r? "
+  - question: "Uyumlu titre\u015Fimlerle ilgili yap\u0131 "
     answer: harmonik
     secretRevealIndices: 00000000
-  - question: "Ger\xE7ekte olmayan\u0131 varm\u0131\u015F gibi g\xF6steren yan\u0131lsama
-      nedir? "
+  - question: "Ger\xE7ekte olmayan\u0131 varm\u0131\u015F gibi g\xF6steren yan\u0131lsama "
     answer: "ill\xFCzyon"
     secretRevealIndices: 00000000
   goldReward: 10

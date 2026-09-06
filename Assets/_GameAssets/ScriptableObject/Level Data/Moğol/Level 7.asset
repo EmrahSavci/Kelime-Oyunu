@@ -21,29 +21,28 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 7f12280e2a2fff44ca75ae71de240c36, type: 3}
   Hint: "Bat\u0131daki Mo\u011Fol devleti"
   questions:
-  - question: "Ge\xE7mi\u015Fi ya\u015Fatmak i\xE7in dikilen yap\u0131lar nelerdir?"
+  - question: "Ge\xE7mi\u015Fi ya\u015Fatmak i\xE7in dikilen yap\u0131lar"
     answer: "an\u0131tlar"
     secretRevealIndices: 00000000
-  - question: "Miktar\u0131 s\u0131n\u0131rland\u0131r\u0131lm\u0131\u015F \u015Fey
-      nas\u0131ld\u0131r? "
+  - question: "Miktar\u0131 s\u0131n\u0131rland\u0131r\u0131lm\u0131\u015F \u015Fey "
     answer: limitli
     secretRevealIndices: 05000000
-  - question: "S\xF6zleri birbiriyle \xE7eli\u015Fmeyen ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "S\xF6zleri birbiriyle \xE7eli\u015Fmeyen ki\u015Fi "
     answer: "tutarl\u0131"
     secretRevealIndices: 02000000
-  - question: "Bilgisayarda \xE7al\u0131\u015Fan programlar b\xFCt\xFCn\xFC nedir? "
+  - question: "Bilgisayarda \xE7al\u0131\u015Fan programlar b\xFCt\xFCn\xFC "
     answer: "yaz\u0131l\u0131m"
     secretRevealIndices: 03000000
-  - question: "Bilgisayar\u0131n fiziksel par\xE7alar\u0131 b\xFCt\xFCn\xFC nedir? "
+  - question: "Bilgisayar\u0131n fiziksel par\xE7alar\u0131 b\xFCt\xFCn\xFC "
     answer: "donan\u0131m"
     secretRevealIndices: 0200000001000000
-  - question: "D\xFCzenli vuru\u015Flara sahip m\xFCzik nas\u0131ld\u0131r? "
+  - question: "D\xFCzenli vuru\u015Flara sahip m\xFCzik "
     answer: rimitli
     secretRevealIndices: 00000000
-  - question: "Bilgi almak i\xE7in g\xF6r\xFC\u015Fme eylemi nedir? "
+  - question: "Bilgi almak i\xE7in g\xF6r\xFC\u015Fme eylemi "
     answer: "dan\u0131\u015Fma"
     secretRevealIndices: 00000000
-  - question: "Bir i\u015Fi iyi yapma becerisi nedir? "
+  - question: "Bir i\u015Fi iyi yapma becerisi "
     answer: "ustal\u0131k"
     secretRevealIndices: 00000000
   goldReward: 10

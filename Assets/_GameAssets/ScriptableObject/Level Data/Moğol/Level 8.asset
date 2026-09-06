@@ -22,28 +22,28 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 5b505303489ca4742be291a92f711aad, type: 3}
   Hint: "H\u0131zl\u0131 haberle\u015Fme a\u011F\u0131"
   questions:
-  - question: "Kitaplar\u0131 yay\u0131mlayan ki\u015Fi kimdir?"
+  - question: "Kitaplar\u0131 yay\u0131mlayan ki\u015Fi"
     answer: "yay\u0131nc\u0131"
     secretRevealIndices: 02000000
-  - question: "Bir \xFCr\xFCn i\xE7in yap\u0131lan toplam harcama nedir? "
+  - question: "Bir \xFCr\xFCn i\xE7in yap\u0131lan toplam harcama"
     answer: maliyet
     secretRevealIndices: 0100000000000000
-  - question: "Rakamlarla ifade edilen veri nas\u0131ld\u0131r? "
+  - question: Rakamlarla ifade edilen veri
     answer: "say\u0131sal"
     secretRevealIndices: 00000000
-  - question: "Varl\u0131klar\u0131 kar\u015F\u0131layan s\xF6zc\xFCkler nelerdir? "
+  - question: "Varl\u0131klar\u0131 kar\u015F\u0131layan s\xF6zc\xFCkler "
     answer: isimler
     secretRevealIndices: 0000000001000000
-  - question: "Bir olaya sert kar\u015F\u0131l\u0131k veren ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Bir olaya sert kar\u015F\u0131l\u0131k veren ki\u015Fi"
     answer: tepkili
     secretRevealIndices: 00000000
-  - question: "Bir sisteme b\xFCt\xFCnle\u015Fmi\u015F par\xE7a nas\u0131ld\u0131r?"
+  - question: "Bir sisteme b\xFCt\xFCnle\u015Fmi\u015F par\xE7a"
     answer: entegre
     secretRevealIndices: 03000000
-  - question: "Yeni \u015Feyleri \xF6\u011Frenmek isteyen ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Yeni \u015Feyleri \xF6\u011Frenmek isteyen ki\u015Fi "
     answer: "merakl\u0131"
     secretRevealIndices: 00000000
-  - question: "Duyma duyusuyla ilgili \xF6zellik nas\u0131ld\u0131r? "
+  - question: "Duyma duyusuyla ilgili \xF6zellik "
     answer: "i\u015Fitsel"
     secretRevealIndices: 00000000
   goldReward: 10

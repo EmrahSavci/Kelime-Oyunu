@@ -21,30 +21,28 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 5d620f53ada6f234185ca165068e6963, type: 3}
   Hint: "Avrupa'n\u0131n g\xFC\xE7l\xFC h\xFCk\xFCmdar\u0131"
   questions:
-  - question: "Tanr\u0131ya y\xF6nelerek yap\u0131lan din\xEE davran\u0131\u015F
-      nedir? "
+  - question: "Tanr\u0131ya y\xF6nelerek yap\u0131lan din\xEE davran\u0131\u015F "
     answer: ibadet
     secretRevealIndices: 00000000
-  - question: "Vurularak \xE7al\u0131nan b\xFCy\xFCk davul t\xFCr\xFC nedir? "
+  - question: "Vurularak \xE7al\u0131nan b\xFCy\xFCk davul t\xFCr\xFC "
     answer: tamtam
     secretRevealIndices: 03000000
-  - question: "Hristiyanlar\u0131n ibadet etti\u011Fi yap\u0131 nedir? "
+  - question: "Hristiyanlar\u0131n ibadet etti\u011Fi yap\u0131 "
     answer: kilise
     secretRevealIndices: 02000000
-  - question: "\xDCzerinde \xE7ok say\u0131da a\u011Fa\xE7 bulunan yer nas\u0131ld\u0131r? "
+  - question: "\xDCzerinde \xE7ok say\u0131da a\u011Fa\xE7 bulunan yer "
     answer: "a\u011Fa\xE7l\u0131"
     secretRevealIndices: 02000000
-  - question: "Taneleri elemek i\xE7in kullan\u0131lan delikli ara\xE7 nedir? "
+  - question: "Taneleri elemek i\xE7in kullan\u0131lan delikli ara\xE7 "
     answer: kalbur
     secretRevealIndices: 02000000
-  - question: "\u0130ki miktar aras\u0131ndaki orana ne denir? "
+  - question: "\u0130ki miktar aras\u0131ndaki oran "
     answer: nispet
     secretRevealIndices: 03000000
-  - question: "Y\u0131k\u0131lm\u0131\u015F eski yap\u0131 kal\u0131nt\u0131s\u0131na
-      ne denir? "
+  - question: "Y\u0131k\u0131lm\u0131\u015F eski yap\u0131 kal\u0131nt\u0131s\u0131 "
     answer: harabe
     secretRevealIndices: 0000000003000000
-  - question: 'Keskin kokulu tohum baharat hangisidir? '
+  - question: 'Keskin kokulu tohum baharat '
     answer: anason
     secretRevealIndices: 02000000
   goldReward: 10

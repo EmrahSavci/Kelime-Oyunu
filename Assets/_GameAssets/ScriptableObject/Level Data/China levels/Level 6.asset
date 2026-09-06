@@ -42,8 +42,7 @@ MonoBehaviour:
   - question: "Birbirini e\u011Fik bi\xE7imde kesen \xE7izgiler nas\u0131ld\u0131r? "
     answer: "\xE7apraz"
     secretRevealIndices: 00000000
-  - question: "Bulutlar aras\u0131nda olu\u015Fan ani \u0131\u015F\u0131k parlamas\u0131
-      nedir? "
+  - question: "Bulutlar aras\u0131nda olu\u015Fan ani \u0131\u015F\u0131k parlamas\u0131 "
     answer: "\u015Fim\u015Fek"
     secretRevealIndices: 01000000
   - question: "Yer kabu\u011Fundaki sars\u0131nt\u0131ya ne denir? "

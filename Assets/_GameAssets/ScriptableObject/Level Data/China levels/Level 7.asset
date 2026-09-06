@@ -21,28 +21,28 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: de9c22c68138adf49a2a08969aaa18e3, type: 3}
   Hint: Ticaret yolu
   questions:
-  - question: "D\xF6nerek hava veya iti\u015F sa\u011Flayan par\xE7a nedir?"
+  - question: "D\xF6nerek hava veya iti\u015F sa\u011Flayan par\xE7a"
     answer: pervane
     secretRevealIndices: 00000000
-  - question: "\u0130yi vakit ge\xE7irmek i\xE7in yap\u0131lan etkinlik nedir? "
+  - question: "\u0130yi vakit ge\xE7irmek i\xE7in yap\u0131lan etkinlik "
     answer: "e\u011Flence"
     secretRevealIndices: 03000000
-  - question: "\u0130yi vakit ge\xE7irmek i\xE7in yap\u0131lan etkinlik nedir? "
+  - question: "Kar veya topra\u011F\u0131 k\xFCrekle ta\u015F\u0131mak"
     answer: "k\xFCremek"
     secretRevealIndices: 00000000
-  - question: "\u015Eans getirmedi\u011Fine inan\u0131lan \u015Fey nas\u0131ld\u0131r? "
+  - question: "\u015Eans getirmedi\u011Fine inan\u0131lan \u015Fey "
     answer: "u\u011Fursuz"
     secretRevealIndices: 02000000
-  - question: "Bir yap\u0131n\u0131n d\xFCzeniyle ilgili \xF6zellik nas\u0131ld\u0131r? "
+  - question: "Bir yap\u0131n\u0131n d\xFCzeniyle ilgili \xF6zellik "
     answer: "yap\u0131sal"
     secretRevealIndices: 00000000
-  - question: "Metalleri lehimle birle\u015Ftiren usta kimdir? "
+  - question: "Metalleri lehimle birle\u015Ftiren usta "
     answer: lehimci
     secretRevealIndices: 01000000
-  - question: "Bir se\xE7imde tercih bildirmek ne demektir? "
+  - question: "Bir se\xE7imde tercih bildirmek "
     answer: oylamak
     secretRevealIndices: 00000000
-  - question: "Ba\u015Faraca\u011F\u0131ndan emin konu\u015Fan ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Ba\u015Faraca\u011F\u0131ndan emin konu\u015Fan ki\u015Fi "
     answer: "iddial\u0131"
     secretRevealIndices: 03000000
   goldReward: 10

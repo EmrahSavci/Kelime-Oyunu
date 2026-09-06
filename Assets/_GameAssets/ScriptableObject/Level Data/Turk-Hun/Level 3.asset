@@ -22,22 +22,22 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: ded693b2b007ff14493c57b641a6edbc, type: 3}
   Hint: " Atl\u0131lar\u0131n geni\u015F yurdu"
   questions:
-  - question: "Birlikte ilerleyen ara\xE7 toplulu\u011Funa ne denir? "
+  - question: "Birlikte ilerleyen ara\xE7 toplulu\u011Fu "
     answer: KONVOY
     secretRevealIndices: 01000000
-  - question: "\xDCr\xFCnleri tan\u0131tan \xE7izgili say\u0131 etiketi nedir? "
+  - question: "\xDCr\xFCnleri tan\u0131tan \xE7izgili say\u0131 etiketi "
     answer: BARKOD
     secretRevealIndices: 00000000
   - question: "G\xFCcenmi\u015F ki\u015Fi nas\u0131ld\u0131r? "
     answer: KIRGIN
     secretRevealIndices: 04000000
-  - question: "Birbirine ge\xE7en metal halkalar dizisi nedir? "
+  - question: "Birbirine ge\xE7en metal halkalar dizisi "
     answer: "Z\u0130NC\u0130R"
     secretRevealIndices: 00000000
-  - question: "U\xE7akta yolcular\u0131n bulundu\u011Fu b\xF6l\xFCm nedir? "
+  - question: "U\xE7akta yolcular\u0131n bulundu\u011Fu b\xF6l\xFCm "
     answer: "KAB\u0130NE"
     secretRevealIndices: 00000000
-  - question: "A\u011Fa\xE7lardan s\u0131zan yap\u0131\u015Fkan madde nedir? "
+  - question: "A\u011Fa\xE7lardan s\u0131zan yap\u0131\u015Fkan madde "
     answer: "RE\xC7\u0130NE"
     secretRevealIndices: 00000000
   goldReward: 10

@@ -21,30 +21,29 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: ff9ab69992bb14b449649e00b8151bbd, type: 3}
   Hint: "Seramik t\xFCr\xFC"
   questions:
-  - question: "Herhangi bir koku ta\u015F\u0131mayan madde nas\u0131ld\u0131r? "
+  - question: "Herhangi bir koku ta\u015F\u0131mayan madde "
     answer: kokusuz
     secretRevealIndices: 01000000
-  - question: "Doktor belgesiyle izinli ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Doktor belgesiyle izinli ki\u015Fi "
     answer: RAPORLU
     secretRevealIndices: 04000000
-  - question: "Maddelerin d\xF6n\xFC\u015F\xFCm ge\xE7irdi\u011Fi kimyasal olay nedir? "
+  - question: "Maddelerin d\xF6n\xFC\u015F\xFCm ge\xE7irdi\u011Fi kimyasal olay "
     answer: "TEPK\u0130ME"
     secretRevealIndices: 01000000
-  - question: "Bir sald\u0131r\u0131ya kar\u015F\u0131 korunma eylemi nedir? "
+  - question: "Bir sald\u0131r\u0131ya kar\u015F\u0131 korunma eylemi "
     answer: SAVUNMA
     secretRevealIndices: 00000000
   - question: "Bir varl\u0131\u011F\u0131 ay\u0131ran belirgin \xF6zelli\u011Fe ne
       denir? "
     answer: "N\u0130TEL\u0130K"
     secretRevealIndices: 00000000
-  - question: "Numaral\u0131 biletlerle oynanan \u015Fans oyunu nedir? "
+  - question: "Numaral\u0131 biletlerle oynanan \u015Fans oyunu "
     answer: piyango
     secretRevealIndices: 00000000
-  - question: "Canl\u0131 ve hareketli ki\u015Fi nas\u0131ld\u0131r? "
+  - question: "Canl\u0131 ve hareketli ki\u015Fi "
     answer: "ENERJ\u0130K"
     secretRevealIndices: 02000000
-  - question: "Bir maddeye kar\u015F\u0131 a\u015F\u0131r\u0131 duyarl\u0131 ki\u015Fi
-      nas\u0131ld\u0131r? "
+  - question: "Bir maddeye kar\u015F\u0131 a\u015F\u0131r\u0131 duyarl\u0131 ki\u015Fi "
     answer: "ALERJ\u0130K"
     secretRevealIndices: 01000000
   goldReward: 10
