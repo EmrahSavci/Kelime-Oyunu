@@ -22007,7 +22007,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 47.616795, y: -50.432907}
+  m_AnchoredPosition: {x: 47.61679, y: -50.432907}
   m_SizeDelta: {x: 95.23359, y: 100.86582}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &820000858
@@ -57176,8 +57176,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4284444540
-  m_fontColor: {r: 0.4867924, g: 0.43407187, b: 0.37381983, a: 1}
+    rgba: 4281748576
+  m_fontColor: {r: 0.37647063, g: 0.29803923, b: 0.21176472, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
