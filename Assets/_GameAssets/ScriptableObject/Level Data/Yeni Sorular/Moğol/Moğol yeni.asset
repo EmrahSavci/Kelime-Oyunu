@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: "Mo\u011Fol yeni"
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: ae0b07cf386a8ac46b84c60c34a9eb8a, type: 2}
+  - {fileID: 11400000, guid: 575a1917c92cf2449810047a70bff19f, type: 2}
+  - {fileID: 11400000, guid: d9f610e9cafbac44d85618de593c7416, type: 2}
+  - {fileID: 11400000, guid: 0091509f22da7744a8c88cce5f3b6319, type: 2}
+  - {fileID: 11400000, guid: b7be14cca43330345963d94022383c47, type: 2}
+  - {fileID: 11400000, guid: 229b3bdae6dc51a47839462d99e7dbec, type: 2}
+  - {fileID: 11400000, guid: d917e6221eddb644789e01a6b20c36de, type: 2}
+  - {fileID: 11400000, guid: fd9fc9582be2bb449be429ca52db9061, type: 2}
+  - {fileID: 11400000, guid: 7719947471833df4ebe11d406ec9ae4b, type: 2}
+  - {fileID: 11400000, guid: 799cef6324dc7d04c95e295f2f218a85, type: 2}
+  CivilizationName: "Mo\u011Fol"
+  civilization: 4
+  backgroundSprite: {fileID: 21300000, guid: 9fed34ed70c76e14990251f0a9ea8d31, type: 3}
+  ambienceSound: {fileID: 8300000, guid: 5a4e85bd02ed3d0449d9fe5724bd8b96, type: 3}

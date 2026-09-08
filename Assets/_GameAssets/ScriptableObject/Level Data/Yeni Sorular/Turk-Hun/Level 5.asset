@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 5
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 5
+  secretPhrase: KURULTAY
+  completionInfo: "<b>KURULTAY</b>, h\xFCk\xFCmdar, hanedan \xFCyeleri ve boy ileri
+    gelenlerinin kat\u0131ld\u0131\u011F\u0131 dan\u0131\u015Fma meclisidir. Sava\u015F,
+    bar\u0131\u015F, g\xF6\xE7 ve y\xF6netim gibi \xF6nemli konular burada g\xF6r\xFC\u015F\xFCl\xFCrd\xFC.
+    Son karar h\xFCk\xFCmdara ait olsa da kurultay\u0131n g\xF6r\xFC\u015F\xFC b\xFCy\xFCk
+    \xF6nem ta\u015F\u0131rd\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: 5e1814d5245e4b04eb8974c232b849f5, type: 3}
+  Hint: "Devlet dan\u0131\u015Fma meclisi"
+  questions:
+  - question: "Yem olarak da kullan\u0131lan baklagil "
+    answer: "BUR\xC7AK"
+    secretRevealIndices: 0100000002000000
+  - question: "A\u011F\u0131r y\xFCkleri tartan b\xFCy\xFCk terazi "
+    answer: KANTAR
+    secretRevealIndices: 00000000
+  - question: "S\xFCr\xFCn\xFCn yaz\u0131n \xE7\u0131kar\u0131ld\u0131\u011F\u0131
+      y\xFCksek otlak "
+    answer: YAYLAK
+    secretRevealIndices: 02000000
+  - question: "Duyu organlar\u0131nda tepki olu\u015Fturan etken "
+    answer: UYARAN
+    secretRevealIndices: 00000000
+  - question: "D\xFC\u015F\xFCk kaliteli kahverengi k\xF6m\xFCr t\xFCr\xFC "
+    answer: "L\u0130NY\u0130T"
+    secretRevealIndices: 00000000
+  - question: "Ustan\u0131n \xE7al\u0131\u015Ft\u0131\u011F\u0131 d\xFCz i\u015F
+      y\xFCzeyi "
+    answer: TEZGAH
+    secretRevealIndices: 00000000
+  - question: "S\xFCrt\xFCnmeyle y\xFCzeyin zamanla kayb\u0131 "
+    answer: "A\u015EINMA"
+    secretRevealIndices: 05000000
+  goldReward: 10

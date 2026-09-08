@@ -9,20 +9,35 @@ public class AnswerSlot : MonoBehaviour
     Image letterImage;
     [SerializeField] private TMP_Text letterText;
     [SerializeField] private ParticleSystem sparkEffect;
+
+    [SerializeField] private GameObject flowEffect;
     public bool isHaveLetter;
     public RectTransform RectTransform { get; private set; }
     private void Awake()
     {
         RectTransform = GetComponent<RectTransform>();
         letterImage = GetComponent<Image>();
+        flowEffect=transform.GetChild(0).gameObject;
     }
 
     public void SetLetter(string letter)
     {  
         if (isHaveLetter) return;
-        if(letter!="")
-        isHaveLetter = true;
-        letterText.text = letter;
+        if (letter != "")
+        {
+            isHaveLetter = true;
+            letterText.text = letter;
+        }
+        else
+        {
+            letterText.text = letter;
+            flowEffect.SetActive(false);
+        }
+            
+    }
+    public void ShowFlowEffect(bool enable)
+    {
+        flowEffect.SetActive(enable);
     }
     public void PlaySparkEffect()
     {

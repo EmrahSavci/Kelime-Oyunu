@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 7
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 7
+  secretPhrase: "G\xD6\xC7EBEL\u0130K"
+  completionInfo: "<b>G\xD6\xC7EBEL\u0130K</b>,hayvan s\xFCr\xFClerine otlak bulmak
+    amac\u0131yla mevsimlere g\xF6re yer de\u011Fi\u015Ftirmeye dayanan ya\u015Fam
+    bi\xE7imidir. Hunlar yaylak ve k\u0131\u015Flaklar aras\u0131nda d\xFCzenli bi\xE7imde
+    hareket ederdi. Bu ya\u015Fam, ta\u015F\u0131nabilir bar\u0131naklar\u0131 ve
+    g\xFC\xE7l\xFC at k\xFClt\xFCr\xFCn\xFC geli\u015Ftirmi\u015Ftir."
+  secretPhrasePicture: {fileID: 21300000, guid: 2f365d1afb539c6469a4d35d35d8febf, type: 3}
+  Hint: "Mevsimlik ya\u015Fam bi\xE7imi"
+  questions:
+  - question: "Belirli i\u015Fi yapmakla y\xFCk\xFCml\xFC ki\u015Fi "
+    answer: "G\xD6REVL\u0130"
+    secretRevealIndices: 00000000
+  - question: "Toplum i\xE7indeki g\xF6rg\xFC e\u011Fitimi "
+    answer: "TERB\u0130YE"
+    secretRevealIndices: 010000000300000006000000
+  - question: "\xDCzerinde paralel \xE7izgiler bulunan y\xFCzey "
+    answer: "\xC7\u0130ZG\u0130L\u0130"
+    secretRevealIndices: 00000000
+  - question: "Planl\u0131 bir yap\u0131 i\xE7inde birle\u015Fmi\u015F topluluk "
+    answer: "\xD6RG\xDCTL\xDC"
+    secretRevealIndices: 00000000
+  - question: "A\xE7\u0131lmas\u0131 engellenmi\u015F kap\u0131 "
+    answer: "K\u0130L\u0130TL\u0130"
+    secretRevealIndices: 0000000003000000
+  - question: "Bir g\xF6reve uygun olma yeterlili\u011Fi "
+    answer: "L\u0130YAKAT"
+    secretRevealIndices: 00000000
+  goldReward: 10

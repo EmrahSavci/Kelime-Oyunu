@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 9
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  secretPhrase: "PERSEPOL\u0130S"
+  completionInfo: "<b>PERSEPOL\u0130S</b>,I. Darius taraf\u0131ndan yap\u0131m\u0131
+    ba\u015Flat\u0131lan Ahameni\u015F kraliyet ve t\xF6ren merkezidir. Serhas ve
+    sonraki krallar taraf\u0131ndan geni\u015Fletilen saraylar\u0131, s\xFCtunlar\u0131
+    ve farkl\u0131 halklar\u0131 g\xF6steren kabartmalar\u0131yla Pers sanat\u0131n\u0131n
+    en \xF6nemli simgelerindendir. "
+  secretPhrasePicture: {fileID: 21300000, guid: 9ab3f23b92246684f94f7cadf3d48e24, type: 3}
+  Hint: Perslerin toren merkezi
+  questions:
+  - question: "Sar\u0131 merkezli, beyaz yaprakl\u0131 \xE7i\xE7ek"
+    answer: PAPATYA
+    secretRevealIndices: 00000000
+  - question: "Ba\u015Fkenti Madrid olan \xFClke "
+    answer: "\u0130SPANYA"
+    secretRevealIndices: 01000000
+  - question: "Dikenli kabu\u011Fu i\xE7inde yenilebilir tohumu bulunan a\u011Fa\xE7
+      meyvesi"
+    answer: KESTANE
+    secretRevealIndices: 01000000
+  - question: "Sap\u0131 ve yapraklar\u0131 yemeklerde kullan\u0131lan sebze "
+    answer: "KEREV\u0130Z"
+    secretRevealIndices: 0100000002000000
+  - question: "Bir yere konuk olarak gelen ki\u015Fi "
+    answer: "M\u0130SAF\u0130R"
+    secretRevealIndices: 0100000002000000
+  - question: "Ba\u015Fkenti Var\u015Fova olan \xFClke"
+    answer: polonya
+    secretRevealIndices: 000000000100000002000000
+  goldReward: 10

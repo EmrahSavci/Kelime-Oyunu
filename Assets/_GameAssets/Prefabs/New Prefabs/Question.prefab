@@ -33,9 +33,9 @@ RectTransform:
   m_Father: {fileID: 3893141677344083676}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.17520875, y: 0.684}
-  m_AnchorMax: {x: 0.966, y: 0.96732026}
-  m_AnchoredPosition: {x: 0.90701294, y: -2.2091}
-  m_SizeDelta: {x: -1.81, y: 6.6107}
+  m_AnchorMax: {x: 0.966, y: 0.9325065}
+  m_AnchoredPosition: {x: 0.90701294, y: -3.333603}
+  m_SizeDelta: {x: -1.81, y: 9.5485}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &5791781543705447493
 CanvasRenderer:
@@ -92,7 +92,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 34.55
+  m_fontSize: 34.53
   m_fontSizeBase: 30.2
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -170,8 +170,8 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 7486183193890730945}
   - {fileID: 5971544612242415188}
+  - {fileID: 7486183193890730945}
   - {fileID: 7269917899547809330}
   - {fileID: 8736575425726539273}
   - {fileID: 3480124924854680938}
@@ -238,9 +238,14 @@ MonoBehaviour:
   answerSlotPrefab: {fileID: 6254541198356630670, guid: d17594f949db39743b07ce0be1143649, type: 3}
   selectedBg: {fileID: 21300000, guid: 3d5ae4a6fa06db04cb9334ef27c4769b, type: 3}
   background: {fileID: 7356919932751092555}
+  numberBg: {fileID: 4218605245175137019}
+  orangeNumberBg: {fileID: 21300000, guid: 1b45cd21f882e864386116895fd17984, type: 3}
+  currentNumberBg: {fileID: 21300000, guid: 6a4beaf8a68015043ae52fac2e8a38d7, type: 3}
   slots: []
   greenColor: {r: 0.5921569, g: 1, b: 0.63529414, a: 1}
   redColor: {r: 1, g: 0.64705884, b: 0.5882353, a: 1}
+  orangeColor: {r: 1, g: 0.7176471, b: 0.19215687, a: 1}
+  completeColor: {r: 0.87058824, g: 0.81960785, b: 0.75686276, a: 1}
 --- !u!114 &5035327911945371530
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -260,7 +265,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 3
+  m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -655,8 +660,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2.3491, y: -4.39}
-  m_SizeDelta: {x: 918.84, y: 192.29}
+  m_AnchoredPosition: {x: -2.3491, y: 2.29}
+  m_SizeDelta: {x: 918.84, y: 178.93}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &221222681043887921
 CanvasRenderer:
@@ -679,14 +684,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.7264151, g: 0.7264151, b: 0.7264151, a: 0.22352941}
+  m_Color: {r: 0.990566, g: 0.9342535, b: 0.80833924, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b45cd21f882e864386116895fd17984, type: 3}
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -731,9 +736,9 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.032208752, y: 0.38000003}
   m_AnchorMax: {x: 0.12710437, y: 0.823}
-  m_AnchoredPosition: {x: -0.38998413, y: -0.45999146}
+  m_AnchoredPosition: {x: 0.114990234, y: -0.7150078}
   m_SizeDelta: {x: 1.0100021, y: 0.51000214}
-  m_Pivot: {x: 0, y: 1}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3836439588619775355
 CanvasRenderer:
   m_ObjectHideFlags: 0

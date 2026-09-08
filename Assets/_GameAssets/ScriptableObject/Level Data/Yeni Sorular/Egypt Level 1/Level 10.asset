@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 10
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  secretPhrase: "H\u0130YEROGL\u0130F"
+  completionInfo: "<b>H\u0130YEROGL\u0130F</b>,Antik M\u0131s\u0131r'da resim ve
+    i\u015Faretlerden olu\u015Fan yaz\u0131 sistemidir. Tap\u0131naklarda, mezarlarda
+    ve resm\xEE metinlerde kullan\u0131lm\u0131\u015Ft\u0131r. "
+  secretPhrasePicture: {fileID: 21300000, guid: 8f4cc7a3a5bdca14b90b41a96a7d124c, type: 3}
+  Hint: "M\u0131s\u0131rl\u0131lar\u0131n kulland\u0131\u011F\u0131 yaz\u0131 sistemi"
+  questions:
+  - question: "Ara\xE7lar\u0131n d\xF6nerek ilerlemesini sa\u011Flayan par\xE7a"
+    answer: tekerlek
+    secretRevealIndices: 04000000
+  - question: Evrendeki en hafif element
+    answer: "H\u0130DROJEN"
+    secretRevealIndices: 0000000001000000
+  - question: "Bir belgenin k\xE2\u011F\u0131da \xE7o\u011Falt\u0131lm\u0131\u015F
+      \xF6rne\u011Fi."
+    answer: fotokobi
+    secretRevealIndices: 03000000
+  - question: "R\xFCzg\xE2r g\xFCc\xFCyle ilerleyen deniz arac\u0131."
+    answer: yelkenli
+    secretRevealIndices: 0000000001000000
+  - question: "Pencereden gelen \u0131\u015F\u0131\u011F\u0131 engelleyen siperlik."
+    answer: "g\xFCne\u015Flik"
+    secretRevealIndices: 00000000
+  - question: "Birden fazla melodinin birlikte kullan\u0131ld\u0131\u011F\u0131 m\xFCzik
+      bi\xE7imi."
+    answer: polifoni
+    secretRevealIndices: 020000000300000004000000
+  goldReward: 10

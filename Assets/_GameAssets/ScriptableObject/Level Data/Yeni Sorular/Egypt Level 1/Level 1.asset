@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  secretPhrase: "P\u0130RAM\u0130T"
+  completionInfo: "<b>Piramitler</b>, Antik M\u0131s\u0131r'da firavunlar i\xE7in
+    yap\u0131lan b\xFCy\xFCk an\u0131t mezarlard\u0131r. Giza Piramitleri bunlar\u0131n
+    en tan\u0131nm\u0131\u015F \xF6rnekleridir."
+  secretPhrasePicture: {fileID: 21300000, guid: 4deb0c1134c149d479c037acd3e8a63a, type: 3}
+  Hint: "An\u0131t Mezar"
+  questions:
+  - question: " Bir b\xF6lgenin uzun y\u0131llar s\xFCren hava ko\u015Fullar\u0131."
+    answer: iklim
+    secretRevealIndices: 03000000
+  - question: "Yiyecekleri k\xFC\xE7\xFCk par\xE7alara ay\u0131ran ara\xE7."
+    answer: rende
+    secretRevealIndices: 00000000
+  - question: "Pencereyi \xF6rtmeye yarayan kuma\u015F"
+    answer: Perde
+    secretRevealIndices: 00000000
+  - question: "\u0130nsanlar\u0131n g\xF6r\xFC\u015Flerini \xF6\u011Frenmeye y\xF6nelik
+      sorular b\xFCt\xFCn\xFC."
+    answer: anket
+    secretRevealIndices: 00000000
+  - question: " Sayfalardan olu\u015Fan okuma eseri."
+    answer: kitap
+    secretRevealIndices: 0100000002000000
+  - question: "Ola\u011Fan\xFCst\xFC olaylar\u0131 anlatan hayal\xEE hik\xE2ye"
+    answer: masal
+    secretRevealIndices: 00000000
+  goldReward: 10

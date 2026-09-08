@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 9
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 9
+  secretPhrase: SKARABE
+  completionInfo: "<b>SKARABE</b>,Antik M\u0131s\u0131r'da m\xFCh\xFCrlerde, tak\u0131larda
+    ve s\xFCslemelerde kullan\u0131lan b\xF6cek bi\xE7imli \xF6nemli bir motiftir. "
+  secretPhrasePicture: {fileID: 21300000, guid: 2d4f70986495bff49ab403cdbfb5f2ef, type: 3}
+  Hint: "M\u0131s\u0131rda \xF6nemli bir motif"
+  questions:
+  - question: "Tozlar\u0131 temizlemeye yarayan uzun sapl\u0131 ara\xE7."
+    answer: "s\xFCp\xFCrge"
+    secretRevealIndices: 00000000
+  - question: "Dikenli kabukta yeti\u015Fen kahverengi yemi\u015F."
+    answer: kestane
+    secretRevealIndices: 00000000
+  - question: "Denge ve \xE7eviklik g\xF6sterileri yapan ki\u015Fi."
+    answer: akrobat
+    secretRevealIndices: 05000000
+  - question: "Hamuru inceltmeye yarayan silindir ara\xE7."
+    answer: merdane
+    secretRevealIndices: 02000000
+  - question: "Sekiz kollu deniz canl\u0131s\u0131."
+    answer: AHTAPOT
+    secretRevealIndices: 03000000
+  - question: ' Bolluk ve verimlilik durumu. '
+    answer: bereket
+    secretRevealIndices: 0000000001000000
+  goldReward: 10

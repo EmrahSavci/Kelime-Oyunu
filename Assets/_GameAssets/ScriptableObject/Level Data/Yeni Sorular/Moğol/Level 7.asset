@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 7
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 7
+  secretPhrase: ALTINORDU
+  completionInfo: " <b>ALTIN ORDU</b>,Cengiz Han'\u0131n torunu Batu Han'\u0131n
+    seferleri sonunda Do\u011Fu Avrupa ve K\u0131p\xE7ak bozk\u0131rlar\u0131nda
+    g\xFC\xE7lenen devlettir. Cuci ulusunun bat\u0131 b\xF6l\xFCm\xFCnde ortaya \xE7\u0131kt\u0131.
+    Ticaret yollar\u0131 ve Rus knezlikleri \xFCzerinde uzun s\xFCre etkili oldu."
+  secretPhrasePicture: {fileID: 21300000, guid: 7f12280e2a2fff44ca75ae71de240c36, type: 3}
+  Hint: "Bat\u0131daki Mo\u011Fol devleti"
+  questions:
+  - question: "Ge\xE7mi\u015Fi ya\u015Fatmak i\xE7in dikilen yap\u0131lar"
+    answer: "an\u0131tlar"
+    secretRevealIndices: 000000000300000004000000
+  - question: "Bilgisayarda \xE7al\u0131\u015Fan programlar b\xFCt\xFCn\xFC "
+    answer: "yaz\u0131l\u0131m"
+    secretRevealIndices: 03000000
+  - question: "Bilgisayar\u0131n fiziksel par\xE7alar\u0131 b\xFCt\xFCn\xFC "
+    answer: "donan\u0131m"
+    secretRevealIndices: 0200000001000000
+  - question: "D\xFCzenli vuru\u015Flara sahip m\xFCzik "
+    answer: rimitli
+    secretRevealIndices: 00000000
+  - question: "Bilgi almak i\xE7in g\xF6r\xFC\u015Fme eylemi "
+    answer: "dan\u0131\u015Fma"
+    secretRevealIndices: 00000000
+  - question: "Bir i\u015Fi iyi yapma becerisi "
+    answer: "ustal\u0131k"
+    secretRevealIndices: 00000000
+  goldReward: 10

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 4
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 4
+  secretPhrase: PAGODA
+  completionInfo: "<b>PAGODA</b>,\xE7o\u011Funlukla Budist tap\u0131naklar\u0131n\u0131n
+    yak\u0131n\u0131nda bulunan \xE7ok katl\u0131 kule bi\xE7imindeki yap\u0131d\u0131r.
+    \xC7in pagodalar\u0131, Hint stupalar\u0131ndan etkilenmi\u015F; ah\u015Fap,
+    tu\u011Fla ve ta\u015F kullan\u0131larak kendine \xF6zg\xFC mimari bi\xE7imler
+    kazanm\u0131\u015Ft\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: bf019df3cda3c994fb1fed7fa11f1e42, type: 3}
+  Hint: "\xC7ine \xF6zg\xFC yap\u0131"
+  questions:
+  - question: "Hak ve e\u015Fitlik ilkesine ne denir? "
+    answer: adalet
+    secretRevealIndices: 02000000
+  - question: "Kayg\u0131l\u0131 ve rahat olmayan ki\u015Fi nas\u0131ld\u0131r? "
+    answer: gergin
+    secretRevealIndices: 03000000
+  - question: "B\xFCy\xFCk sava\u015F gemileri toplulu\u011Fu \t"
+    answer: armada
+    secretRevealIndices: 03000000
+  - question: "A\xE7\u0131k havada yap\u0131lan yemekli gezi "
+    answer: piknik
+    secretRevealIndices: 00000000
+  - question: "Hareket enerjisini elektri\u011Fe \xE7eviren d\xFCzenek "
+    answer: dinamo
+    secretRevealIndices: 00000000
+  - question: "M\xFCzisyenlerin topluluk \xF6n\xFCndeki g\xF6sterisi "
+    answer: konser
+    secretRevealIndices: 01000000
+  goldReward: 10

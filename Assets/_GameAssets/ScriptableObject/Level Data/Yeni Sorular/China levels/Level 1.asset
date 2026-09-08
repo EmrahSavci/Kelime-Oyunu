@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  secretPhrase: PANDA
+  completionInfo: "<b>PANDA</b>, \xC7in'in da\u011Fl\u0131k bambu ormanlar\u0131nda
+    ya\u015Fayan siyah-beyaz bir memelidir. \xC7in'in en tan\u0131nm\u0131\u015F
+    do\u011Fal simgelerinden biri olmu\u015F ve d\xFCnya \xE7ap\u0131nda do\u011Fa
+    koruma \xE7al\u0131\u015Fmalar\u0131yla \xF6zde\u015Fle\u015Fmi\u015Ftir"
+  secretPhrasePicture: {fileID: 21300000, guid: edf57559dfd724a41ab2c8d84acab231, type: 3}
+  Hint: "\xC7ine \xF6zg\xFC hayvan"
+  questions:
+  - question: "Oday\u0131 ayd\u0131nlatan elektrikli ara\xE7"
+    answer: lamba
+    secretRevealIndices: 01000000
+  - question: "\xC7orbas\u0131 ve tatl\u0131s\u0131 yap\u0131lan iri sebze "
+    answer: kabak
+    secretRevealIndices: 03000000
+  - question: "Buzda kaymak i\xE7in aya\u011Fa tak\u0131lan ara\xE7 "
+    answer: paten
+    secretRevealIndices: 00000000
+  - question: "\xDCflenince keskin ses \xE7\u0131karan ara\xE7 "
+    answer: "d\xFCd\xFCk"
+    secretRevealIndices: 02000000
+  - question: "Kolay incinen ki\u015Fi nas\u0131ld\u0131r?"
+    answer: narin
+    secretRevealIndices: 04000000
+  - question: "Yere serilen k\xFC\xE7\xFCk dokuma yayg\u0131"
+    answer: kilim
+    secretRevealIndices: 
+  goldReward: 10

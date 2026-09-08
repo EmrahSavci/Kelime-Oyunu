@@ -7,6 +7,7 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
 {
     public static CivilizationLevelSelect Instance;
 
+    [SerializeField] private TopPanel topPanel;
     [SerializeField] private CanvasGroup myCanvasGroup;
     [SerializeField] private Button levelStartButton;
     [SerializeField] private TextMeshProUGUI levelText;
@@ -19,7 +20,8 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
 
     public void ShowTopArea()
     {
-        TopPanel.Instance.OnInfoPanel?.Invoke(true, civilizationName);
+        //topPanel.OnInfoPanel?.Invoke(true, civilizationName);
+        topPanel.ShowCivilizationArea(true, civilizationName);
     }
 
     private void Awake()

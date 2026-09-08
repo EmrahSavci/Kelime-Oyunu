@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 8
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  secretPhrase: "BEH\u0130STUN"
+  completionInfo: "<b>BEH\u0130STUN YAZITI</b>, I. Darius'un tahta \xE7\u0131k\u0131\u015F\u0131n\u0131
+    ve kazand\u0131\u011F\u0131 zaferleri anlatan b\xFCy\xFCk bir kaya yaz\u0131t\u0131d\u0131r.
+    Eski Fars\xE7a, Elamca ve Babilce haz\u0131rlanm\u0131\u015F metinleri, \xE7ivi
+    yaz\u0131s\u0131n\u0131n \xE7\xF6z\xFClmesinde \xE7ok \xF6nemli rol oynam\u0131\u015Ft\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: 334fced6898066f4e80d3de784c0aff4, type: 3}
+  Hint: "Kaya yaz\u0131t\u0131"
+  questions:
+  - question: "\u0130nce yufka, ceviz veya f\u0131st\u0131k ve \u015Ferbetle yap\u0131lan
+      tatl\u0131 "
+    answer: BAKLAVA
+    secretRevealIndices: 00000000
+  - question: "Renkli kanatlar\u0131 olan ve ba\u015Fkala\u015F\u0131m ge\xE7iren
+      b\xF6cek "
+    answer: KELEBEK
+    secretRevealIndices: 01000000
+  - question: "Y\u0131l\u0131n alt\u0131nc\u0131 ay\u0131 hangisidir?"
+    answer: "HAZ\u0130RAN"
+    secretRevealIndices: 0000000003000000
+  - question: "Toprak alt\u0131nda ya\u015Fayan uzun, yumu\u015Fak canl\u0131 "
+    answer: SOLUCAN
+    secretRevealIndices: 00000000
+  - question: "Toprak alt\u0131nda yeti\u015Fen sebze hangisidir? "
+    answer: PATATES
+    secretRevealIndices: 02000000
+  - question: "K\u0131rm\u0131z\u0131 ile sar\u0131n\u0131n kar\u0131\u015F\u0131m\u0131ndan
+      olu\u015Fan renk "
+    answer: TURUNCU
+    secretRevealIndices: 0100000004000000
+  goldReward: 10

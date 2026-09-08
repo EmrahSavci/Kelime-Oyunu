@@ -125,6 +125,11 @@ public class GameManager : MonoBehaviour
         currentQuestionViewList[currentQuestionIndex].ShowBg(false);
         currentQuestionIndex = index;
         autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
+
+        for (int i = 0; i < currentQuestionViewList.Count; i++)
+        {
+            currentQuestionViewList[i].CloseAllSlotsEffect();
+        }
     }
     public void OnKeyboardLetterPressed(string letter)
     {
@@ -143,7 +148,7 @@ public class GameManager : MonoBehaviour
             currentInput += NormalizeText(letter);
         
         currentQuestionViewList[currentQuestionIndex].SetSlotLetter(currentInput.Length - 1, letter);
-        
+      
         if (currentInput.Length == question.answer.Length)
         {
             CheckAnswer();

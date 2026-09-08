@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 3
+  secretPhrase: "TEMU\xC7\u0130N"
+  completionInfo: " <b>TEMU\xC7\u0130N</b>, Cengiz Han'\u0131n h\xFCk\xFCmdar olmadan
+    \xF6nce kulland\u0131\u011F\u0131 do\u011Fum ad\u0131d\u0131r. Zorlu bir \xE7ocukluk
+    d\xF6neminin ard\u0131ndan \xE7evresindeki boylarla ittifaklar kurdu. 1206 y\u0131l\u0131ndaki
+    kurultayda Cengiz Han unvan\u0131n\u0131 ald\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: a88fe3523885bd646bbd79f70b5ee8b9, type: 3}
+  Hint: "Cengiz Han'\u0131n do\u011Fum ad\u0131"
+  questions:
+  - question: "Yol g\xF6steren yaz\u0131l\u0131 levha "
+    answer: tabela
+    secretRevealIndices: 00000000
+  - question: "Bir toplulu\u011Fu temsil eden ki\u015Fi "
+    answer: delege
+    secretRevealIndices: 03000000
+  - question: "Ba\u015F\u0131 darbelerden koruyan metal ba\u015Fl\u0131k "
+    answer: "mi\u011Ffer"
+    secretRevealIndices: 00000000
+  - question: "R\xFCzg\xE2r\u0131n \xE7\u0131kard\u0131\u011F\u0131 derin ses "
+    answer: "u\u011Fultu"
+    secretRevealIndices: 02000000
+  - question: "Pi\u015Fmi\u015F topraktan yap\u0131lan kap "
+    answer: "\xE7\xF6mlek"
+    secretRevealIndices: 00000000
+  - question: "\u0130nsana yak\u0131\u015Fan davran\u0131\u015F "
+    answer: insani
+    secretRevealIndices: 0000000001000000
+  goldReward: 10

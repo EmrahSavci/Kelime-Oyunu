@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 4
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 4
+  secretPhrase: KARAKORUM
+  completionInfo: " <b>KARAKORUM</b>, 13. y\xFCzy\u0131lda Mo\u011Fol \u0130mparatorlu\u011Fu'nun
+    \xF6nemli ba\u015Fkentidir. \xD6geday Han d\xF6neminde geli\u015Ftirilen \u015Fehir;
+    saraylara, at\xF6lyelere ve farkl\u0131 inan\xE7lara ait yap\u0131lara ev sahipli\u011Fi
+    yapt\u0131. Ticaret ve el\xE7ilik yollar\u0131n\u0131n bulu\u015Ftu\u011Fu bir
+    merkezdi."
+  secretPhrasePicture: {fileID: 21300000, guid: 24b1f70ecdfa52c4f859050fc8cb5af7, type: 3}
+  Hint: "Eski Mo\u011Fol ba\u015Fkenti"
+  questions:
+  - question: "G\xF6z kapa\u011F\u0131ndaki k\u0131sa k\u0131llar "
+    answer: kirpik
+    secretRevealIndices: 05000000
+  - question: "Ordudaki en y\xFCksek r\xFCtbelerden biri "
+    answer: "mar\u015Fal"
+    secretRevealIndices: 0100000002000000
+  - question: "\xC7ok yolcu ta\u015F\u0131yan kara arac\u0131 "
+    answer: "otob\xFCs"
+    secretRevealIndices: 02000000
+  - question: "Bir yere k\u0131sa s\xFCreli gitme eylemi "
+    answer: "u\u011Frama"
+    secretRevealIndices: 0000000002000000
+  - question: "Keskin g\xF6zl\xFC b\xFCy\xFCk y\u0131rt\u0131c\u0131 ku\u015F"
+    answer: kartal
+    secretRevealIndices: 0000000001000000
+  - question: "Yere konan yumu\u015Fak oturma deste\u011Fi "
+    answer: minder
+    secretRevealIndices: 00000000
+  goldReward: 10

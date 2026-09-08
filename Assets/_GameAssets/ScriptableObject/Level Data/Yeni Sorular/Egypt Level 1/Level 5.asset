@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 5
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 5
+  secretPhrase: TUTANKAMUN
+  completionInfo: "<b>TUTANKAMUN</b>, gen\xE7 ya\u015Fta tahta \xE7\u0131kan bir
+    Antik M\u0131s\u0131r firavunudur. B\xFCy\xFCk \xF6l\xE7\xFCde bozulmadan bulunan
+    mezar\u0131 sayesinde d\xFCnya \xE7ap\u0131nda tan\u0131nm\u0131\u015Ft\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: 3c8f9cb9b2aa3884fab4f4f911153309, type: 3}
+  Hint: "M\u0131s\u0131r\u0131n en \xFCnl\xFC firavunu"
+  questions:
+  - question: "Arkal\u0131\u011F\u0131 bulunmayan k\xFC\xE7\xFCk oturak."
+    answer: tabure
+    secretRevealIndices: 0000000001000000
+  - question: "Suyun ak\u0131\u015F\u0131n\u0131 a\xE7\u0131p kapatan ara\xE7."
+    answer: musluk
+    secretRevealIndices: 0000000001000000
+  - question: "Filmlerin b\xFCy\xFCk perdede g\xF6sterildi\u011Fi yer."
+    answer: sinema
+    secretRevealIndices: 02000000
+  - question: "\xD6n\xFCnde siperlik bulunan \u015Fapka."
+    answer: kasket
+    secretRevealIndices: 0000000001000000
+  - question: "Par\xE7alar\u0131 birbirine yap\u0131\u015Ft\u0131ran madde."
+    answer: tutkal
+    secretRevealIndices: 0000000001000000
+  - question: "T\xFCrkiye'nin ba\u015Fkenti."
+    answer: ankara
+    secretRevealIndices: 01000000
+  goldReward: 10

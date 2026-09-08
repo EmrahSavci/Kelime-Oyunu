@@ -50,8 +50,8 @@ public class BottomButtonArea : MonoBehaviour
             panels[index].blocksRaycasts = true;
            
         });
-        if (index == 0)
-            panels[3].alpha = 0;
+        //if (index == 0)
+        //    panels[3].alpha = 0;
        
         LeanTween.value(0, 1, 0.3f).setOnUpdate((float value) => panels[index].alpha = value);
     }

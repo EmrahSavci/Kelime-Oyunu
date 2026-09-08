@@ -15,11 +15,17 @@ public class QuestionView : MonoBehaviour
     [SerializeField] private AnswerSlot answerSlotPrefab;
     [SerializeField] private Sprite selectedBg;
     [SerializeField] private GameObject background;
+
+    [SerializeField] private Image numberBg;
+    [SerializeField] private Sprite orangeNumberBg;
+    [SerializeField] private Sprite currentNumberBg;
     public AnswerSlot[] slots;
 
     [Header("Letter Box Colors")]
     [SerializeField] private Color greenColor;
     [SerializeField] private Color redColor;
+    [SerializeField] private Color orangeColor;
+    [SerializeField] private Color completeColor;
     void Start()
     {
         questionButton=GetComponent<Button>();
@@ -56,12 +62,32 @@ public class QuestionView : MonoBehaviour
     public void ShowBg(bool enable)
     {
         background.SetActive(enable);
+        if (enable)
+        {
+            numberBg.sprite = orangeNumberBg;
+            numberBg.color = orangeColor;
+            slots[0].ShowFlowEffect(true);
+            LeanTween.scale(numberBg.gameObject, Vector3.one * 1.1f, 0.5f).setEaseLinear().setLoopPingPong();
+        }
+        else
+        {
+            numberBg.sprite = currentNumberBg;
+            numberBg.color = Color.white;
+            LeanTween.cancel(numberBg.gameObject);
+            numberBg.transform.localScale = Vector3.one;
+        }
     }
-
     public void SetSlotLetter(int index, string letter)
     {
         if (index < 0 || index >= slots.Length) return;
+
+        for (int i = 0; i < slots.Length; i++)
+        {
+            slots[i].ShowFlowEffect(false);
+        }
         slots[index].SetLetter(letter);
+        if (index < slots.Length-1)
+            slots[index+1].ShowFlowEffect(true);
     }
 
     public void ClearSlot(int index)
@@ -113,6 +139,7 @@ public class QuestionView : MonoBehaviour
             slot.ScaleAnimation(1.2f);
             slot.PlaySparkEffect();
             slot.ChangeColor(greenColor,35);
+            slot.ShowFlowEffect(false);
             yield return new WaitForSeconds(0.1f);
         }
 
@@ -130,7 +157,8 @@ public class QuestionView : MonoBehaviour
        // selectedBg.gameObject.SetActive(false);
        for (int i = 0;i < slots.Length;i++)
         {
-            slots[i].GetComponent<Image>().sprite = selectedBg;
+            // slots[i].GetComponent<Image>().sprite = selectedBg;
+            slots[i].GetComponent<Image>().color = completeColor;
         }
     }
 
@@ -141,7 +169,8 @@ public class QuestionView : MonoBehaviour
         {
             
             slot.ChangeColor(redColor,35);
-            
+            slot.ShowFlowEffect(false);
+            slot.SetLetter("");
         }
         for (int i = 0; i < 8; i++)
         {
@@ -151,5 +180,14 @@ public class QuestionView : MonoBehaviour
         }
 
         transform.localPosition = startPos;
+    }
+    public void CloseAllSlotsEffect()
+    {
+       
+        foreach (AnswerSlot slot in slots)
+        {
+            slot.ShowFlowEffect(false);
+           
+        }
     }
 }

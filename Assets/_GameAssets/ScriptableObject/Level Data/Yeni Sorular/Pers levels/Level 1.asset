@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  secretPhrase: "K\u0130ROS"
+  completionInfo: "B\xFCy\xFCk <b>K\u0130ROS</b>, M\xD6 6. y\xFCzy\u0131lda Ahameni\u015F
+    Pers \u0130mparatorlu\u011Fu'nu kuran h\xFCk\xFCmdard\u0131r. Medleri yenerek
+    egemenli\u011Fini geni\u015Fletmi\u015F, Babil'i ele ge\xE7irmi\u015F ve Pasargad'\u0131
+    \xF6nemli bir kraliyet merkezi h\xE2line getirmi\u015Ftir."
+  secretPhrasePicture: {fileID: 21300000, guid: 6059bcf80f573fa47855de8a6e0b1669, type: 3}
+  Hint: "Pers imparatorlu\u011Funu kuran ki\u015Fi"
+  questions:
+  - question: "K\xFCrekle ilerleyen k\xFC\xE7\xFCk deniz arac\u0131"
+    answer: "kay\u0131k"
+    secretRevealIndices: 00000000
+  - question: "Bir konu hakk\u0131ndaki d\xFC\u015F\xFCnce "
+    answer: fikir
+    secretRevealIndices: 03000000
+  - question: "D\xF6rt tekerlekli kara ta\u015F\u0131t\u0131"
+    answer: araba
+    secretRevealIndices: 01000000
+  - question: "Haber ve m\xFCzik dinlemeye yarayan cihaz"
+    answer: radyo
+    secretRevealIndices: 04000000
+  - question: "Denizde ya\u015Fayan zeki memeli hayvan "
+    answer: yunus
+    secretRevealIndices: 04000000
+  - question: "Yemek yerken kullan\u0131lan di\u015Fli ara\xE7"
+    answer: "\xE7atal"
+    secretRevealIndices: 
+  goldReward: 10

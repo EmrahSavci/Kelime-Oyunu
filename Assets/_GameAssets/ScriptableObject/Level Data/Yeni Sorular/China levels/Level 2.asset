@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  secretPhrase: HANEDAN
+  completionInfo: "<b>HANEDAN</b>, y\xF6netimin ayn\u0131 aile i\xE7inde ku\u015Faklar
+    boyunca s\xFCrmesine verilen add\u0131r. \xC7in tarihi; Shang, Zhou, Qin, Han,
+    Tang, Song, Ming ve Qing gibi bir\xE7ok hanedan d\xF6nemine ayr\u0131larak incelenir."
+  secretPhrasePicture: {fileID: 21300000, guid: 69a42d17d1283d44289c1749b6560469, type: 3}
+  Hint: "Y\xF6netim bi\xE7imi"
+  questions:
+  - question: "Ses kayd\u0131 yap\u0131lan manyetik bantl\u0131 ara\xE7"
+    answer: kaset
+    secretRevealIndices: 01000000
+  - question: "Olgun \xFCr\xFCnlerin tarladan toplanmas\u0131na ne denir? "
+    answer: hasat
+    secretRevealIndices: 0000000001000000
+  - question: "Bir odan\u0131n dik s\u0131n\u0131r y\xFCzeyi"
+    answer: duvar
+    secretRevealIndices: 00000000
+  - question: "S\u0131rayla yap\u0131lan bekleme g\xF6revi "
+    answer: "n\xF6bet"
+    secretRevealIndices: 00000000
+  - question: "Y\u0131l\u0131n d\xF6rd\xFCnc\xFC ay\u0131 hangisidir? "
+    answer: nisan
+    secretRevealIndices: 04000000
+  - question: "Tren beklenen y\xFCkseltilmi\u015F alan\t"
+    answer: peron
+    secretRevealIndices: 01000000
+  goldReward: 10

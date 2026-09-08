@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Level 8
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  secretPhrase: "PAP\u0130R\xDCS"
+  completionInfo: "<b>PAP\u0130R\xDCS</b>, Eski M\u0131s\u0131rl\u0131lar\u0131n
+    yaz\u0131 yazmak i\xE7in kulland\u0131klar\u0131 \xF6nemli bir malzemeydi. Nil
+    Nehri \xE7evresinde yeti\u015Fen papir\xFCs bitkisinin saplar\u0131ndan yap\u0131l\u0131rd\u0131.
+    Resm\xEE belgeler, din\xEE metinler ve g\xFCnl\xFCk bilgiler papir\xFCslerin
+    \xFCzerine kaydedilirdi."
+  secretPhrasePicture: {fileID: 21300000, guid: 504c378ab685c8f4c9a67838c2cb37f2, type: 3}
+  Hint: "Eski M\u0131s\u0131r yaz\u0131 malzemesi"
+  questions:
+  - question: "Kilitleri a\xE7maya yarayan ara\xE7."
+    answer: anahtar
+    secretRevealIndices: 02000000
+  - question: "Toprak alt\u0131nda yeti\u015Fen ni\u015Fastal\u0131 sebze."
+    answer: patates
+    secretRevealIndices: 00000000
+  - question: "Beyaz yaprakl\u0131, sar\u0131 g\xF6bekli \xE7i\xE7ek."
+    answer: papatya
+    secretRevealIndices: 02000000
+  - question: "'Buna ek olarak' anlam\u0131ndaki s\xF6z."
+    answer: "\xFCstelik"
+    secretRevealIndices: 0100000000000000
+  - question: "V\xFCcuda destek veren kemiklerin b\xFCt\xFCn\xFC."
+    answer: iskelet
+    secretRevealIndices: 00000000
+  - question: " I\u015F\u0131\u011F\u0131n nesnelerde olu\u015Fturdu\u011Fu farkl\u0131
+      g\xF6r\xFCn\xFCmler"
+    answer: renkler
+    secretRevealIndices: 00000000
+  goldReward: 10
