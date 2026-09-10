@@ -18,7 +18,7 @@ MonoBehaviour:
     tasvir edilen an\u0131tsal bir fig\xFCrd\xFCr. En \xFCnl\xFC \xF6rne\u011Fi\r\nGiza'daki
     B\xFCy\xFCk Sfenks'tir "
   secretPhrasePicture: {fileID: 21300000, guid: 09f86db760a5e044983d358888c832dc, type: 3}
-  Hint: "Nefertiti'nin e\u015Fi"
+  Hint: "An\u0131tsal fig\xFCr"
   questions:
   - question: "\xC7ok g\xFC\xE7l\xFC r\xFCzg\xE2rlarla olu\u015Fan hava olay\u0131."
     answer: "f\u0131rt\u0131na"

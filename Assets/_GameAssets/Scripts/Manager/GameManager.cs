@@ -1,10 +1,12 @@
 using Cysharp.Threading.Tasks;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Reflection;
+
 using TMPro;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class GameManager : MonoBehaviour
 {
@@ -33,11 +35,11 @@ public class GameManager : MonoBehaviour
     public int CivilizationLevelIndex = 0;
     public int currentQuestionIndex;
     public int correctAnswerCount = 0;
-    private string currentInput = "";
+    public string currentInput = "";
     public bool inputLocked;
 
     public int interstitialAdsShowCount = 0;
-
+    
     [SerializeField] private int interstitialMaxAdsShowCount = 2;
     private readonly CultureInfo trCulture = new CultureInfo("tr-TR");
 
@@ -52,6 +54,7 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
+   
     private void Start()
     {
         
@@ -124,12 +127,14 @@ public class GameManager : MonoBehaviour
     {
         currentQuestionViewList[currentQuestionIndex].ShowBg(false);
         currentQuestionIndex = index;
+        currentInput = "";
         autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
 
         for (int i = 0; i < currentQuestionViewList.Count; i++)
         {
             currentQuestionViewList[i].CloseAllSlotsEffect();
         }
+
     }
     public void OnKeyboardLetterPressed(string letter)
     {

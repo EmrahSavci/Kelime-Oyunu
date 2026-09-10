@@ -18,6 +18,8 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
     [SerializeField] private int levelIndex = 0;
     [SerializeField] private int civilizationLevel = 0;
 
+    bool isClicableStartButton = true;
+
     public void ShowTopArea()
     {
         //topPanel.OnInfoPanel?.Invoke(true, civilizationName);
@@ -40,21 +42,27 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
         civilizationLevel = civilizationIndex;
 
         levelText.text = "Seviye " + currentLevel.ToString();
-
+        isClicableStartButton = true;
         ShowTopArea();
-        OpenPanel();
+        myCanvasGroup.blocksRaycasts = true;
 
     }
-    void OpenPanel()
+   public void OpenPanel()
     {
         LeanTween.value(0,1,0.3f).setOnUpdate((float value)=>myCanvasGroup.alpha= value);
         myCanvasGroup.blocksRaycasts = true;
     }
     void LoadLevel()
     {
-        GameManager.Instance.StartLevel(civilizationLevel, levelIndex - 1);
-       
-    }
+       if (isClicableStartButton==false)
+       return;
 
+        isClicableStartButton = false;
+        UIManager.Instance.Transition(0, 1,OpenQestionPanel);
+    }
+    void OpenQestionPanel()
+    {
+        GameManager.Instance.StartLevel(civilizationLevel, levelIndex - 1);
+    }
    
 }

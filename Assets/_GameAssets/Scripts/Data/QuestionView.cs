@@ -38,7 +38,9 @@ public class QuestionView : MonoBehaviour
 
         int index = transform.GetSiblingIndex();
         GameManager.Instance.SelectQuestionPanel(index);
+        ClearAllSlots();
         ShowBg(true);
+       
     }
     public void CreateQuestion(int number, string question, int answerLength)
     {
@@ -95,6 +97,12 @@ public class QuestionView : MonoBehaviour
         if (index < 0 || index >= slots.Length) return;
         slots[index].isHaveLetter = false;
         slots[index].SetLetter("");
+        for (int i = 0; i < slots.Length; i++)
+        {
+            slots[i].ShowFlowEffect(false);
+        }
+        if (index >= 0)
+            slots[index].ShowFlowEffect(true);
     }
 
     public void ClearAllSlots()

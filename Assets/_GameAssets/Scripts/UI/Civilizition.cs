@@ -43,5 +43,6 @@ public class Civilizition : MonoBehaviour
         }
         // GameManager.Instance.StartLevel(civilizationIndex,civilizationLevel-1);
         CivilizationLevelSelect.Instance.GetCivilizationData(civilizationName, civilizationLevel, civilizationIndex);
+        CivilizationLevelSelect.Instance.OpenPanel();
     }
 }
