@@ -19,14 +19,39 @@ public class UIManager : MonoBehaviour
     }
     public void OpenCurrentCivilizationLevelSelectPanel()
     {
-       
-        string civilizationName = PlayerPrefs.GetString(SaveData.civilizationNameKey, "Egypt");
-        int level = PlayerPrefs.GetInt(civilizationName, 1);
-        int civilizationIndex = PlayerPrefs.GetInt(SaveData.civilizationNameKey, 0);
+        string civilizationName =
+            PlayerPrefs.GetString(
+                SaveData.civilizationNameKey,
+                CivilizationType.Egypt.ToString()
+            );
 
-        levelSelect.GetCivilizationData(civilizationName, level, civilizationIndex);
-        BannerAdManager.Instance.HideBanner();
+        int civilizationIndex =
+            PlayerPrefs.GetInt(
+                SaveData.civilization,
+                0
+            );
 
+        int level =
+            PlayerPrefs.GetInt(
+                civilizationName,
+                1
+            );
+
+        // Medeniyet tamamlandıysa level değeri 11 olabilir.
+        // Level Select ekranında 10'dan büyük index kullanmıyoruz.
+        int displayedLevel =
+            Mathf.Clamp(level, 1, 10);
+
+        levelSelect.GetCivilizationData(
+            civilizationName,
+            displayedLevel,
+            civilizationIndex
+        );
+
+        if (BannerAdManager.Instance != null)
+        {
+            BannerAdManager.Instance.HideBanner();
+        }
     }
     public void GotoMenu()
     {

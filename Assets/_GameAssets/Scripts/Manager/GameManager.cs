@@ -6,6 +6,7 @@ using System.Globalization;
 
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 using Random = UnityEngine.Random;
 
 public class GameManager : MonoBehaviour
@@ -17,6 +18,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private LevelData currentLevel;
 
     [Header("UI")]
+    [SerializeField] private Image background;
     [SerializeField] private TMP_Text levelText;
     [SerializeField] private TMP_Text hintText;
     [SerializeField] private TMP_Text civilizationNameText;
@@ -38,6 +40,8 @@ public class GameManager : MonoBehaviour
     public string currentInput = "";
     public bool inputLocked;
 
+    public bool isTestLevel = false;
+    public int testLevelIndex = 0;
     public int interstitialAdsShowCount = 0;
     
     [SerializeField] private int interstitialMaxAdsShowCount = 2;
@@ -64,8 +68,12 @@ public class GameManager : MonoBehaviour
     public void StartLevel(int _civilizationIndex,int _civilizationLevelIndex)
     {
         CivilizationIndex = _civilizationIndex;
-        CivilizationLevelIndex= _civilizationLevelIndex;
+        if(isTestLevel)
+            CivilizationLevelIndex = testLevelIndex;
+        else
+            CivilizationLevelIndex= _civilizationLevelIndex;
         currentLevel = levelDataPool[CivilizationIndex].datas[CivilizationLevelIndex];
+        background.sprite = levelDataPool[CivilizationIndex].backgroundSprite;
         currentQuestionIndex = 0;
         correctAnswerCount = 0;
         currentInput = "";
@@ -148,10 +156,12 @@ public class GameManager : MonoBehaviour
             CheckAnswer();
             return;
         }
-            
-        if (!currentQuestionViewList[currentQuestionIndex].slots[currentInput.Length].isHaveLetter)
+        AnswerSlot currentSlot = currentQuestionViewList[currentQuestionIndex].slots[currentInput.Length];
+        if (!currentSlot.isHaveLetter 
+            && !currentSlot.isUseHint)
             currentInput += NormalizeText(letter);
-        
+        if (currentSlot.isUseHint)
+            currentInput +=currentSlot.Letter;
         currentQuestionViewList[currentQuestionIndex].SetSlotLetter(currentInput.Length - 1, letter);
       
         if (currentInput.Length == question.answer.Length)
@@ -263,32 +273,136 @@ public class GameManager : MonoBehaviour
 
         inputLocked = false;
     }
-
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.A))
+            CompleteLevel();
+    }
     private void CompleteLevel()
     {
         inputLocked = true;
-        interstitialAdsShowCount++;
-        if(BannerAdManager.Instance!=null)
-            BannerAdManager.Instance.HideBanner();
 
-        if (InterstitialAdManager.Instance!=null && interstitialAdsShowCount>=interstitialMaxAdsShowCount )
+        interstitialAdsShowCount++;
+
+        if (BannerAdManager.Instance != null)
+        {
+            BannerAdManager.Instance.HideBanner();
+        }
+
+        if (InterstitialAdManager.Instance != null &&
+            interstitialAdsShowCount >= interstitialMaxAdsShowCount)
         {
             InterstitialAdManager.Instance.ShowAd();
-        }
-        
 
-        levelCompletePanel.Init(currentLevel.goldReward, currentLevel.secretPhrase, currentLevel.completionInfo,currentLevel.secretPhrasePicture);
+            interstitialAdsShowCount = 0;
+        }
+
+        // Level Complete panel
+        levelCompletePanel.Init(
+            currentLevel.goldReward,
+            currentLevel.secretPhrase,
+            currentLevel.completionInfo,
+            currentLevel.secretPhrasePicture
+        );
+
         levelCompletePanel.gameObject.SetActive(true);
 
 
-        CivilizationLevelIndex++;
-        if(CivilizationLevelIndex<levelDataPool[CivilizationIndex].datas.Count)
+        // ---------------------------------------------------
+        // CURRENT CIVILIZATION SAVE
+        // ---------------------------------------------------
+
+        string currentCivilizationName =
+            levelDataPool[CivilizationIndex]
+            .civilization
+            .ToString();
+
+        // Leveli HER ZAMAN kaydet.
+        // 10. level de burada kaydedilecek.
+        LevelProgressManager.Instance.CompleteLevel(
+            currentLevel.levelNumber,
+            currentCivilizationName
+        );
+
+
+        // ---------------------------------------------------
+        // NEXT LEVEL CONTROL
+        // ---------------------------------------------------
+
+        int nextLevelIndex =
+            CivilizationLevelIndex + 1;
+
+        bool hasNextLevel =
+            nextLevelIndex <
+            levelDataPool[CivilizationIndex].datas.Count;
+
+
+        if (hasNextLevel)
         {
-            LevelProgressManager.Instance.CompleteLevel(currentLevel.levelNumber, levelDataPool[CivilizationIndex].civilization.ToString());
+            // Aynı medeniyette sonraki level.
+            CivilizationLevelIndex =
+                nextLevelIndex;
+
+            Debug.Log(
+                currentCivilizationName +
+                " sonraki level: " +
+                (CivilizationLevelIndex + 1)
+            );
+
+            return;
         }
-       else
+
+
+        // ---------------------------------------------------
+        // CIVILIZATION COMPLETED
+        // ---------------------------------------------------
+
+        Debug.Log(
+            currentCivilizationName +
+            " medeniyetinin tüm bölümleri tamamlandı."
+        );
+
+
+        int nextCivilizationIndex =
+            CivilizationIndex + 1;
+
+
+        // Başka medeniyet var mı?
+        if (nextCivilizationIndex <
+            levelDataPool.Count)
         {
-            Debug.Log("Tüm seviyeler tamamlandı.");
+            CivilizationIndex =
+                nextCivilizationIndex;
+
+            // ÇOK ÖNEMLİ:
+            // Yeni medeniyet Level 1'den başlamalı.
+            CivilizationLevelIndex = 0;
+
+
+            string nextCivilizationName =
+                levelDataPool[CivilizationIndex]
+                .civilization
+                .ToString();
+
+
+            LevelProgressManager.Instance
+                .NextCivilization(
+                    CivilizationIndex,
+                    nextCivilizationName
+                );
+
+
+            Debug.Log(
+                "Yeni medeniyete geçildi: " +
+                nextCivilizationName +
+                " Level 1"
+            );
+        }
+        else
+        {
+            Debug.Log(
+                "Oyundaki tüm medeniyetler tamamlandı."
+            );
         }
     }
 
@@ -325,6 +439,7 @@ public class GameManager : MonoBehaviour
         string letterToAdd = question.answer[currentInput.Length].ToString();
         currentInput += NormalizeText(letterToAdd);
         currentQuestionViewList[currentQuestionIndex].SetSlotLetter(currentInput.Length-1, letterToAdd);
+        currentQuestionViewList[currentQuestionIndex].slots[currentInput.Length - 1].isUseHint = true;
         if (currentInput.Length == question.answer.Length)
         {
             CheckAnswer();

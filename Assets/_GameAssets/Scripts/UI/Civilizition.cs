@@ -25,14 +25,47 @@ public class Civilizition : MonoBehaviour
         button.onClick.AddListener(OnCivilizationClicked);
     }
 
-    public void SetCivilizationInfo(int level, bool isUnlocked)
+    public void SetCivilizationInfo(
+    int level,
+    bool isUnlocked
+)
     {
-        civilizationLevel = level;
-        civilizationIndex = civilizationType.GetHashCode();
-        levelText.text ="Seviye "+level.ToString();
-        lockIcon.SetActive(!isUnlocked);
-        if(level>10)
-            completedIcon.SetActive(true);
+        civilizationIndex =
+            (int)civilizationType;
+
+        bool isCompleted =
+            level > 10;
+
+        // Level hiçbir zaman UI'da 10'u geçmesin.
+        civilizationLevel =
+            Mathf.Clamp(
+                level,
+                1,
+                10
+            );
+
+        if (isCompleted)
+        {
+            levelText.text =
+                "Tamamlandı";
+        }
+        else
+        {
+            levelText.text =
+                "Seviye " +
+                civilizationLevel;
+        }
+
+        lockIcon.SetActive(
+            !isUnlocked
+        );
+
+        completedIcon.SetActive(
+            isCompleted
+        );
+
+        button.interactable =
+            isUnlocked;
     }
     public void OnCivilizationClicked()
     {

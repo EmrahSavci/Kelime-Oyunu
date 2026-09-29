@@ -12,6 +12,8 @@ public class AnswerSlot : MonoBehaviour
 
     [SerializeField] private GameObject flowEffect;
     public bool isHaveLetter;
+    public bool isUseHint = false;
+    public string Letter => letterText.text;
     public RectTransform RectTransform { get; private set; }
     private void Awake()
     {
@@ -22,7 +24,7 @@ public class AnswerSlot : MonoBehaviour
 
     public void SetLetter(string letter)
     {  
-        if (isHaveLetter) return;
+        if (isHaveLetter || isUseHint) return;
         if (letter != "")
         {
             isHaveLetter = true;

@@ -35,19 +35,37 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
         levelStartButton.onClick.RemoveAllListeners();
         levelStartButton.onClick.AddListener(LoadLevel);
     }
-    public void GetCivilizationData(string _civilizationName,int currentLevel,int civilizationIndex)
+    public void GetCivilizationData(
+    string _civilizationName,
+    int currentLevel,
+    int civilizationIndex
+)
     {
-        civilizationName = _civilizationName;
-        levelIndex = currentLevel;
-        civilizationLevel = civilizationIndex;
+        civilizationName =
+            _civilizationName;
 
-        levelText.text = "Seviye " + currentLevel.ToString();
+        levelIndex =
+            Mathf.Clamp(
+                currentLevel,
+                1,
+                10
+            );
+
+        civilizationLevel =
+            civilizationIndex;
+
+        levelText.text =
+            "Seviye " +
+            levelIndex;
+
         isClicableStartButton = true;
-        ShowTopArea();
-        myCanvasGroup.blocksRaycasts = true;
 
+        ShowTopArea();
+
+        myCanvasGroup.blocksRaycasts =
+            true;
     }
-   public void OpenPanel()
+    public void OpenPanel()
     {
         LeanTween.value(0,1,0.3f).setOnUpdate((float value)=>myCanvasGroup.alpha= value);
         myCanvasGroup.blocksRaycasts = true;

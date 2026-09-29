@@ -28,7 +28,7 @@ MonoBehaviour:
     secretRevealIndices: 0000000001000000
   - question: "Bir belgenin k\xE2\u011F\u0131da \xE7o\u011Falt\u0131lm\u0131\u015F
       \xF6rne\u011Fi."
-    answer: fotokobi
+    answer: fotokopi
     secretRevealIndices: 03000000
   - question: "R\xFCzg\xE2r g\xFCc\xFCyle ilerleyen deniz arac\u0131."
     answer: yelkenli

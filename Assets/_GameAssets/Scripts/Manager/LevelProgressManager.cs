@@ -1,16 +1,15 @@
-
 using UnityEngine;
 using System.Collections.Generic;
+
 public class LevelProgressManager : MonoBehaviour
 {
     public static LevelProgressManager Instance { get; private set; }
 
     public List<Civilizition> civilizitions;
-    
 
     private void Awake()
     {
-        if (Instance != null)
+        if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
             return;
@@ -18,54 +17,159 @@ public class LevelProgressManager : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
+
         SetCivilationsLevels();
     }
 
-    public int GetCompletedLevel(string key)
+    /// <summary>
+    /// Medeniyette oyuncunun ulaşabildiği level.
+    ///
+    /// Örnek:
+    /// Egypt = 1  -> Level 1 açık
+    /// Egypt = 5  -> Level 5'e kadar gelmiş
+    /// Egypt = 11 -> 10 level tamamlanmış
+    /// </summary>
+    public int GetCompletedLevel(string civilizationName)
     {
-        return PlayerPrefs.GetInt(key,0);
+        if (civilizationName == CivilizationType.Egypt.ToString())
+        {
+            return PlayerPrefs.GetInt(civilizationName, 1);
+        }
+
+        return PlayerPrefs.GetInt(civilizationName, 0);
     }
+
     public int GetCivilizationIndex()
     {
-        return PlayerPrefs.GetInt(SaveData.civilization,1 );
+        return PlayerPrefs.GetInt(
+            SaveData.civilization,
+            0
+        );
     }
-    public string GetCivilizationName(string key)
-    {
-        return PlayerPrefs.GetString(SaveData.civilizationNameKey, key);
-    }
-    public void CompleteLevel(int levelNumber,string civilationName)
-    {
-        int completedLevel = GetCompletedLevel(civilationName);
-        int completedCivilization = GetCivilizationIndex();
-        string civilizationName = GetCivilizationName(civilationName);
-        PlayerPrefs.SetString(SaveData.civilizationNameKey, civilizationName);//son girilen medeniyet ismini kaydetmek için
-        if (levelNumber >= completedLevel)
-        {
-            PlayerPrefs.SetInt(civilationName, (levelNumber+1));
-            if (levelNumber >= 0 && completedCivilization < PlayerPrefs.GetInt(civilationName, 1))
-            {
-                PlayerPrefs.SetInt(SaveData.civilization, (completedCivilization + 1));
-               
-            }
-               
 
-            PlayerPrefs.Save();
+    public string GetCivilizationName(string defaultName)
+    {
+        return PlayerPrefs.GetString(
+            SaveData.civilizationNameKey,
+            defaultName
+        );
+    }
+
+    /// <summary>
+    /// Mevcut level tamamlandığında çağrılır.
+    /// </summary>
+    public void CompleteLevel(
+        int levelNumber,
+        string civilizationName
+    )
+    {
+        int savedLevel = GetCompletedLevel(civilizationName);
+
+        // LevelNumber 1 ise artık level 2 açılmalı.
+        int nextLevel = levelNumber + 1;
+
+        if (nextLevel > savedLevel)
+        {
+            PlayerPrefs.SetInt(
+                civilizationName,
+                nextLevel
+            );
         }
+
+        // Son oynanan medeniyeti kaydet.
+        PlayerPrefs.SetString(
+            SaveData.civilizationNameKey,
+            civilizationName
+        );
+
+        PlayerPrefs.Save();
+
         SetCivilationsLevels();
     }
-   public void SetCivilationsLevels()
+
+    /// <summary>
+    /// Bir medeniyet tamamen tamamlandığında
+    /// sonraki medeniyeti açar.
+    /// </summary>
+    public void NextCivilization(
+        int nextCivilizationIndex,
+        string nextCivilizationName
+    )
     {
+        // Yeni medeniyetin Level 1'ini aç.
+        if (PlayerPrefs.GetInt(nextCivilizationName, 0) < 1)
+        {
+            PlayerPrefs.SetInt(
+                nextCivilizationName,
+                1
+            );
+        }
+
+        // Aktif medeniyet index'i.
+        PlayerPrefs.SetInt(
+            SaveData.civilization,
+            nextCivilizationIndex
+        );
+
+        // Aktif medeniyet adı.
+        PlayerPrefs.SetString(
+            SaveData.civilizationNameKey,
+            nextCivilizationName
+        );
+
+        PlayerPrefs.Save();
+
+        SetCivilationsLevels();
+
+        Debug.Log(
+            "Yeni medeniyet açıldı: " +
+            nextCivilizationName +
+            " Index: " +
+            nextCivilizationIndex
+        );
+    }
+
+    public void SetCivilationsLevels()
+    {
+        if (civilizitions == null)
+            return;
+
         for (int i = 0; i < civilizitions.Count; i++)
         {
-            if(PlayerPrefs.GetInt(civilizitions[i].civilizationType.ToString(), 0) >= 1 || civilizitions[i].civilizationType==CivilizationType.Egypt)
+            Civilizition civilization = civilizitions[i];
+
+            string key =
+                civilization.civilizationType.ToString();
+
+            int savedLevel;
+
+            // Egypt her zaman başlangıçta açık.
+            if (civilization.civilizationType ==
+                CivilizationType.Egypt)
             {
-                civilizitions[i].SetCivilizationInfo(PlayerPrefs.GetInt(civilizitions[i].civilizationType.ToString(), 1), true);
+                savedLevel =
+                    PlayerPrefs.GetInt(key, 1);
             }
             else
             {
-                civilizitions[i].SetCivilizationInfo(PlayerPrefs.GetInt(civilizitions[i].civilizationType.ToString(), 1), false);
+                savedLevel =
+                    PlayerPrefs.GetInt(key, 0);
             }
+
+            bool isUnlocked =
+                civilization.civilizationType ==
+                CivilizationType.Egypt ||
+                savedLevel >= 1;
+
+            int displayLevel =
+                savedLevel <= 0
+                ? 1
+                : savedLevel;
+
+            civilization.SetCivilizationInfo(
+                displayLevel,
+                isUnlocked
+            );
         }
     }
-    
 }
