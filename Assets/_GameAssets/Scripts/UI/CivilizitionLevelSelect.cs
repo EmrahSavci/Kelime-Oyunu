@@ -3,7 +3,7 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-public class CivilizationLevelSelect : MonoBehaviour,IPanel
+public class CivilizationLevelSelect : MonoBehaviour, IPanel
 {
     public static CivilizationLevelSelect Instance;
 
@@ -11,7 +11,8 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
     [SerializeField] private CanvasGroup myCanvasGroup;
     [SerializeField] private Button levelStartButton;
     [SerializeField] private TextMeshProUGUI levelText;
-   
+    [SerializeField] private Image menuBackground;
+    [SerializeField] private Sprite[] menuBgSprites;
     [Space(10)]
     [Header("Data Info")]
     [SerializeField] private string civilizationName;
@@ -29,6 +30,10 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
     private void Awake()
     {
         Instance = this;
+        int index = PlayerPrefs.GetInt(SaveData.civilization, 0);
+
+
+        menuBackground.sprite = menuBgSprites[index];
     }
     void Start()
     {
@@ -41,6 +46,7 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
     int civilizationIndex
 )
     {
+        menuBackground.sprite = menuBgSprites[civilizationIndex];
         civilizationName =
             _civilizationName;
 
@@ -67,20 +73,20 @@ public class CivilizationLevelSelect : MonoBehaviour,IPanel
     }
     public void OpenPanel()
     {
-        LeanTween.value(0,1,0.3f).setOnUpdate((float value)=>myCanvasGroup.alpha= value);
+        LeanTween.value(0, 1, 0.3f).setOnUpdate((float value) => myCanvasGroup.alpha = value);
         myCanvasGroup.blocksRaycasts = true;
     }
     void LoadLevel()
     {
-       if (isClicableStartButton==false)
-       return;
+        if (isClicableStartButton == false)
+            return;
 
         isClicableStartButton = false;
-        UIManager.Instance.Transition(0, 1,OpenQestionPanel);
+        UIManager.Instance.Transition(0, 1, OpenQestionPanel);
     }
     void OpenQestionPanel()
     {
         GameManager.Instance.StartLevel(civilizationLevel, levelIndex - 1);
     }
-   
+
 }

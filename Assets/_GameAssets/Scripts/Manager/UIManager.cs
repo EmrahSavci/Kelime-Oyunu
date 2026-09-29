@@ -8,9 +8,11 @@ public class UIManager : MonoBehaviour
     public CivilizationLevelSelect levelSelect;
 
     public CanvasGroup transationImage;
+
+    
     private void OnEnable()
     {
-        OpenCurrentCivilizationLevelSelectPanel();
+        
         LeanTween.value(1, 0, 1f).setOnUpdate((float value) => transationImage.alpha = value).setOnComplete(()=>OpenCurrentCivilizationLevelSelectPanel());
     }
     private void Awake()
@@ -47,6 +49,8 @@ public class UIManager : MonoBehaviour
             displayedLevel,
             civilizationIndex
         );
+
+       
 
         if (BannerAdManager.Instance != null)
         {
