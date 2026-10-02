@@ -33,7 +33,7 @@ public class BottomButtonArea : MonoBehaviour
 
     void ClickButton(int index)
     {
-        ButtonBg[currentButtonIndex].gameObject.SetActive(false);
+        //ButtonBg[currentButtonIndex].gameObject.SetActive(false);
         for (int i = 0; i < panels.Length; i++)
         {
             panels[i].blocksRaycasts = false;
@@ -43,13 +43,13 @@ public class BottomButtonArea : MonoBehaviour
             interactable.Animation();
         }
         LeanTween.value(1, 0, 0.3f).setOnUpdate((float value) => panels[currentButtonIndex].alpha = value);
-        LeanTween.moveLocal(buttonMoveBg, ButtonBg[index].localPosition, 0.3f).setOnComplete(() =>
-        {
-            currentButtonIndex = index;
-            ButtonBg[currentButtonIndex].gameObject.SetActive(true);
-            panels[index].blocksRaycasts = true;
+        //LeanTween.moveLocal(buttonMoveBg, ButtonBg[index].localPosition, 0.3f).setOnComplete(() =>
+        //{
+        //    currentButtonIndex = index;
+        //    ButtonBg[currentButtonIndex].gameObject.SetActive(true);
+        //    panels[index].blocksRaycasts = true;
            
-        });
+        //});
         //if (index == 0)
         //    panels[3].alpha = 0;
        

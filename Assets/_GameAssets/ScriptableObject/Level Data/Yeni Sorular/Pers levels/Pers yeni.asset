@@ -25,5 +25,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8d0036eba49459742934d0be0f4306ed, type: 2}
   CivilizationName: Persia
   civilization: 1
-  backgroundSprite: {fileID: 21300000, guid: 9e34ac8138eb0e446977172bdaabcf53, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: e430c1768d66de64abe291b01bc313e7, type: 3}
   ambienceSound: {fileID: 8300000, guid: 7a18e41eb12cc4d418e0c93730c74d54, type: 3}

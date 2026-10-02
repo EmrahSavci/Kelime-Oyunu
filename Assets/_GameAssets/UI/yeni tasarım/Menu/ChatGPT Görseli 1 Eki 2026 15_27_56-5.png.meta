@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 7ae9c1b3b4952474580fe7e636329c09
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8680493539260865890
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_0"
+  - first:
+      213: 8727891052247316446
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_1"
+  - first:
+      213: 9163546548312203242
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_2"
+  - first:
+      213: 5381296725727871670
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_3"
+  - first:
+      213: 7692792734599204455
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_4"
+  - first:
+      213: -2324398556786007521
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_5"
+  - first:
+      213: -9055809931394667380
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_6"
+  - first:
+      213: -1244867355789310886
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_7"
+  - first:
+      213: 850046644085294982
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_8"
+  - first:
+      213: -186996534687057584
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_9"
+  - first:
+      213: 6996039109122057229
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_10"
+  - first:
+      213: 3295387218883484466
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_11"
+  - first:
+      213: -2201741548276240026
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_12"
+  - first:
+      213: 4230268435332295939
+    second: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_13"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_0"
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 677
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9268450e11b88780800000000000000
+      internalID: -8680493539260865890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_1"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 19
+        width: 2047
+        height: 655
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7f28f6ba2bf1970800000000000000
+      internalID: 8727891052247316446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_2"
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 524
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefd7eef8057b2f70800000000000000
+      internalID: 9163546548312203242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_3"
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 31
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b28bf75cd43eaa40800000000000000
+      internalID: 5381296725727871670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_4"
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ecd74eb3a42ca60800000000000000
+      internalID: 7692792734599204455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_5"
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 31
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12e65ae3d31ebfd0800000000000000
+      internalID: -2324398556786007521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_6"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 33
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c24cdd8dc435280800000000000000
+      internalID: -9055809931394667380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_7"
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 39
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54c2b94cb759bee0800000000000000
+      internalID: -1244867355789310886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_8"
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 29
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68787374be8fbcb00800000000000000
+      internalID: 850046644085294982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_9"
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 29
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059bfb774a7a76df0800000000000000
+      internalID: -186996534687057584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_10"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 21
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04e5fdc08ce61160800000000000000
+      internalID: 6996039109122057229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_11"
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 21
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b99e247319bbd20800000000000000
+      internalID: 3295387218883484466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_12"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 18
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661b6c72ab7d171e0800000000000000
+      internalID: -2201741548276240026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_13"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 15
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d6780aabee4ba30800000000000000
+      internalID: 4230268435332295939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_0": -8680493539260865890
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_1": 8727891052247316446
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_10": 6996039109122057229
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_11": 3295387218883484466
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_12": -2201741548276240026
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_13": 4230268435332295939
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_2": 9163546548312203242
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_3": 5381296725727871670
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_4": 7692792734599204455
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_5": -2324398556786007521
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_6": -9055809931394667380
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_7": -1244867355789310886
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_8": 850046644085294982
+      "ChatGPT G\xF6rseli 1 Eki 2026 15_27_56-5_9": -186996534687057584
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

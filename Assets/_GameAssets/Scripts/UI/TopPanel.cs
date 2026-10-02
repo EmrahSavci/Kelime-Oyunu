@@ -31,8 +31,8 @@ public class TopPanel : MonoBehaviour
     public void ShowCivilizationArea(bool enable,string infoText)
     {
         civilizationInfoArea.SetActive(enable);
-        civilizationInfoText.gameObject.SetActive(enable);
-        civilizationInfoText.text = infoText;
+       // civilizationInfoText.gameObject.SetActive(enable);
+       // civilizationInfoText.text = infoText;
         gameInCivilizationName.gameObject.SetActive(false);
         gameInLevelText.gameObject.SetActive(false);
     }

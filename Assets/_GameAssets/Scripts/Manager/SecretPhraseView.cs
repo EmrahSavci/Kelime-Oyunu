@@ -16,16 +16,16 @@ public class SecretPhraseView : MonoBehaviour
         ClearOldSlots();
 
         slots = new SecretSlot[secretPhrase.Length];
-        if(slots.Length >8)
-        {
-            horizontalLayout.childControlWidth = true;
-            horizontalLayout.childForceExpandWidth = true;
-        }
-        else
-        {
-            horizontalLayout.childControlWidth = false;
-            horizontalLayout.childForceExpandWidth = false;
-        }
+        //if(slots.Length >8)
+        //{
+        //    horizontalLayout.childControlWidth = true;
+        //    horizontalLayout.childForceExpandWidth = true;
+        //}
+        //else
+        //{
+        //    horizontalLayout.childControlWidth = false;
+        //    horizontalLayout.childForceExpandWidth = false;
+        //}
             
         for (int i = 0; i < secretPhrase.Length; i++)
         {

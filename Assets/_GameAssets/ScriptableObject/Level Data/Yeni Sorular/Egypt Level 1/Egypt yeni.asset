@@ -25,5 +25,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f8f9a13ea1d469c419c7fb02929ae020, type: 2}
   CivilizationName: Egypt
   civilization: 0
-  backgroundSprite: {fileID: 21300000, guid: 1ae577368f03ba64ea1b996491225d64, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: f116f9662f438754796841ed13ae5225, type: 3}
   ambienceSound: {fileID: 8300000, guid: 1f8f57a7d4f85ad4eb04b3c39d92622c, type: 3}

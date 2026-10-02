@@ -146,25 +146,44 @@ public class GameManager : MonoBehaviour
     }
     public void OnKeyboardLetterPressed(string letter)
     {
-        if (inputLocked) return;
+        if (inputLocked)
+            return;
 
         Vibration.VibratePop();
-        QuestionData question = currentLevel.questions[currentQuestionIndex];
 
-        if (currentInput.Length >= question.answer.Length)
+        QuestionView currentView =
+            currentQuestionViewList[currentQuestionIndex];
+
+        // Soldan başlayarak ilk boş slotu bul.
+        int emptySlotIndex =
+            currentView.GetFirstEmptySlotIndex();
+
+        // Boş slot kalmadıysa cevabı kontrol et.
+        if (emptySlotIndex == -1)
         {
-            CheckAnswer();
+            if (currentView.AreAllSlotsFilled())
+            {
+                CheckAnswer();
+            }
+
             return;
         }
-        AnswerSlot currentSlot = currentQuestionViewList[currentQuestionIndex].slots[currentInput.Length];
-        if (!currentSlot.isHaveLetter 
-            && !currentSlot.isUseHint)
-            currentInput += NormalizeText(letter);
-        if (currentSlot.isUseHint)
-            currentInput +=currentSlot.Letter;
-        currentQuestionViewList[currentQuestionIndex].SetSlotLetter(currentInput.Length - 1, letter);
-      
-        if (currentInput.Length == question.answer.Length)
+
+        string normalizedLetter =
+            NormalizeText(letter);
+
+        // Harfi doğrudan ilk boş slota yaz.
+        currentView.SetSlotLetter(
+            emptySlotIndex,
+            normalizedLetter
+        );
+
+        // currentInput artık slotların gerçek sırasından oluşturuluyor.
+        currentInput =
+            currentView.GetCurrentAnswer();
+
+        // Bütün kutular dolduysa cevabı kontrol et.
+        if (currentView.AreAllSlotsFilled())
         {
             CheckAnswer();
         }
@@ -172,21 +191,47 @@ public class GameManager : MonoBehaviour
 
     public void OnBackspacePressed()
     {
-        if (inputLocked) return;
-        if (currentInput.Length <= 0) return;
+        if (inputLocked)
+            return;
 
-        int lastIndex = currentInput.Length - 1;
-        currentInput = currentInput.Substring(0, lastIndex);
-        currentQuestionViewList[currentQuestionIndex].ClearSlot(lastIndex);
+        QuestionView currentView =
+            currentQuestionViewList[currentQuestionIndex];
+
+        // Kullanıcının doldurduğu en sağdaki slot.
+        // Hint slotları atlanır.
+        int lastIndex =
+            currentView.GetLastEditableFilledSlotIndex();
+
+        if (lastIndex == -1)
+            return;
+
+        currentView.ClearSlot(lastIndex);
+
+        currentInput =
+            currentView.GetCurrentAnswer();
     }
 
     private void CheckAnswer()
     {
-        
-        QuestionData question = currentLevel.questions[currentQuestionIndex];
 
-        string normalizedInput = NormalizeText(currentInput);
-        string normalizedAnswer = NormalizeText(question.answer);
+        QuestionData question =
+        currentLevel.questions[currentQuestionIndex];
+
+        QuestionView currentView =
+            currentQuestionViewList[currentQuestionIndex];
+
+        // Bütün slotlar dolmadan cevap kontrol edilmesin.
+        if (!currentView.AreAllSlotsFilled())
+            return;
+
+        currentInput =
+            currentView.GetCurrentAnswer();
+
+        string normalizedInput =
+            NormalizeText(currentInput);
+
+        string normalizedAnswer =
+            NormalizeText(question.answer);
 
         if (normalizedInput == normalizedAnswer)
         {
@@ -239,7 +284,7 @@ public class GameManager : MonoBehaviour
         else
             currentQuestionViewList[currentQuestionIndex].ShowBg(true);
 
-        autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
+        //autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
 
        
         if(correctAnswerCount >= currentLevel.questions.Length)
@@ -420,27 +465,79 @@ public class GameManager : MonoBehaviour
     }
     public void AddRandomLetter()
     {
-        if (inputLocked) return;
-        Vibration.VibratePop();
-        QuestionData question = currentLevel.questions[currentQuestionIndex];
-        if (currentInput.Length >= question.answer.Length)
+        if (inputLocked)
             return;
-        List<int> emptyIndices = new List<int>();
-        for (int i = 0; i < question.answer.Length; i++)
+
+        Vibration.VibratePop();
+
+        QuestionData question =
+            currentLevel.questions[currentQuestionIndex];
+
+        QuestionView currentView =
+            currentQuestionViewList[currentQuestionIndex];
+
+        List<int> emptyIndices =
+            new List<int>();
+
+
+        // Gerçek slotlara bakıyoruz.
+        for (int i = 0; i < currentView.slots.Length; i++)
         {
-            if (i >= currentInput.Length || string.IsNullOrEmpty(currentInput[i].ToString()))
+            AnswerSlot slot =
+                currentView.slots[i];
+
+            if (!slot.isHaveLetter &&
+                !slot.isUseHint)
             {
                 emptyIndices.Add(i);
             }
         }
+
+
         if (emptyIndices.Count == 0)
             return;
-        int randomIndex = emptyIndices[Random.Range(0, emptyIndices.Count)];
-        string letterToAdd = question.answer[currentInput.Length].ToString();
-        currentInput += NormalizeText(letterToAdd);
-        currentQuestionViewList[currentQuestionIndex].SetSlotLetter(currentInput.Length-1, letterToAdd);
-        currentQuestionViewList[currentQuestionIndex].slots[currentInput.Length - 1].isUseHint = true;
-        if (currentInput.Length == question.answer.Length)
+
+
+        // Rastgele BOŞ slot seç.
+        int randomIndex =
+            emptyIndices[
+                Random.Range(
+                    0,
+                    emptyIndices.Count
+                )
+            ];
+
+
+        string letterToAdd =
+            question.answer[randomIndex]
+            .ToString();
+
+
+        // Harfi slota yaz.
+        currentView.SetSlotLetter(
+            randomIndex,
+            letterToAdd
+        );
+
+
+        // Bu slot artık hint slotu.
+        currentView.slots[randomIndex]
+            .isUseHint = true;
+
+
+        // Flow effect tekrar hesaplanır.
+        // Rastgele açılan slotun sonrasına değil,
+        // ilk boş slota gider.
+        currentView.RefreshFlowEffect();
+
+
+        currentInput =
+            currentView.GetCurrentAnswer();
+
+
+        // Hint son boş kutuyu da doldurduysa
+        // cevap tamamlanmış olabilir.
+        if (currentView.AreAllSlotsFilled())
         {
             CheckAnswer();
         }

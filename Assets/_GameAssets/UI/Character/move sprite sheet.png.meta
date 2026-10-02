@@ -1,0 +1,654 @@
+fileFormatVersion: 2
+guid: 6d807a5c5723a554fb4075c0b0c9e0ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5287949256752541051
+    second: move sprite sheet_0
+  - first:
+      213: -3660374096367378127
+    second: move sprite sheet_1
+  - first:
+      213: -7624890328855081144
+    second: move sprite sheet_2
+  - first:
+      213: -211267408777397213
+    second: move sprite sheet_3
+  - first:
+      213: -3107132052843233007
+    second: move sprite sheet_4
+  - first:
+      213: 2940919309398382604
+    second: move sprite sheet_5
+  - first:
+      213: -6467262732599660652
+    second: move sprite sheet_6
+  - first:
+      213: -6864608181452736808
+    second: move sprite sheet_7
+  - first:
+      213: 6842638223930705286
+    second: move sprite sheet_8
+  - first:
+      213: -1335731850203553332
+    second: move sprite sheet_9
+  - first:
+      213: 4545185429234184583
+    second: move sprite sheet_10
+  - first:
+      213: -7018351956877398029
+    second: move sprite sheet_11
+  - first:
+      213: -7028999790421257764
+    second: move sprite sheet_12
+  - first:
+      213: -5226298787635440307
+    second: move sprite sheet_13
+  - first:
+      213: -8288868288208828794
+    second: move sprite sheet_14
+  - first:
+      213: 5160187780435303959
+    second: move sprite sheet_15
+  - first:
+      213: -5087441416349174225
+    second: move sprite sheet_16
+  - first:
+      213: -252623485558854776
+    second: move sprite sheet_17
+  - first:
+      213: 3112261922225276794
+    second: move sprite sheet_18
+  - first:
+      213: -2255397860057178085
+    second: move sprite sheet_19
+  - first:
+      213: -2552587398976831029
+    second: move sprite sheet_20
+  - first:
+      213: -2321122499325670024
+    second: move sprite sheet_21
+  - first:
+      213: 5355007187893244871
+    second: move sprite sheet_22
+  - first:
+      213: -474982762642372753
+    second: move sprite sheet_23
+  - first:
+      213: -5813800429787270861
+    second: move sprite sheet_24
+  - first:
+      213: 1810954430986316416
+    second: move sprite sheet_25
+  - first:
+      213: 7208855268193710878
+    second: move sprite sheet_26
+  - first:
+      213: 5716527814313074295
+    second: move sprite sheet_27
+  - first:
+      213: -159859230641145750
+    second: move sprite sheet_28
+  - first:
+      213: -6138796845112147231
+    second: move sprite sheet_29
+  - first:
+      213: -4275825685513077115
+    second: move sprite sheet_30
+  - first:
+      213: 7920768690273297019
+    second: move sprite sheet_31
+  - first:
+      213: -5859145059251668083
+    second: move sprite sheet_32
+  - first:
+      213: 5209556029304916229
+    second: move sprite sheet_33
+  - first:
+      213: 2512897737609073231
+    second: move sprite sheet_34
+  - first:
+      213: 5425781007461759238
+    second: move sprite sheet_35
+  - first:
+      213: -2417331895741469105
+    second: move sprite sheet_36
+  - first:
+      213: -3791472441485132250
+    second: move sprite sheet_37
+  - first:
+      213: -5531082390391773383
+    second: move sprite sheet_38
+  - first:
+      213: -1299074113852938350
+    second: move sprite sheet_39
+  - first:
+      213: -425755491559824341
+    second: move sprite sheet_40
+  - first:
+      213: -2672928730174426070
+    second: move sprite sheet_41
+  - first:
+      213: -8695710136523019802
+    second: move sprite sheet_42
+  - first:
+      213: 4831807321627792645
+    second: move sprite sheet_43
+  - first:
+      213: 7791766653851885760
+    second: move sprite sheet_44
+  - first:
+      213: 8903214219148359059
+    second: move sprite sheet_45
+  - first:
+      213: 8008676135872478327
+    second: move sprite sheet_46
+  - first:
+      213: 1717919905954887626
+    second: move sprite sheet_47
+  - first:
+      213: -7989868011330135785
+    second: move sprite sheet_48
+  - first:
+      213: 7747804323300226089
+    second: move sprite sheet_49
+  - first:
+      213: 7458804181564258740
+    second: move sprite sheet_50
+  - first:
+      213: -8392193306298499802
+    second: move sprite sheet_51
+  - first:
+      213: -269051880487106426
+    second: move sprite sheet_52
+  - first:
+      213: -7507483027466439344
+    second: move sprite sheet_53
+  - first:
+      213: 5316112356730485677
+    second: move sprite sheet_54
+  - first:
+      213: 1111588970869118345
+    second: move sprite sheet_55
+  - first:
+      213: 5755006368905701745
+    second: move sprite sheet_56
+  - first:
+      213: -2808664015248065072
+    second: move sprite sheet_57
+  - first:
+      213: 2281363995317862221
+    second: move sprite sheet_58
+  - first:
+      213: 2200430763320542701
+    second: move sprite sheet_59
+  - first:
+      213: 8453432235457325807
+    second: move sprite sheet_60
+  - first:
+      213: -8488790155322326845
+    second: move sprite sheet_61
+  - first:
+      213: 3673632786042032201
+    second: move sprite sheet_62
+  - first:
+      213: 5851039620839826823
+    second: move sprite sheet_63
+  - first:
+      213: 8795186049955704330
+    second: move sprite sheet_64
+  - first:
+      213: -8140700621340585630
+    second: move sprite sheet_65
+  - first:
+      213: -5687294394447144611
+    second: move sprite sheet_66
+  - first:
+      213: -8111944037885588836
+    second: move sprite sheet_67
+  - first:
+      213: 6325416842883207426
+    second: move sprite sheet_68
+  - first:
+      213: -3703528869175678276
+    second: move sprite sheet_69
+  - first:
+      213: 7985776982943609068
+    second: move sprite sheet_70
+  - first:
+      213: 6848113537852245451
+    second: move sprite sheet_71
+  - first:
+      213: 2372517332308175312
+    second: move sprite sheet_72
+  - first:
+      213: -8025490622381111878
+    second: move sprite sheet_73
+  - first:
+      213: -8322993634406513152
+    second: move sprite sheet_74
+  - first:
+      213: 1759325308576919379
+    second: move sprite sheet_75
+  - first:
+      213: 8661048995777438088
+    second: move sprite sheet_76
+  - first:
+      213: 7294799031653502737
+    second: move sprite sheet_77
+  - first:
+      213: -5025572758923556779
+    second: move sprite sheet_78
+  - first:
+      213: 834912417593541439
+    second: move sprite sheet_79
+  - first:
+      213: -3044171653583290853
+    second: move sprite sheet_80
+  - first:
+      213: 174143488293607980
+    second: move sprite sheet_81
+  - first:
+      213: -2203491744226994613
+    second: move sprite sheet_82
+  - first:
+      213: 856951910950646469
+    second: move sprite sheet_83
+  - first:
+      213: 414931495476575242
+    second: move sprite sheet_84
+  - first:
+      213: 418147694363893736
+    second: move sprite sheet_85
+  - first:
+      213: -4293867387246289671
+    second: move sprite sheet_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: move sprite sheet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 549
+        width: 339
+        height: 524
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58259f0fa2e6d96b0800000000000000
+      internalID: -5287949256752541051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move sprite sheet_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 548
+        width: 277
+        height: 522
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1312bf0272db33dc0800000000000000
+      internalID: -3660374096367378127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move sprite sheet_3
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 554
+        width: 379
+        height: 517
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cb43b396d611df0800000000000000
+      internalID: -211267408777397213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move sprite sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 555
+        width: 333
+        height: 516
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1118c083cdf31e4d0800000000000000
+      internalID: -3107132052843233007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move sprite sheet_49
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 15
+        width: 337
+        height: 519
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924bb8f7bfab58b60800000000000000
+      internalID: 7747804323300226089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move sprite sheet_50
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 15
+        width: 294
+        height: 522
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9f55b72eef28760800000000000000
+      internalID: 7458804181564258740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move sprite sheet_53
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 16
+        width: 358
+        height: 522
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055b69e76ff00d790800000000000000
+      internalID: -7507483027466439344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move sprite sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 17
+        width: 325
+        height: 528
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1792cba1dc3eddf40800000000000000
+      internalID: 5755006368905701745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8172f84a30cbac54b9de02d9b55b173b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      move sprite sheet_0: -5287949256752541051
+      move sprite sheet_1: -3660374096367378127
+      move sprite sheet_10: 4545185429234184583
+      move sprite sheet_11: -7018351956877398029
+      move sprite sheet_12: -7028999790421257764
+      move sprite sheet_13: -5226298787635440307
+      move sprite sheet_14: -8288868288208828794
+      move sprite sheet_15: 5160187780435303959
+      move sprite sheet_16: -5087441416349174225
+      move sprite sheet_17: -252623485558854776
+      move sprite sheet_18: 3112261922225276794
+      move sprite sheet_19: -2255397860057178085
+      move sprite sheet_2: -7624890328855081144
+      move sprite sheet_20: -2552587398976831029
+      move sprite sheet_21: -2321122499325670024
+      move sprite sheet_22: 5355007187893244871
+      move sprite sheet_23: -474982762642372753
+      move sprite sheet_24: -5813800429787270861
+      move sprite sheet_25: 1810954430986316416
+      move sprite sheet_26: 7208855268193710878
+      move sprite sheet_27: 5716527814313074295
+      move sprite sheet_28: -159859230641145750
+      move sprite sheet_29: -6138796845112147231
+      move sprite sheet_3: -211267408777397213
+      move sprite sheet_30: -4275825685513077115
+      move sprite sheet_31: 7920768690273297019
+      move sprite sheet_32: -5859145059251668083
+      move sprite sheet_33: 5209556029304916229
+      move sprite sheet_34: 2512897737609073231
+      move sprite sheet_35: 5425781007461759238
+      move sprite sheet_36: -2417331895741469105
+      move sprite sheet_37: -3791472441485132250
+      move sprite sheet_38: -5531082390391773383
+      move sprite sheet_39: -1299074113852938350
+      move sprite sheet_4: -3107132052843233007
+      move sprite sheet_40: -425755491559824341
+      move sprite sheet_41: -2672928730174426070
+      move sprite sheet_42: -8695710136523019802
+      move sprite sheet_43: 4831807321627792645
+      move sprite sheet_44: 7791766653851885760
+      move sprite sheet_45: 8903214219148359059
+      move sprite sheet_46: 8008676135872478327
+      move sprite sheet_47: 1717919905954887626
+      move sprite sheet_48: -7989868011330135785
+      move sprite sheet_49: 7747804323300226089
+      move sprite sheet_5: 2940919309398382604
+      move sprite sheet_50: 7458804181564258740
+      move sprite sheet_51: -8392193306298499802
+      move sprite sheet_52: -269051880487106426
+      move sprite sheet_53: -7507483027466439344
+      move sprite sheet_54: 5316112356730485677
+      move sprite sheet_55: 1111588970869118345
+      move sprite sheet_56: 5755006368905701745
+      move sprite sheet_57: -2808664015248065072
+      move sprite sheet_58: 2281363995317862221
+      move sprite sheet_59: 2200430763320542701
+      move sprite sheet_6: -6467262732599660652
+      move sprite sheet_60: 8453432235457325807
+      move sprite sheet_61: -8488790155322326845
+      move sprite sheet_62: 3673632786042032201
+      move sprite sheet_63: 5851039620839826823
+      move sprite sheet_64: 8795186049955704330
+      move sprite sheet_65: -8140700621340585630
+      move sprite sheet_66: -5687294394447144611
+      move sprite sheet_67: -8111944037885588836
+      move sprite sheet_68: 6325416842883207426
+      move sprite sheet_69: -3703528869175678276
+      move sprite sheet_7: -6864608181452736808
+      move sprite sheet_70: 7985776982943609068
+      move sprite sheet_71: 6848113537852245451
+      move sprite sheet_72: 2372517332308175312
+      move sprite sheet_73: -8025490622381111878
+      move sprite sheet_74: -8322993634406513152
+      move sprite sheet_75: 1759325308576919379
+      move sprite sheet_76: 8661048995777438088
+      move sprite sheet_77: 7294799031653502737
+      move sprite sheet_78: -5025572758923556779
+      move sprite sheet_79: 834912417593541439
+      move sprite sheet_8: 6842638223930705286
+      move sprite sheet_80: -3044171653583290853
+      move sprite sheet_81: 174143488293607980
+      move sprite sheet_82: -2203491744226994613
+      move sprite sheet_83: 856951910950646469
+      move sprite sheet_84: 414931495476575242
+      move sprite sheet_85: 418147694363893736
+      move sprite sheet_86: -4293867387246289671
+      move sprite sheet_9: -1335731850203553332
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -7,13 +7,13 @@ public class UIManager : MonoBehaviour
     public CivilizationType civilizationType;
     public CivilizationLevelSelect levelSelect;
 
-    public CanvasGroup transationImage;
+    public CloudAnimation CloudAnimation;
 
     
     private void OnEnable()
     {
-        
-        LeanTween.value(1, 0, 1f).setOnUpdate((float value) => transationImage.alpha = value).setOnComplete(()=>OpenCurrentCivilizationLevelSelectPanel());
+        Transition(OpenCurrentCivilizationLevelSelectPanel);
+        // LeanTween.value(1, 0, 1f).setOnUpdate((float value) => transationImage.alpha = value).setOnComplete(()=>OpenCurrentCivilizationLevelSelectPanel());
     }
     private void Awake()
     {
@@ -59,34 +59,38 @@ public class UIManager : MonoBehaviour
     }
     public void GotoMenu()
     {
-        Transition(0, 1, OpenCurrentCivilizationLevelSelectPanel);
+        Transition(OpenCurrentCivilizationLevelSelectPanel);
     }
-    public void Transition(
-     float firstAlphaValue,
-     float secondAlphaValue,
-     System.Action onComplete = null)
+    public void Transition(System.Action onComplete=null)
     {
-        LeanTween.value(firstAlphaValue, secondAlphaValue, 1f)
-            .setOnUpdate((float value) =>
-            {
-                transationImage.alpha = value;
-            })
-            .setOnComplete(() =>
-            {
-                bool actionCalled = false;
-
-                LeanTween.value(secondAlphaValue, firstAlphaValue, 1f)
-                    .setOnUpdate((float value) =>
-                    {
-                        transationImage.alpha = value;
-
-                        // Alpha 0.3'e geldiğinde Action çalışsın
-                        if (!actionCalled && value <= 1f)
-                        {
-                            actionCalled = true;
-                            onComplete?.Invoke();
-                        }
-                    });
-            });
+        CloudAnimation.StartAnimation(onComplete);
     }
+    //public void Transition(
+    // float firstAlphaValue,
+    // float secondAlphaValue,
+    // System.Action onComplete = null)
+    //{
+    //    LeanTween.value(firstAlphaValue, secondAlphaValue, 1f)
+    //        .setOnUpdate((float value) =>
+    //        {
+    //            transationImage.alpha = value;
+    //        })
+    //        .setOnComplete(() =>
+    //        {
+    //            bool actionCalled = false;
+
+    //            LeanTween.value(secondAlphaValue, firstAlphaValue, 1f)
+    //                .setOnUpdate((float value) =>
+    //                {
+    //                    transationImage.alpha = value;
+
+    //                    // Alpha 0.3'e geldiğinde Action çalışsın
+    //                    if (!actionCalled && value <= 1f)
+    //                    {
+    //                        actionCalled = true;
+    //                        onComplete?.Invoke();
+    //                    }
+    //                });
+    //        });
+    //}
 }

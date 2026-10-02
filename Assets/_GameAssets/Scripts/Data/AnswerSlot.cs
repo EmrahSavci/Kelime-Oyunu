@@ -11,15 +11,18 @@ public class AnswerSlot : MonoBehaviour
     [SerializeField] private ParticleSystem sparkEffect;
 
     [SerializeField] private GameObject flowEffect;
+
+    public Image letterBg;
     public bool isHaveLetter;
     public bool isUseHint = false;
     public string Letter => letterText.text;
     public RectTransform RectTransform { get; private set; }
+    public int Index => transform.GetSiblingIndex();
     private void Awake()
     {
         RectTransform = GetComponent<RectTransform>();
         letterImage = GetComponent<Image>();
-        flowEffect=transform.GetChild(0).gameObject;
+       // flowEffect=transform.GetChild(0).gameObject;
     }
 
     public void SetLetter(string letter)
@@ -63,10 +66,10 @@ public class AnswerSlot : MonoBehaviour
     {
         for (int i = 0; i < 10; i++)
         {
-            letterImage.color = color;
+            letterBg.color = color;
             await UniTask.Delay(duration);
             
         }
-        letterImage.color = Color.white;
+        letterBg.color = Color.white;
     }
 }

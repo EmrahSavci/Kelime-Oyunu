@@ -64,55 +64,150 @@ public class QuestionView : MonoBehaviour
     public void ShowBg(bool enable)
     {
         background.SetActive(enable);
+
         if (enable)
         {
             numberBg.sprite = orangeNumberBg;
             numberBg.color = orangeColor;
-            slots[0].ShowFlowEffect(true);
-            LeanTween.scale(numberBg.gameObject, Vector3.one * 1.1f, 0.5f).setEaseLinear().setLoopPingPong();
+
+            RefreshFlowEffect();
+
+            LeanTween.scale(
+                numberBg.gameObject,
+                Vector3.one * 1.1f,
+                0.5f
+            )
+            .setEaseLinear()
+            .setLoopPingPong();
         }
         else
         {
             numberBg.sprite = currentNumberBg;
             numberBg.color = Color.white;
+
+            CloseAllSlotsEffect();
+
             LeanTween.cancel(numberBg.gameObject);
             numberBg.transform.localScale = Vector3.one;
         }
     }
     public void SetSlotLetter(int index, string letter)
     {
-        if (index < 0 || index >= slots.Length) return;
+        
 
+        if (index < 0 || index >= slots.Length)
+            return;
+
+        slots[index].SetLetter(letter);
+
+        
+        // Gerçek ilk boş slot bulunuyor.
+        RefreshFlowEffect();
+    }
+    #region Slot Management
+    public int GetFirstEmptySlotIndex()
+    {
         for (int i = 0; i < slots.Length; i++)
         {
-            slots[i].ShowFlowEffect(false);
+            if (!slots[i].isHaveLetter && !slots[i].isUseHint)
+            {
+                return i;
+            }
         }
-        slots[index].SetLetter(letter);
-        if (index < slots.Length-1)
-            slots[index+1].ShowFlowEffect(true);
+
+        return -1;
     }
 
-    public void ClearSlot(int index)
+    public int GetLastEditableFilledSlotIndex()
     {
-        if (index < 0 || index >= slots.Length) return;
-        slots[index].isHaveLetter = false;
-        slots[index].SetLetter("");
+        // Sağdan sola gider.
+        // Hint ile açılan slotlara dokunmaz.
+        for (int i = slots.Length - 1; i >= 0; i--)
+        {
+            if (slots[i].isHaveLetter && !slots[i].isUseHint)
+            {
+                return i;
+            }
+        }
+
+        return -1;
+    }
+
+    public bool AreAllSlotsFilled()
+    {
+        for (int i = 0; i < slots.Length; i++)
+        {
+            if (!slots[i].isHaveLetter && !slots[i].isUseHint)
+            {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    public string GetCurrentAnswer()
+    {
+        string answer = "";
+
+        for (int i = 0; i < slots.Length; i++)
+        {
+            if (slots[i].isHaveLetter || slots[i].isUseHint)
+            {
+                answer += slots[i].Letter;
+            }
+        }
+
+        return answer;
+    }
+
+    public void RefreshFlowEffect()
+    {
+        // Önce bütün flow effectleri kapat.
         for (int i = 0; i < slots.Length; i++)
         {
             slots[i].ShowFlowEffect(false);
         }
-        if (index >= 0)
-            slots[index].ShowFlowEffect(true);
+
+        if (isCompletedQuestion)
+            return;
+
+        int firstEmptyIndex = GetFirstEmptySlotIndex();
+
+        if (firstEmptyIndex >= 0)
+        {
+            slots[firstEmptyIndex].ShowFlowEffect(true);
+        }
+    }
+    #endregion
+    public void ClearSlot(int index)
+    {
+        if (index < 0 || index >= slots.Length)
+            return;
+
+        // Hint ile açılmış harf silinmesin.
+        if (slots[index].isUseHint)
+            return;
+
+        slots[index].isHaveLetter = false;
+        slots[index].SetLetter("");
+
+        RefreshFlowEffect();
     }
 
     public void ClearAllSlots()
     {
-        foreach (AnswerSlot slot in slots)
+        for (int i = 0; i < slots.Length; i++)
         {
-            slot.isHaveLetter = false;
-            slot.SetLetter("");
-            
+            // Hint ile açılmış harf kalacak.
+            if (slots[i].isUseHint)
+                continue;
+
+            slots[i].isHaveLetter = false;
+            slots[i].SetLetter("");
         }
+
+        RefreshFlowEffect();
     }
 
     public void FillAnswer(string answer)
@@ -166,7 +261,7 @@ public class QuestionView : MonoBehaviour
        for (int i = 0;i < slots.Length;i++)
         {
             // slots[i].GetComponent<Image>().sprite = selectedBg;
-            slots[i].GetComponent<Image>().color = completeColor;
+            slots[i].letterBg.color = completeColor;
         }
     }
 

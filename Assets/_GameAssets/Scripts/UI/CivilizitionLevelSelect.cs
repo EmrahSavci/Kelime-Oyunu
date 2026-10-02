@@ -11,6 +11,7 @@ public class CivilizationLevelSelect : MonoBehaviour, IPanel
     [SerializeField] private CanvasGroup myCanvasGroup;
     [SerializeField] private Button levelStartButton;
     [SerializeField] private TextMeshProUGUI levelText;
+    [SerializeField] private TextMeshProUGUI civilizationNameText;
     [SerializeField] private Image menuBackground;
     [SerializeField] private Sprite[] menuBgSprites;
     [Space(10)]
@@ -32,7 +33,8 @@ public class CivilizationLevelSelect : MonoBehaviour, IPanel
         Instance = this;
         int index = PlayerPrefs.GetInt(SaveData.civilization, 0);
 
-
+        civilizationName = PlayerPrefs.GetString(SaveData.civilizationNameKey, "Egypt");
+        civilizationNameText.text = civilizationName;
         menuBackground.sprite = menuBgSprites[index];
     }
     void Start()
@@ -64,10 +66,12 @@ public class CivilizationLevelSelect : MonoBehaviour, IPanel
             "Seviye " +
             levelIndex;
 
+        civilizationNameText.text = civilizationName;
+
         isClicableStartButton = true;
 
         ShowTopArea();
-
+        OpenPanel();
         myCanvasGroup.blocksRaycasts =
             true;
     }
@@ -82,7 +86,7 @@ public class CivilizationLevelSelect : MonoBehaviour, IPanel
             return;
 
         isClicableStartButton = false;
-        UIManager.Instance.Transition(0, 1, OpenQestionPanel);
+        UIManager.Instance.Transition(OpenQestionPanel);
     }
     void OpenQestionPanel()
     {
