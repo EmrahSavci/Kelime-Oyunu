@@ -1,5 +1,6 @@
 using System.Collections;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -14,14 +15,24 @@ public class LevelCompletePanel : MonoBehaviour
     [Header("Secret Word")]
     
     [SerializeField] private TextMeshProUGUI secretWordText;
+    [SerializeField] private TextMeshProUGUI secretWordLittleDescriptionText;
     [SerializeField] private TextMeshProUGUI secretWordDescriptionText;
     [SerializeField] private Image secretWordPicture;
-   
+
+    [Header("Treasure Discovery")]
+    [SerializeField] private GameObject treasureDiscoveryPanel;
+    [SerializeField] private TextMeshProUGUI treasureDiscoveryText;
+    [SerializeField] private Image treasureDiscoveryImage;
+    [SerializeField] private Button treasureDiscoveryButton;
+    [SerializeField] private TextMeshProUGUI sembolCountText;
+
+    private RectTransform sembolAnimationStartPos;
+
     private void Start()
     {
         
     }
-    public void Init(int rewardCoin,string secretWord,string secretWordDesc,Sprite secretWordSprite)
+    public void Init(int rewardCoin,string secretWord,string secretWordLittleDesc,string secretWordDesc,Sprite secretWordSprite,Sprite treasureDiscoverySprite,string _treasureDiscoveryText)
     {
         gameObject.SetActive(true);
        
@@ -33,7 +44,11 @@ public class LevelCompletePanel : MonoBehaviour
 
         secretWordText.text = secretWord;
         secretWordDescriptionText.text= secretWordDesc;
+        secretWordLittleDescriptionText.text = secretWordLittleDesc;
         secretWordPicture.sprite = secretWordSprite;
+
+        treasureDiscoveryImage.sprite = treasureDiscoverySprite;
+        treasureDiscoveryText.text = _treasureDiscoveryText;
 
         SoundManager.Instance.PlayLevelComplete();
         CoinEarnAnimation.Instance.Play(

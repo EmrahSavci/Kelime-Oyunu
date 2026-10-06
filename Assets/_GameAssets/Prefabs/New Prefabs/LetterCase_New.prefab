@@ -34,7 +34,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.082764685, y: 0.025333336}
   m_AnchorMax: {x: 0.9315001, y: 0.9723334}
-  m_AnchoredPosition: {x: -0.080402374, y: -0.31000137}
+  m_AnchoredPosition: {x: -0.08040619, y: -0.31000137}
   m_SizeDelta: {x: 0.55999994, y: -0.020000458}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2498490679628767797
@@ -407,6 +407,7 @@ GameObject:
   - component: {fileID: 3246403587331859449}
   - component: {fileID: 1640265791685599806}
   - component: {fileID: 5422073215806965673}
+  - component: {fileID: 5556314981220787754}
   m_Layer: 5
   m_Name: LetterCase_New
   m_TagString: Untagged
@@ -538,6 +539,26 @@ MonoBehaviour:
   letterBg: {fileID: 5899155862665447367}
   isHaveLetter: 0
   isUseHint: 0
+--- !u!114 &5556314981220787754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8775848977461335279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: 0
+  m_MinHeight: 0
+  m_PreferredWidth: 75
+  m_PreferredHeight: 75
+  m_FlexibleWidth: -1
+  m_FlexibleHeight: -1
+  m_LayoutPriority: 1
 --- !u!1001 &191777481206566386
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -1,0 +1,803 @@
+fileFormatVersion: 2
+guid: 0ef2c6a61f3cee548b006b85955f68cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -85917928523678777
+    second: coin animation_0
+  - first:
+      213: 4232143013474882995
+    second: coin animation_1
+  - first:
+      213: -5954960108055017996
+    second: coin animation_2
+  - first:
+      213: -793900574732939031
+    second: coin animation_3
+  - first:
+      213: -1117018605879437143
+    second: coin animation_4
+  - first:
+      213: 715440661983273304
+    second: coin animation_5
+  - first:
+      213: 8551928782222355517
+    second: coin animation_6
+  - first:
+      213: -6079236923364437233
+    second: coin animation_7
+  - first:
+      213: -6951806190592300680
+    second: coin animation_8
+  - first:
+      213: -1278080171875231337
+    second: coin animation_9
+  - first:
+      213: 5177948845652193273
+    second: coin animation_10
+  - first:
+      213: 9208014966866082127
+    second: coin animation_11
+  - first:
+      213: 3695549017376063444
+    second: coin animation_12
+  - first:
+      213: 7577340064781896804
+    second: coin animation_13
+  - first:
+      213: 6532036204928713566
+    second: coin animation_14
+  - first:
+      213: -6611667408913140306
+    second: coin animation_15
+  - first:
+      213: 1199338276885011160
+    second: coin animation_16
+  - first:
+      213: -765984915562301987
+    second: coin animation_17
+  - first:
+      213: 4254778138968556144
+    second: coin animation_18
+  - first:
+      213: -8141171988296576422
+    second: coin animation_19
+  - first:
+      213: 7087406776208665816
+    second: coin animation_20
+  - first:
+      213: -4737314321329713290
+    second: coin animation_21
+  - first:
+      213: -2886011135993754967
+    second: coin animation_22
+  - first:
+      213: 2716266371611624237
+    second: coin animation_23
+  - first:
+      213: -4743991916411673224
+    second: coin animation_24
+  - first:
+      213: 1645798403429878001
+    second: coin animation_25
+  - first:
+      213: -1242105620150694274
+    second: coin animation_26
+  - first:
+      213: 4335713319424404753
+    second: coin animation_27
+  - first:
+      213: 8865880129262650167
+    second: coin animation_28
+  - first:
+      213: 7126052390640740894
+    second: coin animation_29
+  - first:
+      213: -7620246631570944709
+    second: coin animation_30
+  - first:
+      213: -1485312160345755443
+    second: coin animation_31
+  - first:
+      213: 5876393256505180851
+    second: coin animation_32
+  - first:
+      213: -430157618473973073
+    second: coin animation_33
+  - first:
+      213: 5680176082263216258
+    second: coin animation_34
+  - first:
+      213: 9100056707482710644
+    second: coin animation_35
+  - first:
+      213: -7418218873282197518
+    second: coin animation_36
+  - first:
+      213: 1078859202272931875
+    second: coin animation_37
+  - first:
+      213: 1581546400488239290
+    second: coin animation_38
+  - first:
+      213: -4474330409499445049
+    second: coin animation_39
+  - first:
+      213: -9220050740878260775
+    second: coin animation_40
+  - first:
+      213: -4418887247668682439
+    second: coin animation_41
+  - first:
+      213: -211147879896768929
+    second: coin animation_42
+  - first:
+      213: -6094953577436036430
+    second: coin animation_43
+  - first:
+      213: -8517882518722175826
+    second: coin animation_44
+  - first:
+      213: 7165948197229293654
+    second: coin animation_45
+  - first:
+      213: -3785868776139729292
+    second: coin animation_46
+  - first:
+      213: -5269318060552525925
+    second: coin animation_47
+  - first:
+      213: -8832528782481260716
+    second: coin animation_48
+  - first:
+      213: -8566071130037368361
+    second: coin animation_49
+  - first:
+      213: -6995252850149483182
+    second: coin animation_50
+  - first:
+      213: -3671374673453694850
+    second: coin animation_51
+  - first:
+      213: 1959663637534151245
+    second: coin animation_52
+  - first:
+      213: 920523344612810444
+    second: coin animation_53
+  - first:
+      213: -3611295061897760498
+    second: coin animation_54
+  - first:
+      213: -6619777658839282732
+    second: coin animation_55
+  - first:
+      213: 1627646631275998525
+    second: coin animation_56
+  - first:
+      213: -1827983589220541338
+    second: coin animation_57
+  - first:
+      213: -4582564738667727381
+    second: coin animation_58
+  - first:
+      213: 385465217107335195
+    second: coin animation_59
+  - first:
+      213: 7495638362821987838
+    second: coin animation_60
+  - first:
+      213: 499676206432331687
+    second: coin animation_61
+  - first:
+      213: -165962951864644017
+    second: coin animation_62
+  - first:
+      213: -5972603181129178776
+    second: coin animation_63
+  - first:
+      213: -4013298217052672539
+    second: coin animation_64
+  - first:
+      213: -2555501899938228750
+    second: coin animation_65
+  - first:
+      213: -3485891285987823400
+    second: coin animation_66
+  - first:
+      213: -4140733426119511002
+    second: coin animation_67
+  - first:
+      213: 2490855444841570196
+    second: coin animation_68
+  - first:
+      213: 1089738639311064210
+    second: coin animation_69
+  - first:
+      213: 3672648784381187348
+    second: coin animation_70
+  - first:
+      213: -2557054853514905386
+    second: coin animation_71
+  - first:
+      213: 389985826945513534
+    second: coin animation_72
+  - first:
+      213: -1431561593026902233
+    second: coin animation_73
+  - first:
+      213: 4950620889506501930
+    second: coin animation_74
+  - first:
+      213: -2151126180114835731
+    second: coin animation_75
+  - first:
+      213: -2658768825882074250
+    second: coin animation_76
+  - first:
+      213: -1759465305959272699
+    second: coin animation_77
+  - first:
+      213: -4830039667615526803
+    second: coin animation_78
+  - first:
+      213: 8268735301250943367
+    second: coin animation_79
+  - first:
+      213: 7584197328661249456
+    second: coin animation_80
+  - first:
+      213: -2083228865671633821
+    second: coin animation_81
+  - first:
+      213: -3353971034299216813
+    second: coin animation_82
+  - first:
+      213: 2181418048106433120
+    second: coin animation_83
+  - first:
+      213: -110759358101432354
+    second: coin animation_84
+  - first:
+      213: 4024887124591835080
+    second: coin animation_85
+  - first:
+      213: 7094116881016073702
+    second: coin animation_86
+  - first:
+      213: 7757853868223047144
+    second: coin animation_87
+  - first:
+      213: 2587812308056328845
+    second: coin animation_88
+  - first:
+      213: -8484561169924763615
+    second: coin animation_89
+  - first:
+      213: -7613844703853000997
+    second: coin animation_90
+  - first:
+      213: -9141728473189474452
+    second: coin animation_91
+  - first:
+      213: -1348383613423640977
+    second: coin animation_92
+  - first:
+      213: 93793801797698526
+    second: coin animation_93
+  - first:
+      213: -6899696734338680159
+    second: coin animation_94
+  - first:
+      213: 1728191068150009506
+    second: coin animation_95
+  - first:
+      213: 4717832932277063071
+    second: coin animation_96
+  - first:
+      213: 3910263194816206311
+    second: coin animation_97
+  - first:
+      213: 1700188103246989150
+    second: coin animation_98
+  - first:
+      213: -8242626963351961671
+    second: coin animation_99
+  - first:
+      213: 1723253623003740178
+    second: coin animation_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: coin animation_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 945
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb32866912cecef0800000000000000
+      internalID: -85917928523678777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_1
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 945
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b552dcd5a79bba30800000000000000
+      internalID: 4232143013474882995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_2
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 944
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f542cb155bbb5da0800000000000000
+      internalID: -5954960108055017996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_3
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 945
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0901032af7bf4f0800000000000000
+      internalID: -793900574732939031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_4
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 651
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8dd050f7d8f70f0800000000000000
+      internalID: -1117018605879437143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_5
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 654
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8512263dd71cde900800000000000000
+      internalID: 715440661983273304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_6
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 652
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c6dc8daed8ea670800000000000000
+      internalID: 8551928782222355517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_7
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 652
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f039c653a3632aba0800000000000000
+      internalID: -6079236923364437233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_8
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 360
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87962661a19368f90800000000000000
+      internalID: -6951806190592300680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_9
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 359
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79918e0fad8534ee0800000000000000
+      internalID: -1278080171875231337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_10
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 357
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff2e3a8a05cbd740800000000000000
+      internalID: 5177948845652193273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 358
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49788283d079cf70800000000000000
+      internalID: 9208014966866082127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_12
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 68
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df7ebe504a394330800000000000000
+      internalID: 3695549017376063444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_13
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 68
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c09a774ae182960800000000000000
+      internalID: 7577340064781896804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_14
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 69
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5344c6f15476aa50800000000000000
+      internalID: 6532036204928713566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin animation_15
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 68
+        width: 253
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea574be8583ae34a0800000000000000
+      internalID: -6611667408913140306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d1fe2d7ec73fcb4699fd40ec5ddfe37
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      coin animation_0: -85917928523678777
+      coin animation_1: 4232143013474882995
+      coin animation_10: 5177948845652193273
+      coin animation_11: 9208014966866082127
+      coin animation_12: 3695549017376063444
+      coin animation_13: 7577340064781896804
+      coin animation_14: 6532036204928713566
+      coin animation_15: -6611667408913140306
+      coin animation_2: -5954960108055017996
+      coin animation_3: -793900574732939031
+      coin animation_4: -1117018605879437143
+      coin animation_5: 715440661983273304
+      coin animation_6: 8551928782222355517
+      coin animation_7: -6079236923364437233
+      coin animation_8: -6951806190592300680
+      coin animation_9: -1278080171875231337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

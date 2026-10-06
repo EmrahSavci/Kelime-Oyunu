@@ -1,0 +1,654 @@
+fileFormatVersion: 2
+guid: bf4e9c40a6a3b754b824dbcd49beaafd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4917856791263675291
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_0"
+  - first:
+      213: 7823115040165160972
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_1"
+  - first:
+      213: 7765708086110719837
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_2"
+  - first:
+      213: -5301476720884205786
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_3"
+  - first:
+      213: 1392952516903631686
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_4"
+  - first:
+      213: -607994368419307928
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_5"
+  - first:
+      213: 1987847397526366858
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_6"
+  - first:
+      213: -3861842786665398911
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_7"
+  - first:
+      213: -6672509667578794274
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_8"
+  - first:
+      213: -9216461432552319692
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_9"
+  - first:
+      213: 8024603986212301843
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_10"
+  - first:
+      213: -8505641647227745807
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_11"
+  - first:
+      213: 7203700212393795963
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_12"
+  - first:
+      213: -2981285041971006900
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_13"
+  - first:
+      213: 3794265978937169507
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_14"
+  - first:
+      213: -2142234812248080766
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_15"
+  - first:
+      213: -6417667453022889017
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_16"
+  - first:
+      213: 8788578955456553745
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_17"
+  - first:
+      213: -2683272870220882878
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_18"
+  - first:
+      213: -592847513187641075
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_19"
+  - first:
+      213: 3343690416095155534
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_20"
+  - first:
+      213: -9031437386493365274
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_21"
+  - first:
+      213: -8144738551355349839
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_22"
+  - first:
+      213: 1550325387264098405
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_23"
+  - first:
+      213: 4897027122827907399
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_24"
+  - first:
+      213: 8286218841138367350
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_25"
+  - first:
+      213: -9089273017353753021
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_26"
+  - first:
+      213: 6501225587955086435
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_27"
+  - first:
+      213: 3956039863536325602
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_28"
+  - first:
+      213: 9154197633858668067
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_29"
+  - first:
+      213: 181219094784623891
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_30"
+  - first:
+      213: 5966617261083762425
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_31"
+  - first:
+      213: 145349011020400700
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_32"
+  - first:
+      213: -3478125824124708620
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_33"
+  - first:
+      213: 7225206210625602372
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_34"
+  - first:
+      213: -4220079959442490020
+    second: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_35"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815
+        width: 209
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c7c74ed4340cbb0800000000000000
+      internalID: -4917856791263675291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_1"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 815
+        width: 209
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c086f0e2ea9419c60800000000000000
+      internalID: 7823115040165160972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_2"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 815
+        width: 209
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f020e1c5655cb60800000000000000
+      internalID: 7765708086110719837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_3"
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 815
+        width: 209
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627b1b2c20f5d66b0800000000000000
+      internalID: -5301476720884205786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_4"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 815
+        width: 209
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bf6071fe2c45310800000000000000
+      internalID: 1392952516903631686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_5"
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 816
+        width: 209
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eddecd758ff87f0800000000000000
+      internalID: -607994368419307928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 478
+        width: 209
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a6e3d0da0469b10800000000000000
+      internalID: 1987847397526366858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_7"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 475
+        width: 209
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d776a427af76ac0800000000000000
+      internalID: -3861842786665398911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_8"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 471
+        width: 209
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede2b9f4fcb7663a0800000000000000
+      internalID: -6672509667578794274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_9"
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 469
+        width: 209
+        height: 265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43591a2782d881080800000000000000
+      internalID: -9216461432552319692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_10"
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 471
+        width: 209
+        height: 265
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c2e5d2fce1d5f60800000000000000
+      internalID: 8024603986212301843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_11"
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 470
+        width: 209
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9c8369cf3e5f980800000000000000
+      internalID: -8505641647227745807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_12"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 157
+        width: 191
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7163242d2fa8f360800000000000000
+      internalID: 7203700212393795963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_13"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 154
+        width: 209
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42f123cc0950a6d0800000000000000
+      internalID: -2981285041971006900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_14"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 152
+        width: 209
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36656e11ec0f7a430800000000000000
+      internalID: 3794265978937169507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_15"
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 151
+        width: 209
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e3a7ec9c04542e0800000000000000
+      internalID: -2142234812248080766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_16"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 151
+        width: 209
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb1cf7247ddfe6a0800000000000000
+      internalID: -6417667453022889017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_17"
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 150
+        width: 209
+        height: 268
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11326700ffd47f970800000000000000
+      internalID: 8788578955456553745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cb17e48d0e1a93f4493ad30d1d08afae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":209.0,"y":418.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_0": -4917856791263675291
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_1": 7823115040165160972
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_10": 8024603986212301843
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_11": -8505641647227745807
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_12": 7203700212393795963
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_13": -2981285041971006900
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_14": 3794265978937169507
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_15": -2142234812248080766
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_16": -6417667453022889017
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_17": 8788578955456553745
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_2": 7765708086110719837
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_3": -5301476720884205786
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_4": 1392952516903631686
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_5": -607994368419307928
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_6": 1987847397526366858
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_7": -3861842786665398911
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_8": -6672509667578794274
+      "Alt\u0131n Sand\u0131\u011F\u0131n A\xE7\u0131lma Animasyonu_9": -9216461432552319692
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

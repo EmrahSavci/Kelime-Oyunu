@@ -12,5 +12,7 @@ public class LevelDataPool : ScriptableObject
 
     [Header("Tema")]
     public Sprite backgroundSprite;
+    public Sprite TreasureDiscoveryPicture;
+    public string treasureDiscoveryText;
     public AudioClip ambienceSound;
 }

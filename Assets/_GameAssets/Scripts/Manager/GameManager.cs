@@ -82,7 +82,7 @@ public class GameManager : MonoBehaviour
         levelText.text = "SEVİYE " + currentLevel.levelNumber;
         civilizationNameText.text=levelDataPool[CivilizationIndex].CivilizationName;
         //levelCompletePanel.SetActive(false);
-        hintText.text = currentLevel.Hint;
+       // hintText.text = currentLevel.Hint;
 
        secretSlots.Clear();
 
@@ -346,8 +346,11 @@ public class GameManager : MonoBehaviour
         levelCompletePanel.Init(
             currentLevel.goldReward,
             currentLevel.secretPhrase,
+            currentLevel.littleDescription,
             currentLevel.completionInfo,
-            currentLevel.secretPhrasePicture
+            currentLevel.secretPhrasePicture,
+            levelDataPool[CivilizationIndex].TreasureDiscoveryPicture,
+            levelDataPool[CivilizationIndex].treasureDiscoveryText
         );
 
         levelCompletePanel.gameObject.SetActive(true);
