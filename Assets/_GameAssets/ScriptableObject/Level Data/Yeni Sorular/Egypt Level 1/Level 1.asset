@@ -17,8 +17,8 @@ MonoBehaviour:
   completionInfo: "<b>Piramitler</b>, Antik M\u0131s\u0131r'da firavunlar i\xE7in
     yap\u0131lan b\xFCy\xFCk an\u0131t mezarlard\u0131r. Giza Piramitleri bunlar\u0131n
     en tan\u0131nm\u0131\u015F \xF6rnekleridir."
-  secretPhrasePicture: {fileID: 21300000, guid: 4deb0c1134c149d479c037acd3e8a63a, type: 3}
-  Hint: "An\u0131t Mezar"
+  secretPhrasePicture: {fileID: 21300000, guid: 849dea896c9db224b8242ba4d9848714, type: 3}
+  littleDescription: "An\u0131t Mezar"
   questions:
   - question: " Bir b\xF6lgenin uzun y\u0131llar s\xFCren hava ko\u015Fullar\u0131."
     answer: iklim

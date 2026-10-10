@@ -23,7 +23,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d00b90dbc61036645bf55f91b93330fb, type: 2}
   - {fileID: 11400000, guid: fb557a502ca9f714bad7684f03372b6f, type: 2}
   - {fileID: 11400000, guid: 6fdcfeb303f169b45a3b304155ed477e, type: 2}
-  CivilizationName: China
+  CivilizationName: "\xC7\u0130N"
   civilization: 2
   backgroundSprite: {fileID: 21300000, guid: 844ac95055a9f99448acfb637ca78f1b, type: 3}
+  TreasureDiscoveryPicture: {fileID: 21300000, guid: 76e2f6d3d5e5f7c4ab1fd71ae20a42c4, type: 3}
+  treasureDiscoveryText: "\xC7in'i Ke\u015Ffet"
   ambienceSound: {fileID: 8300000, guid: 90953001cbff5e24e8ea3ecfce23d615, type: 3}

@@ -17,8 +17,8 @@ MonoBehaviour:
   completionInfo: "<b>H\u0130YEROGL\u0130F</b>,Antik M\u0131s\u0131r'da resim ve
     i\u015Faretlerden olu\u015Fan yaz\u0131 sistemidir. Tap\u0131naklarda, mezarlarda
     ve resm\xEE metinlerde kullan\u0131lm\u0131\u015Ft\u0131r. "
-  secretPhrasePicture: {fileID: 21300000, guid: 8f4cc7a3a5bdca14b90b41a96a7d124c, type: 3}
-  Hint: "M\u0131s\u0131rl\u0131lar\u0131n kulland\u0131\u011F\u0131 yaz\u0131 sistemi"
+  secretPhrasePicture: {fileID: 21300000, guid: 924a80dc0023dfe43b63f65ee7d2b6e5, type: 3}
+  littleDescription: 
   questions:
   - question: "Ara\xE7lar\u0131n d\xF6nerek ilerlemesini sa\u011Flayan par\xE7a"
     answer: tekerlek

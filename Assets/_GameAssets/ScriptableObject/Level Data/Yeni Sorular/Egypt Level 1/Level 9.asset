@@ -16,8 +16,8 @@ MonoBehaviour:
   secretPhrase: SKARABE
   completionInfo: "<b>SKARABE</b>,Antik M\u0131s\u0131r'da m\xFCh\xFCrlerde, tak\u0131larda
     ve s\xFCslemelerde kullan\u0131lan b\xF6cek bi\xE7imli \xF6nemli bir motiftir. "
-  secretPhrasePicture: {fileID: 21300000, guid: 2d4f70986495bff49ab403cdbfb5f2ef, type: 3}
-  Hint: "M\u0131s\u0131rda \xF6nemli bir motif"
+  secretPhrasePicture: {fileID: 21300000, guid: a7fbf8527c657c74da1ef2d6e86d0cb9, type: 3}
+  littleDescription: 
   questions:
   - question: "Tozlar\u0131 temizlemeye yarayan uzun sapl\u0131 ara\xE7."
     answer: "s\xFCp\xFCrge"

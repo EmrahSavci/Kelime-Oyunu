@@ -23,7 +23,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b662e1437b50be84882d115288f0f746, type: 2}
   - {fileID: 11400000, guid: a1fd742532eb25c49a319438ec89b7b5, type: 2}
   - {fileID: 11400000, guid: 8d0036eba49459742934d0be0f4306ed, type: 2}
-  CivilizationName: Persia
+  CivilizationName: PERSLER
   civilization: 1
   backgroundSprite: {fileID: 21300000, guid: e430c1768d66de64abe291b01bc313e7, type: 3}
+  TreasureDiscoveryPicture: {fileID: 21300000, guid: 778b24cedb140d34dbeec8eaae7756e9, type: 3}
+  treasureDiscoveryText: "Persleri Ke\u015Ffet"
   ambienceSound: {fileID: 8300000, guid: 7a18e41eb12cc4d418e0c93730c74d54, type: 3}

@@ -23,7 +23,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fd9fc9582be2bb449be429ca52db9061, type: 2}
   - {fileID: 11400000, guid: 7719947471833df4ebe11d406ec9ae4b, type: 2}
   - {fileID: 11400000, guid: 799cef6324dc7d04c95e295f2f218a85, type: 2}
-  CivilizationName: "Mo\u011Fol"
+  CivilizationName: "MO\u011EOL"
   civilization: 4
   backgroundSprite: {fileID: 21300000, guid: 0d0fb1f9ff435804eb5152839c7e7d42, type: 3}
+  TreasureDiscoveryPicture: {fileID: 21300000, guid: 98dc30d802f4c2347bdc0793e4ce3952, type: 3}
+  treasureDiscoveryText: "Mo\u011Follar\u0131 Ke\u015Ffet"
   ambienceSound: {fileID: 8300000, guid: 5a4e85bd02ed3d0449d9fe5724bd8b96, type: 3}

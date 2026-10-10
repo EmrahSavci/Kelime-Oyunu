@@ -23,7 +23,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 17befa22ffd256c4293563fbde2048fc, type: 2}
   - {fileID: 11400000, guid: 60e5ec5f7713bb04d82ee0d68cdd32b2, type: 2}
   - {fileID: 11400000, guid: fdee2ee17eee047498fb45745306d675, type: 2}
-  CivilizationName: Hun
+  CivilizationName: TURK-HUN
   civilization: 3
   backgroundSprite: {fileID: 21300000, guid: d33dbf1d5c4caaf49900eec6870737a5, type: 3}
+  TreasureDiscoveryPicture: {fileID: 21300000, guid: c0b37b5b590982e4fa0262204c93f38b, type: 3}
+  treasureDiscoveryText: "T\xFCrkleri Ke\u015Ffet"
   ambienceSound: {fileID: 8300000, guid: 8cdf2ee0343867c4d9fe3e04977adc5e, type: 3}

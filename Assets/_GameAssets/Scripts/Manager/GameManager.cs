@@ -16,7 +16,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject GameArea;
     [SerializeField] private List<LevelDataPool> levelDataPool;
     [SerializeField] private LevelData currentLevel;
-
+    public CivilizationType currentCivilizationType;
     [Header("UI")]
     [SerializeField] private Image background;
     [SerializeField] private TMP_Text levelText;
@@ -73,6 +73,7 @@ public class GameManager : MonoBehaviour
         else
             CivilizationLevelIndex= _civilizationLevelIndex;
         currentLevel = levelDataPool[CivilizationIndex].datas[CivilizationLevelIndex];
+        currentCivilizationType = levelDataPool[CivilizationIndex].civilization;
         background.sprite = levelDataPool[CivilizationIndex].backgroundSprite;
         currentQuestionIndex = 0;
         correctAnswerCount = 0;

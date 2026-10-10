@@ -17,8 +17,8 @@ MonoBehaviour:
   completionInfo: "<b>SFENKS</b>, aslan g\xF6vdeli ve insan ba\u015Fl\u0131 olarak
     tasvir edilen an\u0131tsal bir fig\xFCrd\xFCr. En \xFCnl\xFC \xF6rne\u011Fi\r\nGiza'daki
     B\xFCy\xFCk Sfenks'tir "
-  secretPhrasePicture: {fileID: 21300000, guid: 09f86db760a5e044983d358888c832dc, type: 3}
-  Hint: "An\u0131tsal fig\xFCr"
+  secretPhrasePicture: {fileID: 21300000, guid: 56925b66b4acc2e408277f4ac2b621a7, type: 3}
+  littleDescription: 
   questions:
   - question: "\xC7ok g\xFC\xE7l\xFC r\xFCzg\xE2rlarla olu\u015Fan hava olay\u0131."
     answer: "f\u0131rt\u0131na"

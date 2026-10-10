@@ -17,8 +17,8 @@ MonoBehaviour:
   completionInfo: "<b>TUTANKAMUN</b>, gen\xE7 ya\u015Fta tahta \xE7\u0131kan bir
     Antik M\u0131s\u0131r firavunudur. B\xFCy\xFCk \xF6l\xE7\xFCde bozulmadan bulunan
     mezar\u0131 sayesinde d\xFCnya \xE7ap\u0131nda tan\u0131nm\u0131\u015Ft\u0131r."
-  secretPhrasePicture: {fileID: 21300000, guid: 3c8f9cb9b2aa3884fab4f4f911153309, type: 3}
-  Hint: "M\u0131s\u0131r\u0131n en \xFCnl\xFC firavunu"
+  secretPhrasePicture: {fileID: 21300000, guid: ec6617a0ebc0c4f4db92c845b312a508, type: 3}
+  littleDescription: 
   questions:
   - question: "Arkal\u0131\u011F\u0131 bulunmayan k\xFC\xE7\xFCk oturak."
     answer: tabure
