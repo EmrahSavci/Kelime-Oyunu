@@ -18,7 +18,7 @@ MonoBehaviour:
     i\u015Faretlerden olu\u015Fan yaz\u0131 sistemidir. Tap\u0131naklarda, mezarlarda
     ve resm\xEE metinlerde kullan\u0131lm\u0131\u015Ft\u0131r. "
   secretPhrasePicture: {fileID: 21300000, guid: 924a80dc0023dfe43b63f65ee7d2b6e5, type: 3}
-  littleDescription: 
+  littleDescription: "Resimlerle yaz\u0131lan kutsal yaz\u0131."
   questions:
   - question: "Ara\xE7lar\u0131n d\xF6nerek ilerlemesini sa\u011Flayan par\xE7a"
     answer: tekerlek

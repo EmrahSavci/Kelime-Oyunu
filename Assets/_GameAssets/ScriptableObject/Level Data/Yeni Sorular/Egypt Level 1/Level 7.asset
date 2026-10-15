@@ -18,7 +18,7 @@ MonoBehaviour:
     tasvir edilen an\u0131tsal bir fig\xFCrd\xFCr. En \xFCnl\xFC \xF6rne\u011Fi\r\nGiza'daki
     B\xFCy\xFCk Sfenks'tir "
   secretPhrasePicture: {fileID: 21300000, guid: 56925b66b4acc2e408277f4ac2b621a7, type: 3}
-  littleDescription: 
+  littleDescription: "Aslan g\xF6vdeli insan ba\u015Fl\u0131."
   questions:
   - question: "\xC7ok g\xFC\xE7l\xFC r\xFCzg\xE2rlarla olu\u015Fan hava olay\u0131."
     answer: "f\u0131rt\u0131na"

@@ -18,7 +18,7 @@ MonoBehaviour:
     en tan\u0131nm\u0131\u015F h\xFCk\xFCmdarlardan biridir. Siyasi yetene\u011Fi
     ve farkl\u0131 dilleri konu\u015Fabilmesiyle bilinir. "
   secretPhrasePicture: {fileID: 21300000, guid: 4d7201f988018a144a6157800b86df91, type: 3}
-  littleDescription: 
+  littleDescription: "M\u0131s\u0131r\u2019\u0131n son g\xFC\xE7l\xFC krali\xE7esi."
   questions:
   - question: "Birine g\xF6nderilen yaz\u0131l\u0131 haber."
     answer: mektup

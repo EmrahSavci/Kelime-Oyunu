@@ -12,6 +12,8 @@ public class TopPanel : MonoBehaviour
     public TextMeshProUGUI gameInLevelText;
     public TextMeshProUGUI gameInCivilizationName;
 
+    public GameObject coinArea;
+    public GameObject settingButton;
     public Action<bool, string> OnInfoPanel;
     public Action<bool> OnGameInInfoPanel;
     private void OnEnable()
@@ -44,5 +46,17 @@ public class TopPanel : MonoBehaviour
         civilizationInfoText.gameObject.SetActive(!enable);
         gameInCivilizationName.gameObject.SetActive(enable);
         gameInLevelText.gameObject.SetActive(enable);
+    }
+    public void ShowCoinArea()
+    {
+        civilizationInfoArea.SetActive(false);
+        settingButton.SetActive(false);
+        coinArea.SetActive(true);
+    }
+    public void ShowAllArea()
+    {
+        civilizationInfoArea.SetActive(true);
+        settingButton.SetActive(true);
+        coinArea.SetActive(true);
     }
 }

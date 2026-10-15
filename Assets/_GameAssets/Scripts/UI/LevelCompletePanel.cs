@@ -25,8 +25,10 @@ public class LevelCompletePanel : MonoBehaviour
     [SerializeField] private Image treasureDiscoveryImage;
     [SerializeField] private Button treasureDiscoveryButton;
     [SerializeField] private TextMeshProUGUI sembolCountText;
+    [SerializeField]  private RectTransform sembolAnimationStartPos;
+    [SerializeField] private int sembolCount;
     [SerializeField] private Discovery discovery;
-    private RectTransform sembolAnimationStartPos;
+    
 
     private void Start()
     {
@@ -56,12 +58,21 @@ public class LevelCompletePanel : MonoBehaviour
             coinAnimationStartPos
         );
 
+       
+        sembolCountText.text = SymbolManager.Instance.sembol.ToString();
+        SymbolEarnAnimation.Instance.Play(
+            sembolCount,
+            sembolAnimationStartPos
+        );
         treasureDiscoveryButton.onClick.RemoveAllListeners();
         treasureDiscoveryButton.onClick.AddListener(() =>
         {
-            discovery.gameObject.SetActive(true);
-            discovery.Init(GameManager.Instance.currentCivilizationType);
+           UIManager.Instance.Transition(OpenDiscoveryPanel);
         });
     }
-    
+    void OpenDiscoveryPanel()
+    {
+        discovery.gameObject.SetActive(true);
+        discovery.Init(GameManager.Instance.currentCivilizationType);
+    }
 }

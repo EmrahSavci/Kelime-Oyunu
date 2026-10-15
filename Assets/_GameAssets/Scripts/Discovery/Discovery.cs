@@ -17,17 +17,31 @@ public class Discovery : MonoBehaviour
     [SerializeField] private GameObject infoArea;
     [SerializeField] private Button discoveryButton;
     [SerializeField] private Button gotoGameButton;
-
+    [SerializeField] private TextMeshProUGUI discoveryBuildText;
     [SerializeField] private GameObject character;
+    [SerializeField] private Vector2 characterStartPosition;
     [SerializeField] private Animator characterAnimator;
-    [SerializeField] private float characterMoveDuration = 1f;
-
+    [SerializeField] private float characterMoveDuration = 2f;
+    [SerializeField] private int totalSymbolCount = 0;
+    [SerializeField] private TextMeshProUGUI totalSymbolCountText;
+    [SerializeField] private TextMeshProUGUI buildOpenSymbolCountText;
+    [SerializeField] private int buildOpenSymbolCount = 0;
     [SerializeField] private OpenChest openChest;
+    public TopPanel topPanel;
     void Awake()
     {
         Instance = this;
-        ShowDiscoveryInfo();
+       
         character.SetActive(true);
+
+    }
+    private void OnEnable()
+    {
+        totalSymbolCount = SymbolManager.Instance.sembol;
+        totalSymbolCountText.text = totalSymbolCount.ToString();
+        topPanel.gameObject.SetActive(false);
+        
+
 
     }
     void Start()
@@ -37,27 +51,54 @@ public class Discovery : MonoBehaviour
         gotoGameButton.onClick.AddListener(() =>
         {
             // Oyun sahnesine geçiş yap
+            topPanel.gameObject.SetActive(true);
+            TopPanel.Instance.ShowAllArea();
             gameObject.SetActive(false);
         });
+
+       
     }
     public void Init(CivilizationType civilizationType)
     {
+        currentDiscoveryIndex = PlayerPrefs.GetInt("CurrentDiscoveryIndex", 0);
         foreach (var discovery in civilizationDiscoveries)
         {
             discovery.gameObject.SetActive(discovery.CivilizationType == civilizationType);
             if (discovery.CivilizationType == civilizationType)
             {
                 currentCivilizationDiscoveri = discovery;
+               
                 discoveryTitleText.text = discovery.CivilizationName;
+                discoveryBuildText.text = discovery.civilizationBuilds[currentDiscoveryIndex].description;
+                ShowDiscoveryInfo();
+                CharactersStartPosition();
             }
         }
+       
     }
     public void ShowDiscoveryInfo()
     {
         infoArea.SetActive(true);
-        discoveryButton.gameObject.SetActive(true);
-        gotoGameButton.gameObject.SetActive(false);
+
+        buildOpenSymbolCount = currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex].OpenSymbolCount;
+        buildOpenSymbolCountText.text = buildOpenSymbolCount + "/" + totalSymbolCount;
+
+        discoveryButton.gameObject.SetActive(buildOpenSymbolCount<=totalSymbolCount?true:false);
+        gotoGameButton.gameObject.SetActive(buildOpenSymbolCount > totalSymbolCount ? true : false);
         
+    }
+    void CharactersStartPosition()
+    {
+        if(currentDiscoveryIndex > 0)
+        {
+            character.transform.position = currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex-1].characterMovePos.position;
+            character.transform.localScale= Vector3.one * currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex - 1].characterSize;
+        }
+        else
+        {
+            character.transform.localPosition = characterStartPosition;
+            character.transform.localScale = Vector3.one;
+        }
     }
     public async void MoveCharacter()
     {
@@ -66,7 +107,7 @@ public class Discovery : MonoBehaviour
         LeanTween.move(character, targetPosition, characterMoveDuration).setOnComplete(() =>
         {
             characterAnimator.Play("Idle");
-            
+            currentCivilizationDiscoveri.NextBuild();
         });
 
         float targetScale=currentCivilizationDiscoveri.GetCharacterScale();
@@ -74,6 +115,7 @@ public class Discovery : MonoBehaviour
         LeanTween.scale(character, Vector3.one * targetScale, characterMoveDuration);
         await UniTask.Delay((int)(characterMoveDuration * 1000)+1000); // Karakterin hareket süresi kadar bekle
         OpenChestAnimation();
+        SymbolManager.Instance.SpendSymbol(buildOpenSymbolCount);
     }
     void OpenChestAnimation()
     {
@@ -86,6 +128,13 @@ public class Discovery : MonoBehaviour
             {
                 openChest.SetBuildRewards(currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex].buildRewards[i]);
             }
+            currentDiscoveryIndex++;
+            PlayerPrefs.SetInt("CurrentDiscoveryIndex", currentDiscoveryIndex);
+            if (currentDiscoveryIndex >= currentCivilizationDiscoveri.civilizationBuilds.Length)
+            {
+                currentDiscoveryIndex = 0;
+                PlayerPrefs.SetInt("CurrentDiscoveryIndex", currentDiscoveryIndex);
+            }   
         }
     }
 }

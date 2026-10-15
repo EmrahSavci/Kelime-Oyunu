@@ -20,7 +20,7 @@ MonoBehaviour:
     Djoser i\xE7in yap\u0131lan Basamakl\u0131 Piramittir. Bu piramit, M\u0131s\u0131r'daki
     en eski b\xFCy\xFCk ta\u015F yap\u0131lardan biri olarak kabul edilir"
   secretPhrasePicture: {fileID: 21300000, guid: 40c4fae2ddf411a46bb200ab481752cd, type: 3}
-  littleDescription: 
+  littleDescription: "Basamakl\u0131 piramidin bulundu\u011Fu b\xF6lge."
   questions:
   - question: "K\xFCrekle ilerleyen k\xFC\xE7\xFCk deniz arac\u0131."
     answer: sandal

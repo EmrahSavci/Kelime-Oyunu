@@ -6,10 +6,15 @@ public class CivilizationDiscovery : MonoBehaviour
     public CivilizationType CivilizationType;
     public CivilizationBuild[] civilizationBuilds;
     public string CivilizationName;
-    public const string CivilizationBuildsKey = "CivilizationBuilds_"+nameof(CivilizationName);
+    public  string CivilizationBuildsKey;
+    public  string CivilizationSymbolsKey;
     public TextMeshProUGUI CivilizitaionBuildDescText;
+    public int openBuildCount = 0;
     void Start()
     {
+        CivilizationBuildsKey = "CivilizationBuilds_" + CivilizationName;
+        CivilizationSymbolsKey = "CivilizationSymbols_" + CivilizationName;
+        openBuildCount=PlayerPrefs.GetInt(CivilizationBuildsKey, 0);
         foreach (var build in civilizationBuilds)
         {
             SetBuilInfo(build);
@@ -60,6 +65,18 @@ public class CivilizationDiscovery : MonoBehaviour
         }
         return 1f; // Eğer belirtilen buildIndex bulunamazsa, varsayılan olarak 1f döndürülür.
     }
+    public Vector3 GetCharacterStartPosition(int MovePosIndex)
+    {
+        int buildIndex = PlayerPrefs.GetInt(CivilizationBuildsKey, 0);
+        foreach (var build in civilizationBuilds)
+        {
+            if (MovePosIndex ==buildIndex && build.buildIndex == buildIndex)
+            {
+                return build.characterMovePos.position;
+            }
+        }
+        return Vector3.zero; // Eğer belirtilen buildIndex bulunamazsa, varsayılan olarak Vector3.zero döndürülür.
+    }
     public void NextBuild()
     {
         int buildIndex = PlayerPrefs.GetInt(CivilizationBuildsKey, 0);
@@ -76,6 +93,7 @@ public class CivilizationDiscovery : MonoBehaviour
             if (build.buildIndex == buildIndex)
             {
                 PlayerPrefs.SetInt(CivilizationBuildsKey, buildIndex + 1);
+                PlayerPrefs.SetInt(CivilizationSymbolsKey, PlayerPrefs.GetInt(CivilizationSymbolsKey, 0) + 1);
                 break;
             }
         }

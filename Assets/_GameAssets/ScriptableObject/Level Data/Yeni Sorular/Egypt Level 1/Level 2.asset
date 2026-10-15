@@ -18,7 +18,7 @@ MonoBehaviour:
     alanlar\u0131nda tan\u0131nan \xF6nemli bir Antik M\u0131s\u0131r bilginidir.
     Sakkara'daki Basamakl\u0131 Piramit'in tasar\u0131m\u0131yla ili\u015Fkilendirilir."
   secretPhrasePicture: {fileID: 21300000, guid: f309cee58602b144dabca8316aaa411c, type: 3}
-  littleDescription: 
+  littleDescription: "Sakkara piramidinin \xFCnl\xFC mimar\u0131."
   questions:
   - question: "Tavu\u011Fun erke\u011Fi."
     answer: horoz

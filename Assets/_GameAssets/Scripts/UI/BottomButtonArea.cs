@@ -22,13 +22,13 @@ public class BottomButtonArea : MonoBehaviour
     [Space(10)]
     [Header("Panels")]
     [SerializeField] private CanvasGroup[] panels;
+    [SerializeField] private GameObject[] symbolsPanel;
     void Start()
     {
-        homeButton.onClick.AddListener(() => ClickButton(0));
-        shopButton.onClick.AddListener(() => ClickButton(1));
-        mapButton.onClick.AddListener(() => ClickButton(2));
-        
-        playButton.onClick.AddListener(() => ClickButton(3));
+        homeButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[0].SetActive(true)));
+        shopButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[1].SetActive(true)));
+        mapButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[2].SetActive(true)));
+        playButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[3].SetActive(true)));
     }
 
     void ClickButton(int index)

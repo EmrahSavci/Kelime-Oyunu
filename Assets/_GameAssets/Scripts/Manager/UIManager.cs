@@ -9,7 +9,7 @@ public class UIManager : MonoBehaviour
 
     public CloudAnimation CloudAnimation;
 
-    
+    public GameObject[] ClosePanels;
     private void OnEnable()
     {
         Transition(OpenCurrentCivilizationLevelSelectPanel);
@@ -50,7 +50,10 @@ public class UIManager : MonoBehaviour
             civilizationIndex
         );
 
-       
+        for (int i = 0; i < ClosePanels.Length; i++)
+        {
+            ClosePanels[i].SetActive(false);
+        }
 
         if (BannerAdManager.Instance != null)
         {
