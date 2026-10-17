@@ -324,7 +324,7 @@ public class GameManager : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.A))
             CompleteLevel();
     }
-    private void CompleteLevel()
+    public void CompleteLevel()
     {
         inputLocked = true;
 
@@ -446,6 +446,8 @@ public class GameManager : MonoBehaviour
                 nextCivilizationName +
                 " Level 1"
             );
+
+            PlayerPrefs.SetInt("CurrentDiscoveryIndex", 0);
         }
         else
         {
@@ -465,6 +467,7 @@ public class GameManager : MonoBehaviour
         if (inputLocked) return;
         currentInput = NormalizeText(answer);
         currentQuestionViewList[currentQuestionIndex].FillAnswer(answer);
+        SoundManager.Instance.PlayshowAnswerClick();
         CheckAnswer();
     }
     public void AddRandomLetter()
@@ -538,7 +541,7 @@ public class GameManager : MonoBehaviour
         currentInput =
             currentView.GetCurrentAnswer();
 
-
+        SoundManager.Instance.PlayOpenLetter();
         // Hint son boş kutuyu da doldurduysa
         // cevap tamamlanmış olabilir.
         if (currentView.AreAllSlotsFilled())

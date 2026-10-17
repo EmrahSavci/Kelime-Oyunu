@@ -25,10 +25,10 @@ public class BottomButtonArea : MonoBehaviour
     [SerializeField] private GameObject[] symbolsPanel;
     void Start()
     {
-        homeButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[0].SetActive(true)));
-        shopButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[1].SetActive(true)));
-        mapButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[2].SetActive(true)));
-        playButton.onClick.AddListener(() => UIManager.Instance.Transition(() => symbolsPanel[3].SetActive(true)));
+        homeButton.onClick.AddListener(() =>  symbolsPanel[0].SetActive(true));
+        shopButton.onClick.AddListener(() =>  symbolsPanel[1].SetActive(true));
+        mapButton.onClick.AddListener(() => symbolsPanel[2].SetActive(true));
+        playButton.onClick.AddListener(() => symbolsPanel[3].SetActive(true));
     }
 
     void ClickButton(int index)

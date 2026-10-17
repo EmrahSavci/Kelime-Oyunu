@@ -37,7 +37,7 @@ MonoBehaviour:
   - question: "D\u0131\u015F\u0131 dikenli, i\xE7i sar\u0131 tropikal meyve."
     answer: ananas
     secretRevealIndices: 02000000
-  - question: "Basit malzemelerden yap\u0131lm\u0131\u015F k\xFC\xE7\xFCk kul\xFCbe"
-    answer: baraka
-    secretRevealIndices: 0200000003000000
+  - question: "Padi\u015Fah\u0131n yaz\u0131l\u0131 buyru\u011Fu."
+    answer: ferman
+    secretRevealIndices: 0200000004000000
   goldReward: 10

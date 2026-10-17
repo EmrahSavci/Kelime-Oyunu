@@ -63,6 +63,7 @@ public class UIManager : MonoBehaviour
     public void GotoMenu()
     {
         Transition(OpenCurrentCivilizationLevelSelectPanel);
+        SoundManager.Instance.PlayMenuMusic();
     }
     public void Transition(System.Action onComplete=null)
     {

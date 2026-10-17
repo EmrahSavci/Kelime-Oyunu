@@ -12,8 +12,8 @@ public class CivilizationDiscovery : MonoBehaviour
     public int openBuildCount = 0;
     void Start()
     {
-        CivilizationBuildsKey = "CivilizationBuilds_" + CivilizationName;
-        CivilizationSymbolsKey = "CivilizationSymbols_" + CivilizationName;
+        CivilizationBuildsKey = "CivilizationBuilds_" + CivilizationType.ToString();
+        CivilizationSymbolsKey = "CivilizationSymbols_" + CivilizationType.ToString();
         openBuildCount=PlayerPrefs.GetInt(CivilizationBuildsKey, 0);
         foreach (var build in civilizationBuilds)
         {
@@ -70,12 +70,12 @@ public class CivilizationDiscovery : MonoBehaviour
         int buildIndex = PlayerPrefs.GetInt(CivilizationBuildsKey, 0);
         foreach (var build in civilizationBuilds)
         {
-            if (MovePosIndex ==buildIndex && build.buildIndex == buildIndex)
+            if (build.buildIndex == MovePosIndex)
             {
                 return build.characterMovePos.position;
             }
         }
-        return Vector3.zero; // Eğer belirtilen buildIndex bulunamazsa, varsayılan olarak Vector3.zero döndürülür.
+        return new Vector3(0,-1286,0); // Eğer belirtilen buildIndex bulunamazsa, varsayılan olarak Vector3.zero döndürülür.
     }
     public void NextBuild()
     {

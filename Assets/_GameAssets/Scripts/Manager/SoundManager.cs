@@ -6,7 +6,9 @@ public class SoundManager : MonoBehaviour
     public static SoundManager Instance;
 
     [SerializeField] private AudioSource musicSource;
-    [SerializeField] private AudioSource sounds;
+    [SerializeField] private AudioClip menuMusic;
+    [SerializeField] private AudioSource buttonClicksounds;
+    [SerializeField] private AudioSource closeButtonClicksounds;
     [SerializeField] private AudioSource keyClicksounds;
     
 
@@ -19,12 +21,15 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioSource secretSounds;
    
     [SerializeField] private AudioSource completeSounds;
-   
 
-    [SerializeField] private AudioSource buttonSounds;
-    
-   
-   
+    [SerializeField] private AudioSource rewardShowSound;
+    [SerializeField] private AudioSource showAnswerSound;
+    [SerializeField] private AudioSource openLetterSound;
+    [SerializeField] private AudioSource deleteLetterSound;
+
+    [SerializeField] private AudioSource coinSound;
+
+    [SerializeField] private AudioSource gemSound;
 
     [SerializeField] private AudioSource[] soundAudioSources;
     public bool soundEnable = true;
@@ -80,7 +85,7 @@ public class SoundManager : MonoBehaviour
         else
             MusicOff(false);
 
-        PlayMusic(null);
+       // PlayMusic(null);
     }
     public void MusicOff(bool enable)
     {
@@ -91,6 +96,7 @@ public class SoundManager : MonoBehaviour
         }
         else
             musicSource.mute = false;
+
     }
     public void GetVibrationValue()
     {
@@ -105,14 +111,24 @@ public class SoundManager : MonoBehaviour
     }
     public void PlayButtonClick()
     {
-       
-        buttonSounds.Play();
+
+        buttonClicksounds.Play();
+    }
+    public void PlayCloseButtonClick()
+    {
+
+        closeButtonClicksounds.Play();
     }
     public void PlayKeyClick()
     {
         
         keyClicksounds.Play();
         
+    }
+    public void PlayDeleteLetter()
+    {
+
+        deleteLetterSound.Play();
     }
     public void PlayError()
     {
@@ -137,8 +153,35 @@ public class SoundManager : MonoBehaviour
 
         completeSounds.Play();
     }
-   
-    
+    public void PlayRewardShow()
+    {
+
+        rewardShowSound.Play();
+    }
+    public void PlayshowAnswerClick()
+    {
+
+        showAnswerSound.Play();
+    }
+    public void PlayOpenLetter()
+    {
+
+        openLetterSound.Play();
+    }
+    public void PlayCoinSound()
+    {
+
+        coinSound.Play();
+    }
+    public void PlayGemSound()
+    {
+
+        gemSound.Play();
+    }
+    public void PlayMenuMusic()
+    {
+        PlayMusic(menuMusic);
+    }
     public void PlayMusic(AudioClip backgroundMusic)
     {
         musicSource.clip = backgroundMusic;

@@ -36,6 +36,7 @@ public class SymbolManager : MonoBehaviour
         sembol += amount;
         RefreshGoldUI();
         Save();
+        SoundManager.Instance.PlayGemSound();
     }
 
     public bool SpendSymbol(int amount)

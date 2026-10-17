@@ -30,7 +30,7 @@ public class SymbolData : MonoBehaviour
     }
     private void OnEnable()
     {
-        CivilizationSymbolsKey = "CivilizationSymbols_" + CivilizationName;
+        CivilizationSymbolsKey = "CivilizationSymbols_" + civilizationType.ToString();
          totalSymbolCount = PlayerPrefs.GetInt(CivilizationSymbolsKey, 0);
         totalSymbolCounText.text = totalSymbolCount + "/" + symbolCards.Length;
         symbolNameText.text = CivilizationName;

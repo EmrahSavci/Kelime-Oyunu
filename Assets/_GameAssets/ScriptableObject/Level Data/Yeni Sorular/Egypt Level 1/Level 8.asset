@@ -37,8 +37,7 @@ MonoBehaviour:
   - question: "V\xFCcuda destek veren kemiklerin b\xFCt\xFCn\xFC."
     answer: iskelet
     secretRevealIndices: 00000000
-  - question: " I\u015F\u0131\u011F\u0131n nesnelerde olu\u015Fturdu\u011Fu farkl\u0131
-      g\xF6r\xFCn\xFCmler"
-    answer: renkler
-    secretRevealIndices: 00000000
+  - question: "Amino asitlerden olu\u015Fan temel besin \xF6\u011Fesi."
+    answer: Protein
+    secretRevealIndices: 01000000
   goldReward: 10

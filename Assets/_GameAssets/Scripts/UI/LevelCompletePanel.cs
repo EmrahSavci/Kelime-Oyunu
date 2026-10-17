@@ -11,7 +11,8 @@ public class LevelCompletePanel : MonoBehaviour
 
     [SerializeField]
     private RectTransform coinAnimationStartPos;
-
+    [SerializeField] private Button continueButton;
+    [SerializeField] private Button rewardButton;
     [Header("Secret Word")]
     
     [SerializeField] private TextMeshProUGUI secretWordText;
@@ -37,8 +38,10 @@ public class LevelCompletePanel : MonoBehaviour
     public void Init(int rewardCoin,string secretWord,string secretWordLittleDesc,string secretWordDesc,Sprite secretWordSprite,Sprite treasureDiscoverySprite,string _treasureDiscoveryText)
     {
         gameObject.SetActive(true);
-       
 
+        treasureDiscoveryButton.interactable = false;
+        continueButton.interactable = false;
+        rewardButton.interactable = false;
         if (rewardCoinText != null)
         {
             rewardCoinText.text = "x" + rewardCoin.ToString();
@@ -55,7 +58,8 @@ public class LevelCompletePanel : MonoBehaviour
         SoundManager.Instance.PlayLevelComplete();
         CoinEarnAnimation.Instance.Play(
             rewardCoin,
-            coinAnimationStartPos
+            coinAnimationStartPos,
+            ButtonActive
         );
 
        
@@ -63,12 +67,19 @@ public class LevelCompletePanel : MonoBehaviour
         SymbolEarnAnimation.Instance.Play(
             sembolCount,
             sembolAnimationStartPos
+            
         );
         treasureDiscoveryButton.onClick.RemoveAllListeners();
         treasureDiscoveryButton.onClick.AddListener(() =>
         {
            UIManager.Instance.Transition(OpenDiscoveryPanel);
         });
+    }
+    void ButtonActive()
+    {
+        treasureDiscoveryButton.interactable = true;
+        continueButton.interactable = true;
+        rewardButton.interactable = true;
     }
     void OpenDiscoveryPanel()
     {

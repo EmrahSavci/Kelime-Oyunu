@@ -195,7 +195,7 @@ public class CoinEarnAnimation : MonoBehaviour
             .setOnComplete(() =>
             {
                 PlayTargetPunchAnimation();
-
+                SoundManager.Instance.PlayCoinSound();
                 Destroy(coin);
             });
 

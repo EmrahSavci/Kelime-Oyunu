@@ -32,10 +32,10 @@ MonoBehaviour:
   - question: "\u0130nsanlar\u0131n g\xF6r\xFC\u015Flerini \xF6\u011Frenmeye y\xF6nelik
       sorular b\xFCt\xFCn\xFC."
     answer: anket
-    secretRevealIndices: 00000000
-  - question: " Sayfalardan olu\u015Fan okuma eseri."
-    answer: kitap
-    secretRevealIndices: 0100000002000000
+    secretRevealIndices: 0000000004000000
+  - question: "Bir yerin \xF6l\xE7eksiz, kabaca \xE7izilmi\u015F plan\u0131."
+    answer: kroki
+    secretRevealIndices: 04000000
   - question: "Ola\u011Fan\xFCst\xFC olaylar\u0131 anlatan hayal\xEE hik\xE2ye"
     answer: masal
     secretRevealIndices: 00000000

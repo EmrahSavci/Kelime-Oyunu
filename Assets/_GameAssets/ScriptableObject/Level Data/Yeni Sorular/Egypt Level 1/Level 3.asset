@@ -34,7 +34,7 @@ MonoBehaviour:
   - question: "Denize veya g\xF6le d\xF6k\xFClen b\xFCy\xFCk akarsu"
     answer: nehir
     secretRevealIndices: 00000000
-  - question: "Kurnazl\u0131\u011F\u0131yla tan\u0131nan yabani hayvan."
-    answer: tilki
+  - question: "Ma\u011Fara taban\u0131ndan yukar\u0131 do\u011Fru b\xFCy\xFCyen olu\u015Fum."
+    answer: dikit
     secretRevealIndices: 0000000001000000
   goldReward: 10

@@ -26,14 +26,14 @@ MonoBehaviour:
   - question: "Masallardaki b\xFCy\xFCk, kanatl\u0131 yarat\u0131k."
     answer: ejderha
     secretRevealIndices: 00000000
-  - question: " \u0130ki ekmek aras\u0131na yiyecek konularak haz\u0131rlanan yemek"
-    answer: "sandvi\xE7"
+  - question: "Bir filmin sahne ve diyaloglar\u0131n\u0131 i\xE7eren metin."
+    answer: senaryo
     secretRevealIndices: 00000000
   - question: "So\u011Fuk b\xF6lgelerde ya\u015Fayan u\xE7amayan ku\u015F."
     answer: penguen
     secretRevealIndices: 02000000
-  - question: "Yavrusunu kesesinde ta\u015F\u0131yan hayvan."
-    answer: kanguru
+  - question: "Yol g\xF6steren ki\u015Fi veya a\xE7\u0131klay\u0131c\u0131 kitap\xE7\u0131k"
+    answer: "k\u0131lavuz"
     secretRevealIndices: 00000000
   - question: 64 kareli tahtada oynanan strateji oyunu.
     answer: "satran\xE7"

@@ -18,14 +18,14 @@ MonoBehaviour:
     y\xF6neticisiydi. Kral ad\u0131na b\xF6lgeyi y\xF6netir, vergilerin toplanmas\u0131n\u0131
     sa\u011Flar ve g\xFCvenlik ile idari i\u015Flerden sorumlu olurdu."
   secretPhrasePicture: {fileID: 21300000, guid: 6a7c5308d408d46408597343fef0b716, type: 3}
-  Hint: "Perslerde idari i\u015Flerden sorumlu ki\u015Fi"
+  littleDescription: 
   questions:
   - question: "\u0130\xE7eceklerin s\u0131cakl\u0131\u011F\u0131n\u0131 koruyan kap "
-    answer: 'TERMOS '
+    answer: 'termos '
     secretRevealIndices: 00000000
-  - question: "Peteklerde ya\u015Fayan bal \xFCretici canl\u0131lar "
-    answer: ARILAR
-    secretRevealIndices: 04000000
+  - question: "H\xFCk\xFCmdar\u0131n ya\u015Fad\u0131\u011F\u0131 b\xFCy\xFCk yap\u0131."
+    answer: saray
+    secretRevealIndices: 03000000
   - question: 'Su koymaya yarayan kulplu kap '
     answer: "S\xDCRAH\u0130"
     secretRevealIndices: 00000000

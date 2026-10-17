@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
   m_Name: Level 9
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  levelNumber: 8
+  levelNumber: 9
   secretPhrase: "PERSEPOL\u0130S"
   completionInfo: "<b>PERSEPOL\u0130S</b>,I. Darius taraf\u0131ndan yap\u0131m\u0131
     ba\u015Flat\u0131lan Ahameni\u015F kraliyet ve t\xF6ren merkezidir. Serhas ve
@@ -20,17 +20,16 @@ MonoBehaviour:
     ve farkl\u0131 halklar\u0131 g\xF6steren kabartmalar\u0131yla Pers sanat\u0131n\u0131n
     en \xF6nemli simgelerindendir. "
   secretPhrasePicture: {fileID: 21300000, guid: 9ab3f23b92246684f94f7cadf3d48e24, type: 3}
-  Hint: Perslerin toren merkezi
+  littleDescription: 
   questions:
-  - question: "Sar\u0131 merkezli, beyaz yaprakl\u0131 \xE7i\xE7ek"
-    answer: PAPATYA
-    secretRevealIndices: 00000000
+  - question: "S\u0131cak yer alt\u0131 sular\u0131ndan yararlan\u0131lan yer"
+    answer: "kapl\u0131ca"
+    secretRevealIndices: 02000000
   - question: "Ba\u015Fkenti Madrid olan \xFClke "
     answer: "\u0130SPANYA"
     secretRevealIndices: 01000000
-  - question: "Dikenli kabu\u011Fu i\xE7inde yenilebilir tohumu bulunan a\u011Fa\xE7
-      meyvesi"
-    answer: KESTANE
+  - question: "Bir y\u0131ld\u0131z\u0131n \xE7evresinde dolanan g\xF6k cismi"
+    answer: gezegen
     secretRevealIndices: 01000000
   - question: "Sap\u0131 ve yapraklar\u0131 yemeklerde kullan\u0131lan sebze "
     answer: "KEREV\u0130Z"

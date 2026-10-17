@@ -36,6 +36,8 @@ public class CoinManager : MonoBehaviour
         gold += amount;
         RefreshGoldUI();
         Save();
+
+        
     }
 
     public bool SpendGold(int amount)

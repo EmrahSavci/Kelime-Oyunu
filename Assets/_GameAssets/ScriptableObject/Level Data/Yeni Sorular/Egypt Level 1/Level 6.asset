@@ -35,7 +35,7 @@ MonoBehaviour:
   - question: "Bilgisayara yaz\u0131 girmeyi sa\u011Flayan tu\u015F tak\u0131m\u0131."
     answer: klavye
     secretRevealIndices: 0000000001000000
-  - question: "Uzun kulakl\u0131, h\u0131zl\u0131 ko\u015Fan hayvan. "
-    answer: "tav\u015Fan"
+  - question: "Eski \xE7a\u011Flarda \xFCzerine yaz\u0131 yaz\u0131lan kil levha."
+    answer: tablet
     secretRevealIndices: 00000000
   goldReward: 10

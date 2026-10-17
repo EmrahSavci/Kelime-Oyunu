@@ -12,6 +12,7 @@ public class Discovery : MonoBehaviour
     [SerializeField] private CivilizationDiscovery[] civilizationDiscoveries;
     [SerializeField] private CivilizationDiscovery currentCivilizationDiscoveri;
     [SerializeField] private int currentDiscoveryIndex = 0;
+    [SerializeField] private string indexKey = "CurrentDiscoveryIndex_";
     [Header("UI Elements")]
     [SerializeField] private TextMeshProUGUI discoveryTitleText;
     [SerializeField] private GameObject infoArea;
@@ -27,6 +28,7 @@ public class Discovery : MonoBehaviour
     [SerializeField] private TextMeshProUGUI buildOpenSymbolCountText;
     [SerializeField] private int buildOpenSymbolCount = 0;
     [SerializeField] private OpenChest openChest;
+
     public TopPanel topPanel;
     void Awake()
     {
@@ -60,7 +62,9 @@ public class Discovery : MonoBehaviour
     }
     public void Init(CivilizationType civilizationType)
     {
-        currentDiscoveryIndex = PlayerPrefs.GetInt("CurrentDiscoveryIndex", 0);
+        indexKey = "CurrentDiscoveryIndex_";
+        indexKey = indexKey + civilizationType.ToString();
+        currentDiscoveryIndex = PlayerPrefs.GetInt(indexKey,0);
         foreach (var discovery in civilizationDiscoveries)
         {
             discovery.gameObject.SetActive(discovery.CivilizationType == civilizationType);
@@ -91,12 +95,12 @@ public class Discovery : MonoBehaviour
     {
         if(currentDiscoveryIndex > 0)
         {
-            character.transform.position = currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex-1].characterMovePos.position;
+            character.transform.position = currentCivilizationDiscoveri.GetCharacterStartPosition(currentDiscoveryIndex-1);
             character.transform.localScale= Vector3.one * currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex - 1].characterSize;
         }
         else
         {
-            character.transform.localPosition = characterStartPosition;
+            character.transform.localPosition = new Vector3(0,-1286,0);
             character.transform.localScale = Vector3.one;
         }
     }
@@ -129,12 +133,13 @@ public class Discovery : MonoBehaviour
                 openChest.SetBuildRewards(currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex].buildRewards[i]);
             }
             currentDiscoveryIndex++;
-            PlayerPrefs.SetInt("CurrentDiscoveryIndex", currentDiscoveryIndex);
+            PlayerPrefs.SetInt(indexKey, currentDiscoveryIndex);
             if (currentDiscoveryIndex >= currentCivilizationDiscoveri.civilizationBuilds.Length)
             {
                 currentDiscoveryIndex = 0;
-                PlayerPrefs.SetInt("CurrentDiscoveryIndex", currentDiscoveryIndex);
-            }   
+                PlayerPrefs.SetInt(indexKey, currentDiscoveryIndex);
+            }
+            PlayerPrefs.Save();
         }
     }
 }

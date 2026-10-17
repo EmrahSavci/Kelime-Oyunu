@@ -231,7 +231,7 @@ public class OpenChest : MonoBehaviour
             //    main.useUnscaledTime = true;
             //}
             card.Reveal(cardRevealDuration, () => completed++);
-           
+            SoundManager.Instance.PlayRewardShow();
             //LeanTween.move(trail, target.position, Mathf.Max(0.01f, trailMoveDuration))
             //    .setIgnoreTimeScale(true).setEase(LeanTweenType.easeInOutQuad).setOnComplete(() =>
             //    {

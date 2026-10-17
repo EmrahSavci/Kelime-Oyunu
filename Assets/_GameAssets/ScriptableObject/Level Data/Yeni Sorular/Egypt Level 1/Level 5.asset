@@ -35,7 +35,7 @@ MonoBehaviour:
   - question: "Par\xE7alar\u0131 birbirine yap\u0131\u015Ft\u0131ran madde."
     answer: tutkal
     secretRevealIndices: 0000000001000000
-  - question: "T\xFCrkiye'nin ba\u015Fkenti."
-    answer: ankara
+  - question: "Eskili\u011Fi ve nadirli\u011Fiyle bilinen de\u011Ferli e\u015Fya"
+    answer: antika
     secretRevealIndices: 01000000
   goldReward: 10
