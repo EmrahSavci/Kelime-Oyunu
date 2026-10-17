@@ -39,5 +39,5 @@ MonoBehaviour:
     secretRevealIndices: 01000000
   - question: "Foto\u011Fraf \xE7ekmeye yarayan cihaz "
     answer: KAMERA
-    secretRevealIndices: 05000000
+    secretRevealIndices: 04000000
   goldReward: 10

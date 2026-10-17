@@ -63,6 +63,12 @@ public class UIManager : MonoBehaviour
     public void GotoMenu()
     {
         Transition(OpenCurrentCivilizationLevelSelectPanel);
+       
+    }
+    public void GoToMenuFromDiscovertSelectPanel(GameObject panel)
+    {
+        panel.SetActive(false);
+        OpenCurrentCivilizationLevelSelectPanel();
         SoundManager.Instance.PlayMenuMusic();
     }
     public void Transition(System.Action onComplete=null)

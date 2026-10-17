@@ -19,10 +19,7 @@ public class SymbolPanel : MonoBehaviour
 
         closeButton.onClick.AddListener(() =>
         {
-            UIManager.Instance.Transition(() =>
-            {
-                gameObject.SetActive(false);
-            });
+            UIManager.Instance.GoToMenuFromDiscovertSelectPanel(gameObject);
         });
         gotoGameButton.onClick.AddListener(() =>
         {

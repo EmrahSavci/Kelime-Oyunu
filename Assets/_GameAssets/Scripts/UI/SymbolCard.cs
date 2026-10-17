@@ -4,6 +4,8 @@ using UnityEngine.UI;
 
 public class SymbolCard : MonoBehaviour
 {
+    [SerializeField] private GameObject openSymbol;
+    [SerializeField] private GameObject closeSymbol;
     [SerializeField] private TextMeshProUGUI symbolNameText;
     [SerializeField] Image symbolImage;
     [SerializeField] Image iconImage;
@@ -15,5 +17,7 @@ public class SymbolCard : MonoBehaviour
         symbolNameText.text = symbolData.symbolName;
         symbolImage.sprite = symbolData.symbolSprite;
         iconImage.sprite = isUnlocked ? completeIcon : lockIcon;
+        openSymbol.SetActive(isUnlocked);
+        closeSymbol.SetActive(!isUnlocked);
     }
 }

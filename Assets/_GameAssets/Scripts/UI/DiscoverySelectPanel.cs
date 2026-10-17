@@ -7,12 +7,12 @@ public class DiscoverySelectPanel : MonoBehaviour
     [SerializeField] private Button mainMenuButton;
     void Start()
     {
-        mainMenuButton.onClick.AddListener(() => UIManager.Instance.Transition(() =>
+        mainMenuButton.onClick.AddListener(() => 
         {
-            gameObject.SetActive(false);
-            UIManager.Instance.GotoMenu();
+           
+            UIManager.Instance.GoToMenuFromDiscovertSelectPanel(gameObject);
             topPanel.SetActive(true);
-        }));
+        });
     }
     private void OnEnable()
     {
