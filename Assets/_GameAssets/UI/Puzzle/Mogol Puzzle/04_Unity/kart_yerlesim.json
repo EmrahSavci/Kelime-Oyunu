@@ -1,0 +1,73 @@
+{
+  "canvas_reference_resolution": [
+    941,
+    1672
+  ],
+  "background": "01_ArkaPlan/Mogol_ArkaPlan_Bos_Muhur.png",
+  "sprite_size_px": [
+    180,
+    148
+  ],
+  "cards_reading_order": "left to right, first top row then bottom row",
+  "positions_image_coordinates_top_left_origin": [
+    {
+      "x": 275,
+      "y": 711
+    },
+    {
+      "x": 470,
+      "y": 711
+    },
+    {
+      "x": 665,
+      "y": 711
+    },
+    {
+      "x": 275,
+      "y": 870
+    },
+    {
+      "x": 470,
+      "y": 870
+    },
+    {
+      "x": 665,
+      "y": 870
+    }
+  ],
+  "positions_unity_anchored_to_canvas_center": [
+    {
+      "x": -195.5,
+      "y": 125.0
+    },
+    {
+      "x": -0.5,
+      "y": 125.0
+    },
+    {
+      "x": 194.5,
+      "y": 125.0
+    },
+    {
+      "x": -195.5,
+      "y": -34.0
+    },
+    {
+      "x": -0.5,
+      "y": -34.0
+    },
+    {
+      "x": 194.5,
+      "y": -34.0
+    }
+  ],
+  "pair_ids": [
+    "At",
+    "Otag",
+    "Damga",
+    "Otag",
+    "At",
+    "Damga"
+  ],
+  "notes": "Same visual for every closed tile. Shuffled pairing is handled by the C# script."
+}

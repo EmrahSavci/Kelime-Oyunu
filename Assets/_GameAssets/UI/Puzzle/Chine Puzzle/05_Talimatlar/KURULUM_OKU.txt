@@ -1,0 +1,40 @@
+WEP – ÇİN / EJDERHANIN MÜHRÜ
+UNITY 2D PROTOTİP ASSET PAKETİ
+
+ÖNEMLİ: Bu dosyalar, kullanıcının onayladığı son sandıksız ekranın gerçek
+PNG kesitlerinden hazırlanmıştır. Dikey referans çözünürlüğü: 941 x 1672.
+
+KLASÖRLER
+01_ArkaPlan:
+ - Referans_Tam_Ekran.png: Onaylanan görselin tamamı.
+ - Cin_ArkaPlan_Paneller_Bos.png: Ejderha kabartması çıkarılmış, üç boş yeşim yuva içeren sabit ekran.
+02_Kaydirilabilir_3_Panel:
+ - 01/02/03_Yesim_Panel: 3 ayrı taş panel, orijinal görüntüden kesilmiş PNG.
+ - *_Tam_Ekran_Hizali: Tam 941 x 1672 saydam tuvalde kendi yerine konmuş PNG.
+03_Onizlemeler:
+ - Cin_Bulmaca_Karisik.png ve Cin_Bulmaca_Tamamlanmis.png.
+ - Karsilastirma.jpg.
+04_Unity_Ornek_Kod:
+ - CinEjderhaBulmacasi.cs. Bir başlangıç prototipidir.
+05_Talimatlar:
+ - panel_konumlari.json (pikseller ve Unity UI anchoredPosition).
+
+KURULUM
+1. Canvas Scaler: Scale With Screen Size, referans 941x1672 (ya da ayni en/boy oranında).
+2. Arka plan Image / RawImage: Cin_ArkaPlan_Paneller_Bos.png, tam ekran.
+3. Üstüne 3 RawImage yerleştir. Her birine bir Yesim_Panel dosyasını Texture olarak ver.
+4. Her RawImage'ın RectTransform konum/boyutunu panel_konumlari.json içindeki değerlerden ayarla.
+   RawImage'ın Texture Wrap Mode'unu Repeat; Texture Type'ı Default olarak ayarla.
+5. Altı şeffaf Button, görünür okların üzerine gelsin; butonlara Sola(i) veya Saga(i) bağla.
+6. Sifirla() reset tuşuna bağlanabilir; doğru hizalama 0,0,0 durumudur.
+7. Başarı tetiklenince mevcut hazine ekranını veya kapı açılma animasyonunu bağla.
+
+DİKKAT
+- Kaydırma için UV tekrarı kullanılmıştır; taş deseni yatay eksende kendiliğinden
+  döngüsel (seamless) tasarlanmadığı için kayarken ve karışıkken ek yerleri görülebilir.
+- Bu prototipte satırlar birbiriyle *sadece* (0,0,0) aşamasında özgün resim olarak birleşir.
+  Son sürümde aynı kompozisyonun yatay döngüye uygun yeni şerit assetleri gerekir.
+- Arka planın boş yuvaları özgün görselde bulunmadığı için grafiksel olarak oluşturulmuştur;
+  küçük ışık/gölge farkları olabilir.
+- Orijinal görseldeki yazılar ve oklar arka plana gömülüdür. Son sürümde gerçek UI öğeleri ayrı tasarlanmalıdır.
+- Yeni para birimi, idle ve medeniyet kurma içermez; yalnızca Çin final mini bulmacasıdır.

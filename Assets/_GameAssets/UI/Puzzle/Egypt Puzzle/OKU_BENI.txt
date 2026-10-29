@@ -1,0 +1,43 @@
+WEP — MISIR / PIRAMIDIN SIRRI
+UNITY 2D KATMAN DOSYALARI — ILK PROTOTIP PAKETI
+
+Kaynak: Onaylanan son Mısır kapısı görselinden birebir kesilen aynı merkezli halka katmanları.
+NOT: Bu paket calisan bir Unity projesi degildir. Ekran ve PNG sprite kaynaklari ile 2D deneme icindir.
+
+DOSYALAR
+00_sabit_arka_plan.png   941 x 1672  (kapı, heykeller, başlık, butonlar; halka boşluğu)
+01_dis_halka.png         512 x 512  (dönen dış halka; seffaf zemin)
+02_ic_halka.png          512 x 512  (dönen iç halka; seffaf zemin)
+03_merkez_sabit.png      512 x 512  (sabit skarabe merkezi; seffaf zemin)
+ONIZLE_tamamlanmis.png  onaylanan duruma yakın birleşik ekran
+ONIZLE_karisik.png      mekanizma döndürülmüş örnek ekran
+KATMANLAR_ONIZLE.jpg   parça dökümü
+
+YERLESTIRME
+- Referans ekran boyutu: 941 x 1672 piksel.
+- Tüm sprite'lar 512x512 ortak koordinatta.
+- Unity'de her biri Image (UI) veya SpriteRenderer olabilir.
+- Her biri için pivot: (0.5, 0.5).
+- Arka plan referans ekran içinde full stretch.
+- 3 parça ayni noktaya yerleştirilir: ekranın SOL ÜST köşesinden X=465 Y=770.
+- Unity UI center-anchored Canvas, reference resolution 941x1672: X=-5.5, Y=+66.0 (Y yukarı pozitif).
+- Katman sirasi (arkadan öne): ARKA PLAN > DIS HALKA > IC HALKA > MERKEZ.
+- Sprite ölcegi: referans ekranda 512x512 px; Canvas Scaler: Scale With Screen Size.
+- Dönüş: 01_dis_halka ve 02_ic_halka nesnelerinin Z rotasyonu degistirilir.
+- Parcalar aynı matematiksel merkeze sahip, farkli eksenler etrafinda donmez.
+- Oneri: halka başına 8–12 adim (30 veya 45 derece). Dogru acida parlayan efekt + kapi acilma animasyonu.
+- Yerleştirme sonrası +0° halinde 'ONIZLE_tamamlanmis.png' ile karşılaştırın.
+
+SINIRLAR / URETIM NOTU
+- Bu katmanlar konsept görselinden programatik ayristirilmistir; orijinal çizim kalitesini korur ama görsel düzeltme/kenar temizliği ihtiyaci olabilir.
+- Halka çizgilerinin her açıda perspektif kusursuzlugu garanti edilmez. Ozellikle döndürme sırasında kenarları Unity'de test edin.
+- Sabit arka planda halka arkasındaki taş yüzeyi teknik deneme icin yeniden doldurulmuştur. Son oyun icin profesyonel rötuş önerilir.
+- Referans ekran tasarımı icindeki yazılı butonlar arka plan görseline gömülüdür; bunlar gerçek Unity UI butonları olarak ayrıca yapılmalıdır.
+- Dis ve ic halkalar doner, skarabe merkez SABITTIR. Uc farkli PNG bulunmasi uc hareketli halka anlamina gelmez.
+- Sprite'larda alpha transparan zemin var; 'Alpha Is Transparency' aktif edilebilir.
+
+UNITY_HalkaPrototip.cs
+- 2 dönen halkayı 45 derecelik adimlarla cevirmek icin örnek Unity C# davranisi.
+- OnClick baglantilari: DisHalkayiCevir(), IcHalkayiCevir(), Sifirla().
+- "kapiAcildi" UnityEvent ile ozel kapi animasyonu ve mevcut hazine odulunu baglayin.
+- Script sadece demo mantigidir; Unity icinde test edilmesi gerekir.

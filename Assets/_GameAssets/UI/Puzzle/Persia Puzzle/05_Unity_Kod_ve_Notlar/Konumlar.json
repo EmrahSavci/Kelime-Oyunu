@@ -1,0 +1,47 @@
+{
+  "referenceResolution": [
+    941,
+    1672
+  ],
+  "initialState": [
+    2,
+    3,
+    6,
+    1,
+    5,
+    4,
+    7,
+    0,
+    8
+  ],
+  "solvedState": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    0
+  ],
+  "boardSourceOriginTopLeft": [
+    303,
+    608
+  ],
+  "tileDisplaySize": [
+    113,
+    113
+  ],
+  "step": 115,
+  "tileOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

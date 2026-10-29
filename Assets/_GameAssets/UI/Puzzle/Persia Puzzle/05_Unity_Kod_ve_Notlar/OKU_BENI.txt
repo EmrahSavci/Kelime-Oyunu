@@ -1,0 +1,36 @@
+WEP - PERSEPOLIS'IN SIRRI / YAZILIMCI GERIBILDIRIMINE GORE DUZELTILMIS KAYDIRMA BULMACASI
+
+OYUN MANTIGI
+- Alan 3x3, tam 8 hareketli tas (Parca_01..Parca_08), 1 BOS alan.
+- Herhangi bir tas bos alana suruklenemez: sadece yanyana (alt, ust, sag, sol) tas bos alana kayabilir.
+- Diyagonal / uzaktan tasima / serbest takas YOK.
+- Baslangic onizlemesi 9 yasal hamleyle karistirilmis ve cozulebilirdir.
+- Dogru hedef [1,2,3; 4,5,6; 7,8,bos].
+- Dogru siraya ulasilinca son eksik Parca_09 otomatik gosterilir; kapi acilis animasyonu baglanir.
+- Onceki 9 kutulu arka plan degistirildi: altta SADECE TEK bir tas zemin bulunur.
+- Butun taslar ayni tek kabartmadan bolunmustur, alternatif farkli cizimleri karistirmayin.
+
+KLASORLER
+01_ArkaPlan / Pers_Tek_Parca_Tas_Zemin_941x1672.png
+02_8_Hareketli_Tas / Parca_01.png ... Parca_08.png (360x360, seffaf arka plan)
+03_Final_Dokuzuncu_Tas / Parca_09_Sadece_Kazaninca_Gorunur.png
+04_Onizlemeler / 01 baslangic, 02 hedefte bosluk, 03 tamamlanmis kabartma, 04 galeri
+05_Unity_Kod_ve_Notlar / PersSlidingPuzzle.cs, BU DOSYA
+
+UNITY UI KURULUMU (onerilen)
+1. Canvas Scaler -> Scale With Screen Size, Reference Resolution = 941 x 1672.
+2. Arka plan PNG'yi full screen bir Image olarak koy.
+3. Board adinda yeni bos bir RectTransform ac; anchored position referans gorunume gore (x ~ +4, y ~ +56), pivot ortada.
+4. Board icine Parca_01..08 png Sprite Image'lerini koy; her biri RectTransform 113x113, pivot=(0.5,0.5), anchors center.
+5. Parcalara Button ekle (buton grafik Image olabilir), OnClick'te PersSlidingPuzzle.OnPieceClicked(ID) ver.
+6. PersSlidingPuzzle.cs scriptini Board'a koy, Pieces dizisine 1..8 ID sirasinda drag-drop yap.
+7. Dokuzuncu parcayi ayni Board altina koy, scriptin ninthRevealPiece alanina bagla.
+8. OnPuzzleSolved UnityEvent -> mevcut hazine/kapinin acilma animasyonu baglansin.
+9. Backdrop puzzle koordinatlari yaklasik x303..646, y608..951 (PNG uzerinde, sol ust orijin).
+10. Yan yana kayan tas disinda hicbir tasi hareket ettirme.
+
+NOTLAR
+- Bu paket Unity icinde test edilmedi; C# ornek uygulama ve ekran goruntuleri prototip amaclidir.
+- Arka plandaki tek tas zemin teknik duzeltmedir. Nihai pixel-art / golge ve isik uyumu gerekirse tasarimci tarafindan roetuslanmalidir.
+- Kolaylik icin Reset butonu mevcut duruma degil, 9 hamleli baslangica doner.
+- Bos alan kalacak sekilde sekiz tas cozulur, 9. tas basari animasyonunda otomatik gelerek tam kabartmayi gosterir.
