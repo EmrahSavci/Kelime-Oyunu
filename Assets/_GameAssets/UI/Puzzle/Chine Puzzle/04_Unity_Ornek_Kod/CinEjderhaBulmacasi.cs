@@ -1,10 +1,13 @@
+using Cysharp.Threading.Tasks;
+using System;
+using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.UI;
 
 // WEP Çin - Ejderhanın Mührü: 3 yatay yeşim paneli
 // Place 3 RawImage objects on top of the static scene background.
 // RawImage uses wrapping UVs to shift each horizontal strip in 5 steps.
-public class CinEjderhaBulmacasi : MonoBehaviour
+public class CinEjderhaBulmacasi : PuzzleBase
 {
     [SerializeField] private RawImage[] paneller = new RawImage[3];
     [SerializeField] private int[] baslangic = { 1, 3, 2 };
@@ -13,10 +16,21 @@ public class CinEjderhaBulmacasi : MonoBehaviour
     private readonly int[] adimlar = new int[3];
     private bool tamamlandi;
 
+    public Action OnComplete;
+    private void OnEnable()
+    {
+        OnComplete += Discovery.Instance.OpenChestAnimation;
+    }
+    private void OnDisable()
+    {
+        OnComplete -= Discovery.Instance.OpenChestAnimation;
+    }
     private void Start()
     {
-        Sifirla();
+        PuzzleManager.Instance.ResetPuzzle(Sifirla);
+        PuzzleManager.Instance.PuzzleComplete(PuzzleComplete);
     }
+   
 
     // Call from 6 invisible Unity UI Buttons covering the arrows in the background.
     // Each button invokes Sola(0), Saga(0), Sola(1), etc.
@@ -28,11 +42,12 @@ public class CinEjderhaBulmacasi : MonoBehaviour
         if (tamamlandi || i < 0 || i >= 3) return;
         adimlar[i] = (adimlar[i] + yon + AdimSayisi) % AdimSayisi;
         GorseliGuncelle(i);
+        civilizationPuzzleAudioSource.clip = clickSound;
+        civilizationPuzzleAudioSource.Play();
         if (adimlar[0] == 0 && adimlar[1] == 0 && adimlar[2] == 0)
         {
-            tamamlandi = true;
-            if (basariEkrani != null) basariEkrani.SetActive(true);
-            // Hook the existing third-treasure award / final-door animation here.
+
+            PuzzleComplete();
         }
     }
 
@@ -55,5 +70,14 @@ public class CinEjderhaBulmacasi : MonoBehaviour
             adimlar[i] = ((baslangic[i] % AdimSayisi) + AdimSayisi) % AdimSayisi;
             GorseliGuncelle(i);
         }
+    }
+    public async void PuzzleComplete()
+    {
+        tamamlandi = true;
+        gameObject.SetActive(false);
+        civilizationPuzzleAudioSource.clip = completeSound;
+        civilizationPuzzleAudioSource.Play();
+        await UniTask.Delay(2000);
+        OnComplete?.Invoke();
     }
 }

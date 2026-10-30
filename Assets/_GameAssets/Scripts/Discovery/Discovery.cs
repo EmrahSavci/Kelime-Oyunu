@@ -28,6 +28,7 @@ public class Discovery : MonoBehaviour
     [SerializeField] private TextMeshProUGUI buildOpenSymbolCountText;
     [SerializeField] private int buildOpenSymbolCount = 0;
     [SerializeField] private OpenChest openChest;
+    [SerializeField] private PuzzleManager puzzleManager;
 
     public TopPanel topPanel;
     void Awake()
@@ -117,14 +118,22 @@ public class Discovery : MonoBehaviour
         float targetScale=currentCivilizationDiscoveri.GetCharacterScale();
 
         LeanTween.scale(character, Vector3.one * targetScale, characterMoveDuration);
-        await UniTask.Delay((int)(characterMoveDuration * 1000)+1000); // Karakterin hareket süresi kadar bekle
-        OpenChestAnimation();
+        await UniTask.Delay((int)(characterMoveDuration * 1000)+1000);// Karakterin hareket süresi kadar bekle
         SymbolManager.Instance.SpendSymbol(buildOpenSymbolCount);
+        if (currentDiscoveryIndex <currentCivilizationDiscoveri.civilizationBuilds.Length-1)
+            OpenChestAnimation();
+        else
+        {
+            puzzleManager.gameObject.SetActive(true);
+            puzzleManager.GetPuzzleInfo(currentCivilizationDiscoveri.CivilizationType);
+        }
+            
+        
     }
-    void OpenChestAnimation()
+   public void OpenChestAnimation()
     {
         // Sandık açma animasyonunu başlat
-       
+        puzzleManager.gameObject.SetActive(false);
         if (openChest != null)
         {
             openChest.gameObject.SetActive(true);

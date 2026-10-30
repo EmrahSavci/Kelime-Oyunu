@@ -9335,6 +9335,7 @@ GameObject:
   - component: {fileID: 189856391}
   - component: {fileID: 189856390}
   - component: {fileID: 189856389}
+  - component: {fileID: 189856393}
   m_Layer: 5
   m_Name: Turk
   m_TagString: Untagged
@@ -9374,6 +9375,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ce6b67774b55304992e0a8c9b901f26, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurkPuzzle
+  CivilizationType: 3
+  civilizationPuzzleTitle: "Yaz\u0131t\u0131n S\u0131rr\u0131"
+  civilizationPuzzleDescription: "Ta\u015F par\xE7alar\u0131n\u0131 \xE7evir, damgay\u0131
+    tamamla"
+  civilizationPuzzleAudioSource: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: a27e0306dbe02984e98707fe1b3eeb2a, type: 3}
+  completeSound: {fileID: 8300000, guid: f4c6dc646966de247828c3292a8ec60e, type: 3}
   puzzleTiles:
   - {fileID: 568263515}
   - {fileID: 1885734224}
@@ -9432,6 +9440,103 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 189856387}
   m_CullTransparentMesh: 1
+--- !u!82 &189856393
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189856387}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &190297433
 GameObject:
   m_ObjectHideFlags: 0
@@ -10367,6 +10472,7 @@ GameObject:
   - component: {fileID: 214827407}
   - component: {fileID: 214827406}
   - component: {fileID: 214827405}
+  - component: {fileID: 214827409}
   m_Layer: 5
   m_Name: Chine
   m_TagString: Untagged
@@ -10407,6 +10513,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df4abf128e5c27b41922e861ec42520d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CinEjderhaBulmacasi
+  CivilizationType: 2
+  civilizationPuzzleTitle: "Ejderhan\u0131n M\xFChr\xFC"
+  civilizationPuzzleDescription: "Panelleri kayd\u0131r, ejderha sembol\xFCn\xFC
+    tamamla"
+  civilizationPuzzleAudioSource: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: a5fd98eb01341064186b62bd56e990bc, type: 3}
+  completeSound: {fileID: 8300000, guid: f4c6dc646966de247828c3292a8ec60e, type: 3}
   paneller:
   - {fileID: 2092797574}
   - {fileID: 1107412573}
@@ -10465,6 +10578,103 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 214827403}
   m_CullTransparentMesh: 1
+--- !u!82 &214827409
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 214827403}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &218913493
 GameObject:
   m_ObjectHideFlags: 0
@@ -13952,12 +14162,13 @@ MonoBehaviour:
   character: {fileID: 2102831889}
   characterStartPosition: {x: 0, y: -1286}
   characterAnimator: {fileID: 2102831891}
-  characterMoveDuration: 6
+  characterMoveDuration: 4
   totalSymbolCount: 0
   totalSymbolCountText: {fileID: 703555574}
   buildOpenSymbolCountText: {fileID: 546678856}
   buildOpenSymbolCount: 0
   openChest: {fileID: 1309993239}
+  puzzleManager: {fileID: 1173760955}
   topPanel: {fileID: 879250916}
 --- !u!28 &278331848
 Texture2D:
@@ -29951,7 +30162,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.10300001}
   m_AnchorMax: {x: 1, y: 0.6415666}
-  m_AnchoredPosition: {x: 0, y: -23.999863}
+  m_AnchoredPosition: {x: 0, y: -23.999832}
   m_SizeDelta: {x: 0.7999878, y: 0.40000153}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &546281387
@@ -34857,10 +35068,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1528292083}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 73.36}
-  m_SizeDelta: {x: 570, y: 570}
+  m_AnchorMin: {x: 0.23440744, y: 0.38831243}
+  m_AnchorMax: {x: 0.7638519, y: 0.6875834}
+  m_AnchoredPosition: {x: 1, y: 0.85998535}
+  m_SizeDelta: {x: -2, y: -5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &651625735
 MonoBehaviour:
@@ -52851,7 +53062,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.34115806, y: 0.026100684}
   m_AnchorMax: {x: 0.9008572, y: 0.18352279}
-  m_AnchoredPosition: {x: 2.3099976, y: 45.27008}
+  m_AnchoredPosition: {x: 2.3099976, y: 45.27009}
   m_SizeDelta: {x: -6.18, y: 4.04}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1020548862
@@ -54915,6 +55126,7 @@ GameObject:
   - component: {fileID: 1045753410}
   - component: {fileID: 1045753409}
   - component: {fileID: 1045753412}
+  - component: {fileID: 1045753413}
   m_Layer: 5
   m_Name: Persia
   m_TagString: Untagged
@@ -55006,6 +55218,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7295fba2c0729141b6c5e6a2083a852, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PersSlidingPuzzle
+  CivilizationType: 1
+  civilizationPuzzleTitle: "Persepolis'in S\u0131rr\u0131"
+  civilizationPuzzleDescription: "Ta\u015F par\xE7alar\u0131n\u0131 do\u011Fru s\u0131ra
+    ile s\u0131rala"
+  civilizationPuzzleAudioSource: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: a5fd98eb01341064186b62bd56e990bc, type: 3}
+  completeSound: {fileID: 8300000, guid: f4c6dc646966de247828c3292a8ec60e, type: 3}
   pieces:
   - {fileID: 1549484990}
   - {fileID: 1594342186}
@@ -55018,9 +55237,103 @@ MonoBehaviour:
   ninthRevealPiece: {fileID: 1984399299}
   cellStep: 125
   moveDuration: 0.17
-  onPuzzleSolved:
-    m_PersistentCalls:
-      m_Calls: []
+--- !u!82 &1045753413
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1045753407}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1047125132
 GameObject:
   m_ObjectHideFlags: 0
@@ -58326,10 +58639,10 @@ RectTransform:
   - {fileID: 1704852138}
   m_Father: {fileID: 1528292083}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 73.36}
-  m_SizeDelta: {x: 570, y: 570}
+  m_AnchorMin: {x: 0.23440744, y: 0.38831243}
+  m_AnchorMax: {x: 0.7638519, y: 0.6875834}
+  m_AnchoredPosition: {x: 1, y: 0.35998535}
+  m_SizeDelta: {x: -2, y: -4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1110165920
 MonoBehaviour:
@@ -60923,7 +61236,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1147878405}
-  m_LocalRotation: {x: 0, y: 0, z: -0.38485923, w: 0.9229753}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -60938,11 +61251,11 @@ RectTransform:
   - {fileID: 1626486372}
   - {fileID: 1762609034}
   m_Father: {fileID: 1528292083}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -45.27}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 73.36}
-  m_SizeDelta: {x: 570, y: 570}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.23440744, y: 0.38831243}
+  m_AnchorMax: {x: 0.7638519, y: 0.6875834}
+  m_AnchoredPosition: {x: 1, y: -0.14001465}
+  m_SizeDelta: {x: -2, y: -3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1147878407
 MonoBehaviour:
@@ -62110,7 +62423,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1173760953
 RectTransform:
   m_ObjectHideFlags: 0
@@ -62156,6 +62469,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3074af5e8c890a6479e08fb618629f4e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleManager
+  civilizationPuzzles:
+  - {fileID: 1528292087}
+  - {fileID: 1045753412}
+  - {fileID: 214827405}
+  - {fileID: 189856389}
+  - {fileID: 1842496051}
+  civilizationPuzzleTitle: {fileID: 1982980427}
+  civilizationPuzzleDesc: {fileID: 319984816}
+  resetButton: {fileID: 1092368291}
+  puzzleCompleteButton: {fileID: 1656092069}
 --- !u!1 &1174380315
 GameObject:
   m_ObjectHideFlags: 0
@@ -78181,7 +78504,7 @@ MonoBehaviour:
     buildIndex: 0
     LockIcon: {fileID: 1934922872}
     CompleteIcon: {fileID: 866826585}
-    OpenSymbolCount: 3
+    OpenSymbolCount: 1
     characterMovePos: {fileID: 1558563868}
     characterSize: 0.7
     buildRewards:
@@ -78199,7 +78522,7 @@ MonoBehaviour:
     buildIndex: 1
     LockIcon: {fileID: 1305763456}
     CompleteIcon: {fileID: 1039787829}
-    OpenSymbolCount: 3
+    OpenSymbolCount: 1
     characterMovePos: {fileID: 807100111}
     characterSize: 0.55
     buildRewards:
@@ -78217,7 +78540,7 @@ MonoBehaviour:
     buildIndex: 2
     LockIcon: {fileID: 2045677608}
     CompleteIcon: {fileID: 1141871503}
-    OpenSymbolCount: 4
+    OpenSymbolCount: 1
     characterMovePos: {fileID: 2080549695}
     characterSize: 0.3
     buildRewards:
@@ -80775,6 +81098,7 @@ GameObject:
   - component: {fileID: 1528292085}
   - component: {fileID: 1528292084}
   - component: {fileID: 1528292087}
+  - component: {fileID: 1528292088}
   m_Layer: 5
   m_Name: Egypt
   m_TagString: Untagged
@@ -80838,7 +81162,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 3c1bd092d6d5a4e42b56fd4b13cd7ff9, type: 3}
+  m_Sprite: {fileID: 5504074006645011439, guid: e965027d5d15f294ea2260e24ebad52c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -80868,14 +81192,114 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e0b82af591373f543b4807399ce259ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Unity_HalkaPrototip
+  CivilizationType: 0
+  civilizationPuzzleTitle: "Piramidin s\u0131rr\u0131"
+  civilizationPuzzleDescription: "Par\xE7alar\u0131 \xE7evirerek sembolu tamamla"
+  civilizationPuzzleAudioSource: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: a27e0306dbe02984e98707fe1b3eeb2a, type: 3}
+  completeSound: {fileID: 8300000, guid: f4c6dc646966de247828c3292a8ec60e, type: 3}
   disHalka: {fileID: 1110165919}
   icHalka: {fileID: 1147878406}
   adimSayisi: 8
   baslangicDis: 2
   baslangicIc: 7
-  kapiAcildi:
-    m_PersistentCalls:
-      m_Calls: []
+--- !u!82 &1528292088
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1528292082}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1535518841
 GameObject:
   m_ObjectHideFlags: 0
@@ -89161,7 +89585,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -124.53, y: -728.03}
-  m_SizeDelta: {x: 249.06, y: 75.05}
+  m_SizeDelta: {x: 249.06, y: 196.8}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &1656092068
 Animator:
@@ -89249,7 +89673,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -22662961, guid: 8561702b7a5a26345bf6c4bf9522780c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5b1e1ff70b217004ebb10de3e16a9d9b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -92881,8 +93305,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 22.82, y: 0}
-  m_SizeDelta: {x: -122.87, y: -21.3}
+  m_AnchoredPosition: {x: 28.29, y: -0.6399994}
+  m_SizeDelta: {x: -108.06, y: -134.65}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1709441122
 MonoBehaviour:
@@ -92904,7 +93328,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: ipucu
+  m_text: Atla
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0a80f6a51c3f99947a327f4cf995f434, type: 2}
   m_sharedMaterial: {fileID: 2573327733270570333, guid: 0a80f6a51c3f99947a327f4cf995f434, type: 2}
@@ -99847,13 +100271,14 @@ GameObject:
   - component: {fileID: 1842496053}
   - component: {fileID: 1842496052}
   - component: {fileID: 1842496051}
+  - component: {fileID: 1842496055}
   m_Layer: 5
   m_Name: Mogol
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1842496050
 RectTransform:
   m_ObjectHideFlags: 0
@@ -99870,7 +100295,7 @@ RectTransform:
   m_Father: {fileID: 1173760953}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -99886,6 +100311,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2be3de852aab80145a08ad54d0a5fcfa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MongolSealMatchPuzzle
+  CivilizationType: 4
+  civilizationPuzzleTitle: "Han'\u0131n Gizli Sand\u0131\u011F\u0131"
+  civilizationPuzzleDescription: "E\u015Fle\u015Fen m\xFCh\xFCrleri bul ve sand\u0131\u011F\u0131
+    a\xE7"
+  civilizationPuzzleAudioSource: {fileID: 0}
+  clickSound: {fileID: 8300000, guid: 3759cb18f3a10a448addd74fa4595934, type: 3}
+  completeSound: {fileID: 8300000, guid: f4c6dc646966de247828c3292a8ec60e, type: 3}
   tileButtons:
   - {fileID: 4841789}
   - {fileID: 175740037}
@@ -99907,9 +100339,7 @@ MonoBehaviour:
   mismatchDelaySeconds: 0.85
   chestAnimator: {fileID: 0}
   chestOpenTrigger: Open
-  onAllPairsMatched:
-    m_PersistentCalls:
-      m_Calls: []
+  wrongMatchSound: {fileID: 8300000, guid: 4f68dda40ea1952428aca9db09dc0af8, type: 3}
 --- !u!114 &1842496052
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99962,6 +100392,103 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1842496049}
   m_CullTransparentMesh: 1
+--- !u!82 &1842496055
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842496049}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1843212830
 GameObject:
   m_ObjectHideFlags: 0
@@ -112525,8 +113052,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b3e3a93e60a76c4ebf83206a29f5bc2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HintManager
-  revealLetterCost: 50
-  showAnswerCost: 200
+  revealLetterCost: 1
+  showAnswerCost: 1
   revealLetterCostText: {fileID: 293722713}
   showAnswerCostText: {fileID: 1975974719}
   gameManager: {fileID: 183999088}
@@ -114087,8 +114614,8 @@ RectTransform:
   - {fileID: 276082969}
   - {fileID: 879250913}
   - {fileID: 491717034}
-  - {fileID: 369936218}
   - {fileID: 1173760953}
+  - {fileID: 369936218}
   - {fileID: 302181273}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

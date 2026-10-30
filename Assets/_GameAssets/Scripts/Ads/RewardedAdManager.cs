@@ -1,6 +1,7 @@
 using UnityEngine;
 using GoogleMobileAds.Api;
 using GoogleMobileAds.Common;
+using System;
 
 public class RewardedAdManager : MonoBehaviour
 {
@@ -191,7 +192,23 @@ public class RewardedAdManager : MonoBehaviour
             }
         );
     }
+    public void ShowPuzzleAds(Action action)
+    {
+        rewardedAd.Show(
+            reward =>
+            {
+                action?.Invoke();
+                rewardEarned = true;
 
+                Debug.Log(
+                    "User earned rewarded ad."
+                );
+
+
+                TryGiveReward();
+            }
+        );
+    }
 
     // ========================================
     // EVENTS

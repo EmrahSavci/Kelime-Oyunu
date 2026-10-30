@@ -1,4 +1,7 @@
+using Cysharp.Threading.Tasks;
+using System;
 using System.Collections;
+using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
@@ -8,14 +11,14 @@ using UnityEngine.UI;
 /// Tile IDs: 1..8. Empty cell ID: 0. The ninth tile is REVEALED after solving.
 /// No DOTween or other plugin is required.
 /// </summary>
-public class PersSlidingPuzzle : MonoBehaviour
+public class PersSlidingPuzzle : PuzzleBase
 {
     [Header("UI - all tile RectTransforms are children of same board RectTransform")]
     [SerializeField] private RectTransform[] pieces = new RectTransform[8]; // 1 to 8
     [SerializeField] private RectTransform ninthRevealPiece; // optional: final decorative 9th piece
     [SerializeField] private float cellStep = 115f; // for 941x1672 reference canvas
     [SerializeField] private float moveDuration = 0.17f;
-    [SerializeField] private UnityEvent onPuzzleSolved;
+    [SerializeField] private Action onPuzzleSolved;
 
     // This initial state is guaranteed solvable; 9 legal moves from the solved state.
     private static readonly int[] initial = { 2, 3, 6, 1, 5, 4, 7, 0, 8 };
@@ -24,7 +27,19 @@ public class PersSlidingPuzzle : MonoBehaviour
     private bool isAnimating;
     private bool completed;
 
-    private void Start() => ResetPuzzle();
+    private void OnEnable()
+    {
+        onPuzzleSolved += Discovery.Instance.OpenChestAnimation;
+    }
+    private void OnDisable()
+    {
+        onPuzzleSolved -= Discovery.Instance.OpenChestAnimation;
+    }
+    private void Start()
+    {
+        PuzzleManager.Instance.ResetPuzzle(ResetPuzzle);
+        PuzzleManager.Instance.PuzzleComplete(PuzzleComplete);
+    }
 
     public void ResetPuzzle()
     {
@@ -48,6 +63,8 @@ public class PersSlidingPuzzle : MonoBehaviour
         int fromCell = System.Array.IndexOf(cells, id);
         if (fromCell < 0 || !IsAdjacent(fromCell, emptyCell)) return;
         StartCoroutine(SlideToEmpty(id, fromCell, emptyCell));
+        civilizationPuzzleAudioSource.clip = clickSound;
+        civilizationPuzzleAudioSource.Play();
     }
 
     private IEnumerator SlideToEmpty(int id, int fromCell, int toCell)
@@ -74,13 +91,8 @@ public class PersSlidingPuzzle : MonoBehaviour
 
         if (IsSolved())
         {
-            completed = true;
-            if (ninthRevealPiece != null)
-            {
-                ninthRevealPiece.anchoredPosition = SlotPosition(8);
-                ninthRevealPiece.gameObject.SetActive(true);
-            }
-            onPuzzleSolved?.Invoke(); // wire door-opening animation here
+             // wire door-opening animation here
+             PuzzleComplete();
         }
     }
 
@@ -100,5 +112,19 @@ public class PersSlidingPuzzle : MonoBehaviour
     {
         for (int i = 0; i < 8; i++) if (cells[i] != i + 1) return false;
         return cells[8] == 0;
+    }
+    async void PuzzleComplete()
+    {
+        completed = true;
+        if (ninthRevealPiece != null)
+        {
+            ninthRevealPiece.anchoredPosition = SlotPosition(8);
+            ninthRevealPiece.gameObject.SetActive(true);
+        }
+        civilizationPuzzleAudioSource.clip = completeSound;
+        civilizationPuzzleAudioSource.Play();
+        await UniTask.Delay(2000);
+        gameObject.SetActive(false);
+        onPuzzleSolved?.Invoke();
     }
 }

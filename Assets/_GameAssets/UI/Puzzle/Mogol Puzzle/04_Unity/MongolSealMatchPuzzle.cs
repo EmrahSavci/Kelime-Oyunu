@@ -1,5 +1,8 @@
+using Cysharp.Threading.Tasks;
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
@@ -8,7 +11,7 @@ using UnityEngine.UI;
 /// WEP - Han'in Gizli Sandigi. Six buttons, three matching pairs.
 /// No physics or 3D objects required. Attach to a GameObject in a Canvas.
 /// </summary>
-public class MongolSealMatchPuzzle : MonoBehaviour
+public class MongolSealMatchPuzzle : PuzzleBase
 {
     [Header("Six tile buttons, left-to-right, top row first")]
     [SerializeField] private Button[] tileButtons = new Button[6];
@@ -24,7 +27,8 @@ public class MongolSealMatchPuzzle : MonoBehaviour
     [SerializeField, Min(0.1f)] private float mismatchDelaySeconds = 0.85f;
     [SerializeField] private Animator chestAnimator;
     [SerializeField] private string chestOpenTrigger = "Open";
-    [SerializeField] private UnityEvent onAllPairsMatched;
+    [SerializeField] private AudioClip wrongMatchSound;
+    
 
     // Values 0: horse, 1: yurt, 2: tamga; always two of each.
     private readonly int[] symbols = { 0, 0, 1, 1, 2, 2 };
@@ -33,6 +37,7 @@ public class MongolSealMatchPuzzle : MonoBehaviour
     private int second = -1;
     private bool busy;
     private bool complete;
+
 
     private void Awake()
     {
@@ -48,8 +53,22 @@ public class MongolSealMatchPuzzle : MonoBehaviour
             tileButtons[index].onClick.AddListener(() => SelectTile(captured));
         }
     }
+    public Action OnComplete;
+    private void OnEnable()
+    {
+        OnComplete += Discovery.Instance.OpenChestAnimation;
+    }
+    private void OnDisable()
+    {
+        OnComplete -= Discovery.Instance.OpenChestAnimation;
+    }
+    private void Start()
+    {
+        PuzzleManager.Instance.ResetPuzzle(ResetGame);
+        PuzzleManager.Instance.PuzzleComplete(PuzzleComplete);
+    }
 
-    private void Start() => ResetGame();
+   
 
     public void ResetGame()
     {
@@ -61,7 +80,7 @@ public class MongolSealMatchPuzzle : MonoBehaviour
         // Fisher-Yates shuffle: three guaranteed matching pairs each round.
         for (int i = symbols.Length - 1; i > 0; i--)
         {
-            int j = Random.Range(0, i + 1);
+            int j =UnityEngine.Random.Range(0, i + 1);
             (symbols[i], symbols[j]) = (symbols[j], symbols[i]);
         }
         for (int i = 0; i < 6; i++)
@@ -76,6 +95,8 @@ public class MongolSealMatchPuzzle : MonoBehaviour
     {
         if (!enabled || busy || complete || matched[index] || index == first) return;
         tileImages[index].sprite = GetSymbolSprite(symbols[index]);
+        civilizationPuzzleAudioSource.clip = clickSound;
+        civilizationPuzzleAudioSource.Play();
         if (first < 0)
         {
             first = index;
@@ -93,10 +114,7 @@ public class MongolSealMatchPuzzle : MonoBehaviour
             for (int i = 0; i < 6; i++) if (matched[i]) matchedCount++;
             if (matchedCount == 6)
             {
-                complete = true;
-                if (chestAnimator != null && !string.IsNullOrEmpty(chestOpenTrigger))
-                    chestAnimator.SetTrigger(chestOpenTrigger);
-                onAllPairsMatched?.Invoke();
+                PuzzleComplete();
             }
         }
         else
@@ -113,6 +131,8 @@ public class MongolSealMatchPuzzle : MonoBehaviour
         tileImages[second].sprite = closedSeal;
         first = second = -1;
         busy = false;
+        civilizationPuzzleAudioSource.clip = wrongMatchSound;
+        civilizationPuzzleAudioSource.Play();
     }
 
     private Sprite GetSymbolSprite(int type)
@@ -123,5 +143,14 @@ public class MongolSealMatchPuzzle : MonoBehaviour
             case 1: return yurtSeal;
             default: return tamgaSeal;
         }
+    }
+    async void PuzzleComplete()
+    {
+        complete = true;
+        civilizationPuzzleAudioSource.clip = completeSound;
+        civilizationPuzzleAudioSource.Play();
+        await UniTask.Delay(2000);
+        gameObject.SetActive(false);
+        OnComplete?.Invoke();
     }
 }

@@ -2,24 +2,27 @@ using Cysharp.Threading.Tasks;
 using System;
 using UnityEngine;
 
-public class TurkPuzzle : MonoBehaviour
+public class TurkPuzzle : PuzzleBase
 {
     [SerializeField] private GameObject[] puzzleTiles;
     public bool IsClicable = true;
-    public Action OnComplete;
+   
     public int TileCount=>puzzleTiles.Length;
+    public Action OnComplete;
     private void OnEnable()
     {
-        
+        OnComplete += Discovery.Instance.OpenChestAnimation;
     }
     private void OnDisable()
     {
-        
+        OnComplete -= Discovery.Instance.OpenChestAnimation;
     }
-    void Start()
+    private void Start()
     {
-        
+        PuzzleManager.Instance.ResetPuzzle(ResetTileRotation);
+        PuzzleManager.Instance.PuzzleComplete(OnComplete);
     }
+
     public void ResetTileRotation()
     {
         for (int i = 0; i < TileCount; i++)
@@ -35,6 +38,9 @@ public class TurkPuzzle : MonoBehaviour
         float currentRotationValue=puzzleTiles[puzzleTileIndex].transform.eulerAngles.z;
         float nextRotation=currentRotationValue+90;
         LeanTween.rotateAround(puzzleTiles[puzzleTileIndex], Vector3.forward, 90, 0.5f).setOnComplete(() =>Controll() );
+
+        civilizationPuzzleAudioSource.clip = clickSound;
+        civilizationPuzzleAudioSource.Play();
     }
     async void Controll()
     { 
@@ -48,7 +54,10 @@ public class TurkPuzzle : MonoBehaviour
 
             }
         await UniTask.WaitUntil(() => completeCount >= TileCount);
+        await UniTask.Delay(1000);
         Debug.Log("Puzzle Tamamlandı");
+        civilizationPuzzleAudioSource.clip = completeSound;
+        civilizationPuzzleAudioSource.Play();
         OnComplete?.Invoke();
     }
 }
