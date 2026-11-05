@@ -12,6 +12,7 @@ using Random = UnityEngine.Random;
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
+    private readonly LevelAnalytics levelAnalytics = new LevelAnalytics(); // Başlanan levelın GA olaylarını ve tek seferlik tamamlanmasını takip eder.
     [Header("Level")]
     [SerializeField] private GameObject GameArea;
     [SerializeField] private List<LevelDataPool> levelDataPool;
@@ -24,12 +25,14 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text civilizationNameText;
     [SerializeField] private Transform questionViewParent;
     [SerializeField] private QuestionView questionView;
-    [SerializeField] private List<QuestionView> currentQuestionViewList;
+   public List<QuestionView> currentQuestionViewList;
     [SerializeField] private SecretPhraseView secretPhraseView;
     public List<SecretSlot> secretSlots;
     [SerializeField] private LevelCompletePanel levelCompletePanel;
     [SerializeField] private TMP_Text completionInfoText;
     [SerializeField] private AutoQuestionScroll autoQuestionScroll;
+
+    [SerializeField] private CivilizationCompletePanel civilizationCompletePanel;
     [Header("Effects")]
     [SerializeField] private ParticleSystem correctAnswerEffect;
 
@@ -40,6 +43,7 @@ public class GameManager : MonoBehaviour
     public string currentInput = "";
     public bool inputLocked;
 
+    public bool isNewCivilizationOpen;
     public bool isTestLevel = false;
     public int testLevelIndex = 0;
     public int interstitialAdsShowCount = 0;
@@ -61,8 +65,7 @@ public class GameManager : MonoBehaviour
    
     private void Start()
     {
-        
-        
+        LevelAnalytics.Initialize(); // Oyun açılışında platform ayarlarındaki GameAnalytics SDK oturumunu başlatır.
     }
 
     public void StartLevel(int _civilizationIndex,int _civilizationLevelIndex)
@@ -88,6 +91,7 @@ public class GameManager : MonoBehaviour
        secretSlots.Clear();
 
         secretPhraseView.CreateSecretPhrase(currentLevel.secretPhrase);
+        levelAnalytics.StartLevel(currentCivilizationType, CivilizationLevelIndex + 1, isTestLevel); // Açılan medeniyetin 1 tabanlı level numarası için GA Start olayını kaydeder.
         LoadCurrentQuestion();
         GameArea.gameObject.SetActive(true);
         autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
@@ -129,8 +133,14 @@ public class GameManager : MonoBehaviour
     }
    public void NextQuestion()
     {
+        if(!isNewCivilizationOpen)
         StartLevel(CivilizationIndex, CivilizationLevelIndex);
-       
+        else
+        {
+            isNewCivilizationOpen = false;
+            civilizationCompletePanel.gameObject.SetActive(true);
+            civilizationCompletePanel.ShowCivilizationCompletePanel(levelDataPool[CivilizationIndex - 1].civilization);
+        }
     }
     public void SelectQuestionPanel(int index)
     {
@@ -247,6 +257,8 @@ public class GameManager : MonoBehaviour
 
     private async void CorrectAnswerRoutine(QuestionData question)
     {
+        if (currentQuestionViewList[currentQuestionIndex].isCompletedQuestion)
+            return;
         inputLocked = true;
         currentInput ="";
        await currentQuestionViewList[currentQuestionIndex].PlayCorrectAnimation();
@@ -326,6 +338,7 @@ public class GameManager : MonoBehaviour
     }
     public void CompleteLevel()
     {
+        levelAnalytics.CompleteLevel(); // Medeniyet ve level indeksleri ilerletilmeden GA Complete olayını yalnızca bir kez kaydeder.
         inputLocked = true;
 
         interstitialAdsShowCount++;
@@ -445,8 +458,9 @@ public class GameManager : MonoBehaviour
                 "Yeni medeniyete geçildi: " +
                 nextCivilizationName +
                 " Level 1"
+               
             );
-
+            isNewCivilizationOpen = true;
             PlayerPrefs.SetInt("CurrentDiscoveryIndex", 0);
         }
         else
@@ -464,7 +478,7 @@ public class GameManager : MonoBehaviour
 
     public void ForceSetInput(string answer)
     {
-        if (inputLocked) return;
+        if (inputLocked || currentQuestionViewList[currentQuestionIndex].isCompletedQuestion) return;
         currentInput = NormalizeText(answer);
         currentQuestionViewList[currentQuestionIndex].FillAnswer(answer);
         SoundManager.Instance.PlayshowAnswerClick();

@@ -20,13 +20,13 @@ MonoBehaviour:
     yapt\u0131. Ticaret ve el\xE7ilik yollar\u0131n\u0131n bulu\u015Ftu\u011Fu bir
     merkezdi."
   secretPhrasePicture: {fileID: 21300000, guid: 24b1f70ecdfa52c4f859050fc8cb5af7, type: 3}
-  Hint: "Eski Mo\u011Fol ba\u015Fkenti"
+  littleDescription: 
   questions:
   - question: "G\xF6z kapa\u011F\u0131ndaki k\u0131sa k\u0131llar "
     answer: kirpik
     secretRevealIndices: 05000000
-  - question: "Ordudaki en y\xFCksek r\xFCtbelerden biri "
-    answer: "mar\u015Fal"
+  - question: "Yol ve b\xF6lgeleri g\xF6steren \xE7izim"
+    answer: Harita
     secretRevealIndices: 0100000002000000
   - question: "\xC7ok yolcu ta\u015F\u0131yan kara arac\u0131 "
     answer: "otob\xFCs"

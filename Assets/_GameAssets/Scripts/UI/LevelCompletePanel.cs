@@ -72,7 +72,8 @@ public class LevelCompletePanel : MonoBehaviour
         treasureDiscoveryButton.onClick.RemoveAllListeners();
         treasureDiscoveryButton.onClick.AddListener(() =>
         {
-           UIManager.Instance.Transition(OpenDiscoveryPanel);
+            // UIManager.Instance.Transition(OpenDiscoveryPanel);
+            OpenDiscoveryPanel();
         });
     }
     void ButtonActive()

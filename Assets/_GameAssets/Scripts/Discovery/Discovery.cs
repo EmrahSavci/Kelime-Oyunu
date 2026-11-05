@@ -84,11 +84,11 @@ public class Discovery : MonoBehaviour
     public void ShowDiscoveryInfo()
     {
         infoArea.SetActive(true);
-
+        totalSymbolCount = SymbolManager.Instance.sembol;
         buildOpenSymbolCount = currentCivilizationDiscoveri.civilizationBuilds[currentDiscoveryIndex].OpenSymbolCount;
         buildOpenSymbolCountText.text = buildOpenSymbolCount + "/" + totalSymbolCount;
 
-        discoveryButton.gameObject.SetActive(buildOpenSymbolCount<=totalSymbolCount?true:false);
+        discoveryButton.gameObject.SetActive(buildOpenSymbolCount<=totalSymbolCount && totalSymbolCount >= buildOpenSymbolCount ? true : false);
         gotoGameButton.gameObject.SetActive(buildOpenSymbolCount > totalSymbolCount ? true : false);
         
     }

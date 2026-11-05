@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 public class QuestionView : MonoBehaviour
 {
     Button questionButton;
-    bool isCompletedQuestion = false;
+   public bool isCompletedQuestion = false;
     [Header("UI")]
     [SerializeField] private TMP_Text questionNumberText;
     [SerializeField] private TMP_Text questionText;
@@ -93,7 +93,8 @@ public class QuestionView : MonoBehaviour
     }
     public void SetSlotLetter(int index, string letter)
     {
-        
+        if (isCompletedQuestion)
+            return;
 
         if (index < 0 || index >= slots.Length)
             return;
@@ -135,6 +136,8 @@ public class QuestionView : MonoBehaviour
 
     public bool AreAllSlotsFilled()
     {
+        if (isCompletedQuestion)
+            return false;
         for (int i = 0; i < slots.Length; i++)
         {
             if (!slots[i].isHaveLetter && !slots[i].isUseHint)
@@ -182,6 +185,9 @@ public class QuestionView : MonoBehaviour
     #endregion
     public void ClearSlot(int index)
     {
+        if (isCompletedQuestion)
+            return;
+
         if (index < 0 || index >= slots.Length)
             return;
 

@@ -37,8 +37,10 @@ public class PersSlidingPuzzle : PuzzleBase
     }
     private void Start()
     {
+        ResetPuzzle();
         PuzzleManager.Instance.ResetPuzzle(ResetPuzzle);
         PuzzleManager.Instance.PuzzleComplete(PuzzleComplete);
+        civilizationPuzzleAudioSource=GetComponent<AudioSource>();
     }
 
     public void ResetPuzzle()
@@ -124,7 +126,8 @@ public class PersSlidingPuzzle : PuzzleBase
         civilizationPuzzleAudioSource.clip = completeSound;
         civilizationPuzzleAudioSource.Play();
         await UniTask.Delay(2000);
-        gameObject.SetActive(false);
+       
         onPuzzleSolved?.Invoke();
+        gameObject.SetActive(false);
     }
 }

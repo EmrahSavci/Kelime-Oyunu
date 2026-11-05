@@ -1,0 +1,1352 @@
+fileFormatVersion: 2
+guid: 0b5e29db611f45647a302ece4284e4fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7560482417450426555
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_0
+  - first:
+      213: 5933036738684477317
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_1
+  - first:
+      213: -8126362950869566582
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_2
+  - first:
+      213: 8714223289501875467
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_3
+  - first:
+      213: -7536636882637210035
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_4
+  - first:
+      213: -6774571373838677124
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_5
+  - first:
+      213: 5736293399928012588
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_6
+  - first:
+      213: 5897428266268934001
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_7
+  - first:
+      213: -8875570018230892095
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_8
+  - first:
+      213: -5539761107027168519
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_9
+  - first:
+      213: -5817496601574892056
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_10
+  - first:
+      213: -3368583277457115533
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_11
+  - first:
+      213: 6174550597450911062
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_12
+  - first:
+      213: 2806425716586824889
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_13
+  - first:
+      213: -3141133071672238487
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_14
+  - first:
+      213: 7719532799889537115
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_15
+  - first:
+      213: -3283030334071695755
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_16
+  - first:
+      213: 3087111743000845511
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_17
+  - first:
+      213: 2758257757047616793
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_18
+  - first:
+      213: 1814848039127602043
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_19
+  - first:
+      213: -4828611710006133812
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_20
+  - first:
+      213: -1140396879762822936
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_21
+  - first:
+      213: -1531855566682627511
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_22
+  - first:
+      213: -9064412103184159546
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_23
+  - first:
+      213: -5269528994614812788
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_24
+  - first:
+      213: -6791137902613104929
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_25
+  - first:
+      213: -1219736944934730526
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_26
+  - first:
+      213: -6277846189606707399
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_27
+  - first:
+      213: -2589862579979508960
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_28
+  - first:
+      213: 2760196379497036648
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_29
+  - first:
+      213: 5988999448849655836
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_30
+  - first:
+      213: -5176602625093727613
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_31
+  - first:
+      213: -7725673817446344950
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_32
+  - first:
+      213: 2195326360857722490
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_33
+  - first:
+      213: -3063738991443765680
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_34
+  - first:
+      213: 311524507019629510
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_35
+  - first:
+      213: 6826035114604848273
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_36
+  - first:
+      213: 8845869163694620099
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_37
+  - first:
+      213: 7134683762222240371
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_38
+  - first:
+      213: 4718334423379580537
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_39
+  - first:
+      213: -2508943805200017480
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_40
+  - first:
+      213: 4737508834088764992
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_41
+  - first:
+      213: -6575845332052692832
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_42
+  - first:
+      213: -2964335692773031357
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_43
+  - first:
+      213: 7182004183242223118
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_44
+  - first:
+      213: 168016934245510233
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_45
+  - first:
+      213: -2937749148804823563
+    second: WEP_Pers_Sure_Bari_Bos_Seffaf_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12
+        width: 379
+        height: 1188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb028b693ba3ce860800000000000000
+      internalID: 7560482417450426555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_1
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1173
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f51a0ba71665250800000000000000
+      internalID: 5933036738684477317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_2
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1111
+        width: 62
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b368593fb593f80800000000000000
+      internalID: -8126362950869566582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_3
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1132
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0df13079e32fe870800000000000000
+      internalID: 8714223289501875467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_4
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1101
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e3d41afac786790800000000000000
+      internalID: -7536636882637210035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_5
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1092
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bc0dc8a33ebf1a0800000000000000
+      internalID: -6774571373838677124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_6
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1061
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f702e74786b9f40800000000000000
+      internalID: 5736293399928012588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_7
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 986
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fbe4323cfd7d150800000000000000
+      internalID: 5897428266268934001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_8
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 994
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c98d3cd714a3d480800000000000000
+      internalID: -8875570018230892095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_9
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 967
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2fe13cf90de13b0800000000000000
+      internalID: -5539761107027168519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_10
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 969
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed161dc9a9144fa0800000000000000
+      internalID: -5817496601574892056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_11
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 959
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376f8de4b536041d0800000000000000
+      internalID: -3368583277457115533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_12
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 941
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dccb0ed0960b550800000000000000
+      internalID: 6174550597450911062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_13
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 935
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4cda5f15d62f620800000000000000
+      internalID: 2806425716586824889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_14
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 917
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e9ebe1d147864d0800000000000000
+      internalID: -3141133071672238487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_15
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 899
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5874618e2a412b60800000000000000
+      internalID: 7719532799889537115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_16
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 906
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57613de2e455072d0800000000000000
+      internalID: -3283030334071695755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 878
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc908726cf97da20800000000000000
+      internalID: 3087111743000845511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_18
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 866
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915f9cfe0dc474620800000000000000
+      internalID: 2758257757047616793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_19
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 862
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73d3851da2af2910800000000000000
+      internalID: 1814848039127602043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_20
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 862
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbfaca9b335dfcb0800000000000000
+      internalID: -4828611710006133812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_21
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 847
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8e5c6741f7c20f0800000000000000
+      internalID: -1140396879762822936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_22
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 838
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9426dac6a71cdbae0800000000000000
+      internalID: -1531855566682627511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_23
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 821
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cce4fba73db43280800000000000000
+      internalID: -9064412103184159546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_24
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 777
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fdc5e6c4fded6b0800000000000000
+      internalID: -5269528994614812788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_25
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 777
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6fd0efe0801c1a0800000000000000
+      internalID: -6791137902613104929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_26
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 744
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4ceb506bf921fe0800000000000000
+      internalID: -1219736944934730526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_27
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 750
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fd3f9e62c90e8a0800000000000000
+      internalID: -6277846189606707399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_28
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 697
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023ae3784b5fe0cd0800000000000000
+      internalID: -2589862579979508960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_29
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 652
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b7d36abff2e4620800000000000000
+      internalID: 2760196379497036648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_30
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 622
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18a1b484433d1350800000000000000
+      internalID: 5988999448849655836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_31
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 577
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a0febd6530928b0800000000000000
+      internalID: -5176602625093727613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_32
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 580
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07139c6894e8c490800000000000000
+      internalID: -7725673817446344950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_33
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 560
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7eb9f0a1bd577e10800000000000000
+      internalID: 2195326360857722490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_34
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 548
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0561b72ae996b75d0800000000000000
+      internalID: -3063738991443765680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_35
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 482
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3dbbb73e1c25400800000000000000
+      internalID: 311524507019629510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_36
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 424
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1946d5655c2fabe50800000000000000
+      internalID: 6826035114604848273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_37
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 414
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd799f0327d2ca70800000000000000
+      internalID: 8845869163694620099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_38
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 408
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3721100a41d730360800000000000000
+      internalID: 7134683762222240371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_39
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 373
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9769905c824ea7140800000000000000
+      internalID: 4718334423379580537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_40
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 339
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7d2a1f6e07e2dd0800000000000000
+      internalID: -2508943805200017480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_41
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 330
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046c2282f230fb140800000000000000
+      internalID: 4737508834088764992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_42
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 70
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0b615c287edb4a0800000000000000
+      internalID: -6575845332052692832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_43
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3428045a4609cd6d0800000000000000
+      internalID: -2964335692773031357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_44
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 8
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ea585b0ca9ba360800000000000000
+      internalID: 7182004183242223118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_45
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 11
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c24f1f28ae45200800000000000000
+      internalID: 168016934245510233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WEP_Pers_Sure_Bari_Bos_Seffaf_46
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 10
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5484ac6b40b37d0800000000000000
+      internalID: -2937749148804823563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WEP_Pers_Sure_Bari_Bos_Seffaf_0: 7560482417450426555
+      WEP_Pers_Sure_Bari_Bos_Seffaf_1: 5933036738684477317
+      WEP_Pers_Sure_Bari_Bos_Seffaf_10: -5817496601574892056
+      WEP_Pers_Sure_Bari_Bos_Seffaf_11: -3368583277457115533
+      WEP_Pers_Sure_Bari_Bos_Seffaf_12: 6174550597450911062
+      WEP_Pers_Sure_Bari_Bos_Seffaf_13: 2806425716586824889
+      WEP_Pers_Sure_Bari_Bos_Seffaf_14: -3141133071672238487
+      WEP_Pers_Sure_Bari_Bos_Seffaf_15: 7719532799889537115
+      WEP_Pers_Sure_Bari_Bos_Seffaf_16: -3283030334071695755
+      WEP_Pers_Sure_Bari_Bos_Seffaf_17: 3087111743000845511
+      WEP_Pers_Sure_Bari_Bos_Seffaf_18: 2758257757047616793
+      WEP_Pers_Sure_Bari_Bos_Seffaf_19: 1814848039127602043
+      WEP_Pers_Sure_Bari_Bos_Seffaf_2: -8126362950869566582
+      WEP_Pers_Sure_Bari_Bos_Seffaf_20: -4828611710006133812
+      WEP_Pers_Sure_Bari_Bos_Seffaf_21: -1140396879762822936
+      WEP_Pers_Sure_Bari_Bos_Seffaf_22: -1531855566682627511
+      WEP_Pers_Sure_Bari_Bos_Seffaf_23: -9064412103184159546
+      WEP_Pers_Sure_Bari_Bos_Seffaf_24: -5269528994614812788
+      WEP_Pers_Sure_Bari_Bos_Seffaf_25: -6791137902613104929
+      WEP_Pers_Sure_Bari_Bos_Seffaf_26: -1219736944934730526
+      WEP_Pers_Sure_Bari_Bos_Seffaf_27: -6277846189606707399
+      WEP_Pers_Sure_Bari_Bos_Seffaf_28: -2589862579979508960
+      WEP_Pers_Sure_Bari_Bos_Seffaf_29: 2760196379497036648
+      WEP_Pers_Sure_Bari_Bos_Seffaf_3: 8714223289501875467
+      WEP_Pers_Sure_Bari_Bos_Seffaf_30: 5988999448849655836
+      WEP_Pers_Sure_Bari_Bos_Seffaf_31: -5176602625093727613
+      WEP_Pers_Sure_Bari_Bos_Seffaf_32: -7725673817446344950
+      WEP_Pers_Sure_Bari_Bos_Seffaf_33: 2195326360857722490
+      WEP_Pers_Sure_Bari_Bos_Seffaf_34: -3063738991443765680
+      WEP_Pers_Sure_Bari_Bos_Seffaf_35: 311524507019629510
+      WEP_Pers_Sure_Bari_Bos_Seffaf_36: 6826035114604848273
+      WEP_Pers_Sure_Bari_Bos_Seffaf_37: 8845869163694620099
+      WEP_Pers_Sure_Bari_Bos_Seffaf_38: 7134683762222240371
+      WEP_Pers_Sure_Bari_Bos_Seffaf_39: 4718334423379580537
+      WEP_Pers_Sure_Bari_Bos_Seffaf_4: -7536636882637210035
+      WEP_Pers_Sure_Bari_Bos_Seffaf_40: -2508943805200017480
+      WEP_Pers_Sure_Bari_Bos_Seffaf_41: 4737508834088764992
+      WEP_Pers_Sure_Bari_Bos_Seffaf_42: -6575845332052692832
+      WEP_Pers_Sure_Bari_Bos_Seffaf_43: -2964335692773031357
+      WEP_Pers_Sure_Bari_Bos_Seffaf_44: 7182004183242223118
+      WEP_Pers_Sure_Bari_Bos_Seffaf_45: 168016934245510233
+      WEP_Pers_Sure_Bari_Bos_Seffaf_46: -2937749148804823563
+      WEP_Pers_Sure_Bari_Bos_Seffaf_5: -6774571373838677124
+      WEP_Pers_Sure_Bari_Bos_Seffaf_6: 5736293399928012588
+      WEP_Pers_Sure_Bari_Bos_Seffaf_7: 5897428266268934001
+      WEP_Pers_Sure_Bari_Bos_Seffaf_8: -8875570018230892095
+      WEP_Pers_Sure_Bari_Bos_Seffaf_9: -5539761107027168519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

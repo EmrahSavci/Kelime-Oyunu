@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: 60e73441cff6e6b47aa55c5b29b74c49
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7734132232120324887
+    second: turk complete panel_0
+  - first:
+      213: -4381676612183209783
+    second: turk complete panel_1
+  - first:
+      213: -6122592344625122056
+    second: turk complete panel_2
+  - first:
+      213: -5923321283003277210
+    second: turk complete panel_3
+  - first:
+      213: -6495662848310908318
+    second: turk complete panel_4
+  - first:
+      213: 3495981430040292404
+    second: turk complete panel_5
+  - first:
+      213: -6646440791496848860
+    second: turk complete panel_6
+  - first:
+      213: -5952238335695798999
+    second: turk complete panel_7
+  - first:
+      213: -784134840817467889
+    second: turk complete panel_8
+  - first:
+      213: -8127176725439536526
+    second: turk complete panel_9
+  - first:
+      213: -4718625753357875921
+    second: turk complete panel_10
+  - first:
+      213: -3735367305641007775
+    second: turk complete panel_11
+  - first:
+      213: 8761108381472294191
+    second: turk complete panel_12
+  - first:
+      213: 6477354902072714696
+    second: turk complete panel_13
+  - first:
+      213: 9008063821884083071
+    second: turk complete panel_14
+  - first:
+      213: -9116646878126784183
+    second: turk complete panel_15
+  - first:
+      213: -5317697379490729512
+    second: turk complete panel_16
+  - first:
+      213: -3751039506720692571
+    second: turk complete panel_17
+  - first:
+      213: 7489614377893610385
+    second: turk complete panel_18
+  - first:
+      213: -7489725705093196661
+    second: turk complete panel_19
+  - first:
+      213: 7657370016599772123
+    second: turk complete panel_20
+  - first:
+      213: 6835232172606364829
+    second: turk complete panel_21
+  - first:
+      213: -1560721162019332236
+    second: turk complete panel_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: turk complete panel_0
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1375
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eca19a46b7daa490800000000000000
+      internalID: -7734132232120324887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_1
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1407
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8ce2a16582133c0800000000000000
+      internalID: -4381676612183209783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_2
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1379
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4f71293be280ba0800000000000000
+      internalID: -6122592344625122056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1077
+        height: 1394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660241c1da22ccda0800000000000000
+      internalID: -5923321283003277210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_4
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1389
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ae9b11e05cad5a0800000000000000
+      internalID: -6495662848310908318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_5
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1372
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ce9ee8698348030800000000000000
+      internalID: 3495981430040292404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_6
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 79
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a0a22805913c3a0800000000000000
+      internalID: -6646440791496848860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_7
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 41
+        width: 22
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92db36e15c6656da0800000000000000
+      internalID: -5952238335695798999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_8
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 69
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e311d44813e15f0800000000000000
+      internalID: -784134840817467889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_9
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 65
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272aa5de3d7763f80800000000000000
+      internalID: -8127176725439536526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_10
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 63
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25081fa0e2148eb0800000000000000
+      internalID: -4718625753357875921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 57
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165e8a1f93f492cc0800000000000000
+      internalID: -3735367305641007775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_12
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 47
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f258a5497a5b59970800000000000000
+      internalID: 8761108381472294191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 47
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5ed2607ff24e950800000000000000
+      internalID: 6477354902072714696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_14
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 47
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bc279b152130d70800000000000000
+      internalID: 9008063821884083071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_15
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 49
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941449667f92b7180800000000000000
+      internalID: -9116646878126784183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_16
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 45
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1fd60686eb336b0800000000000000
+      internalID: -5317697379490729512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_17
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 37
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6e4774171a1fbc0800000000000000
+      internalID: -3751039506720692571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_18
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 23
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193c103589470f760800000000000000
+      internalID: 7489614377893610385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_19
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 23
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84deca47262f0890800000000000000
+      internalID: -7489725705093196661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 29
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb0829a571744a60800000000000000
+      internalID: 7657370016599772123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_21
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 23
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c1685427f9bde50800000000000000
+      internalID: 6835232172606364829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turk complete panel_22
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 17
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f17684f54375ae0800000000000000
+      internalID: -1560721162019332236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      turk complete panel_0: -7734132232120324887
+      turk complete panel_1: -4381676612183209783
+      turk complete panel_10: -4718625753357875921
+      turk complete panel_11: -3735367305641007775
+      turk complete panel_12: 8761108381472294191
+      turk complete panel_13: 6477354902072714696
+      turk complete panel_14: 9008063821884083071
+      turk complete panel_15: -9116646878126784183
+      turk complete panel_16: -5317697379490729512
+      turk complete panel_17: -3751039506720692571
+      turk complete panel_18: 7489614377893610385
+      turk complete panel_19: -7489725705093196661
+      turk complete panel_2: -6122592344625122056
+      turk complete panel_20: 7657370016599772123
+      turk complete panel_21: 6835232172606364829
+      turk complete panel_22: -1560721162019332236
+      turk complete panel_3: -5923321283003277210
+      turk complete panel_4: -6495662848310908318
+      turk complete panel_5: 3495981430040292404
+      turk complete panel_6: -6646440791496848860
+      turk complete panel_7: -5952238335695798999
+      turk complete panel_8: -784134840817467889
+      turk complete panel_9: -8127176725439536526
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

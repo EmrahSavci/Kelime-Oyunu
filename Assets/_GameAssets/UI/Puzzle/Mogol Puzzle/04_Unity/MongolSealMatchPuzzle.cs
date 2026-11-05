@@ -64,8 +64,10 @@ public class MongolSealMatchPuzzle : PuzzleBase
     }
     private void Start()
     {
+        ResetGame();
         PuzzleManager.Instance.ResetPuzzle(ResetGame);
         PuzzleManager.Instance.PuzzleComplete(PuzzleComplete);
+        civilizationPuzzleAudioSource = GetComponent<AudioSource>();
     }
 
    
@@ -150,7 +152,8 @@ public class MongolSealMatchPuzzle : PuzzleBase
         civilizationPuzzleAudioSource.clip = completeSound;
         civilizationPuzzleAudioSource.Play();
         await UniTask.Delay(2000);
-        gameObject.SetActive(false);
+        
         OnComplete?.Invoke();
+        gameObject.SetActive(false);
     }
 }

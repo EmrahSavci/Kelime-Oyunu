@@ -253,6 +253,7 @@ public class OpenChest : MonoBehaviour
         // Implement reward collection logic here
         Debug.Log("Rewards collected!");
         collectRewardButton.gameObject.SetActive(false);
+        
         int completed = 0;
         foreach (var card in chestRewardList)
         {
@@ -260,6 +261,11 @@ public class OpenChest : MonoBehaviour
             {
                 card.CollectReward(() => completed++);
             }
+        }
+        if (gotoGameButton.gameObject.activeSelf == false)
+        {
+            await UniTask.Delay(3000);
+            gotoGameButton.gameObject.SetActive(true);
         }
         await UniTask.WaitUntil(() => completed >= chestRewardList.Count);
         gotoGameButton.gameObject.SetActive(true);
@@ -269,7 +275,8 @@ public class OpenChest : MonoBehaviour
     {
         // Implement logic to go to the game scene or main menu
         gameObject.SetActive(false);
-        transform.parent.gameObject.SetActive(false);
-        TopPanel.Instance.ShowAllArea();
+        Discovery.Instance.ShowDiscoveryInfo();
+        //transform.parent.gameObject.SetActive(false);
+       // TopPanel.Instance.ShowAllArea();
     }
 }

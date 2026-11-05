@@ -19,7 +19,7 @@ MonoBehaviour:
     Kiros ile ba\u015Flayan bu d\xF6nem; Darius, Serhas ve di\u011Fer krallar zaman\u0131nda
     geni\u015F bir y\xF6netim, yol ve saray sistemi olu\u015Fturmu\u015Ftur."
   secretPhrasePicture: {fileID: 21300000, guid: 21046a712f34ce1468dcfd64af6570e9, type: 3}
-  Hint: Pers haneden ismi
+  littleDescription: 
   questions:
   - question: "Do\u011Franm\u0131\u015F sebzelerin kar\u0131\u015Ft\u0131r\u0131lmas\u0131yla
       yap\u0131lan yiyecek "
@@ -39,5 +39,5 @@ MonoBehaviour:
     secretRevealIndices: 0200000001000000
   - question: "Elde ta\u015F\u0131narak ayd\u0131nlatma sa\u011Flayan alevli ara\xE7 "
     answer: "ME\u015EALE"
-    secretRevealIndices: 00000000
+    secretRevealIndices: 02000000
   goldReward: 10

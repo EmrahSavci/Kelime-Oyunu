@@ -51,8 +51,8 @@ public class HintManager : MonoBehaviour
 
     public void ShowAnswer()
     {
-        if (gameManager.inputLocked) return;
-        if (gameManager.inputLocked) return;
+        
+        if (gameManager.inputLocked || gameManager.currentQuestionViewList[gameManager.currentQuestionIndex].isCompletedQuestion) return;
         QuestionData question = gameManager.GetCurrentQuestion();
 
         if (!CoinManager.Instance.SpendGold(showAnswerCost))

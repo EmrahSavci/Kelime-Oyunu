@@ -19,7 +19,7 @@ MonoBehaviour:
     ad\u0131 Temu\xE7in'dir. Kurdu\u011Fu disiplinli ordu ve y\xF6netim d\xFCzeni,
     Mo\u011Fol fetihlerinin h\u0131zla geni\u015Flemesini sa\u011Flad\u0131."
   secretPhrasePicture: {fileID: 21300000, guid: 763d198dfe8b45141989139359c6b37c, type: 3}
-  Hint: "B\xFCy\xFCk imparatorluk kurucusu"
+  littleDescription: 
   questions:
   - question: "\u0130lerlemeyi durduran \u015Fey "
     answer: engel
@@ -29,7 +29,7 @@ MonoBehaviour:
     secretRevealIndices: 00000000
   - question: "Denize do\u011Fru akan b\xFCy\xFCk su yolu "
     answer: nehir
-    secretRevealIndices: 00000000
+    secretRevealIndices: 01000000
   - question: "I\u015F\u0131\u011F\u0131n \xF6n\xFCndeki cismin karanl\u0131k izi "
     answer: "g\xF6lge"
     secretRevealIndices: 00000000

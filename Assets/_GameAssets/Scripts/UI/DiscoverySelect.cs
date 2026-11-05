@@ -61,6 +61,7 @@ public class DiscoverySelect : MonoBehaviour
         {
             openSliderImage[i].sprite = fullBarImage;
         }
+        openAreaCountText.text = "Keşfedilen alan:" + openCount + "/3";
         if (openCount >= openSliderImage.Length)
             discoveryButton.gameObject.SetActive(false);
     }

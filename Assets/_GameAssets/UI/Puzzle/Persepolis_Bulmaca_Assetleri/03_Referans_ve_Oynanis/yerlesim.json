@@ -1,0 +1,192 @@
+{
+  "reference_canvas": [
+    864,
+    1536
+  ],
+  "unit": "pixels, origin at top left",
+  "tile_pieces": [
+    {
+      "file": "01_Taslar/tas_01_ust_sol.png",
+      "source_rect_xywh": [
+        191,
+        446,
+        275,
+        273
+      ],
+      "solution_row_col": [
+        0,
+        0
+      ],
+      "unity_normalized_file": "01_Taslar/tas_01_ust_sol_unity_268.png",
+      "unity_position_xy": [
+        193,
+        447
+      ],
+      "unity_size": [
+        268,
+        268
+      ]
+    },
+    {
+      "file": "01_Taslar/tas_02_ust_sag.png",
+      "source_rect_xywh": [
+        467,
+        446,
+        273,
+        273
+      ],
+      "solution_row_col": [
+        0,
+        1
+      ],
+      "unity_normalized_file": "01_Taslar/tas_02_ust_sag_unity_268.png",
+      "unity_position_xy": [
+        469,
+        447
+      ],
+      "unity_size": [
+        268,
+        268
+      ]
+    },
+    {
+      "file": "01_Taslar/tas_03_alt_sol.png",
+      "source_rect_xywh": [
+        191,
+        720,
+        275,
+        270
+      ],
+      "solution_row_col": [
+        1,
+        0
+      ],
+      "unity_normalized_file": "01_Taslar/tas_03_alt_sol_unity_268.png",
+      "unity_position_xy": [
+        193,
+        722
+      ],
+      "unity_size": [
+        268,
+        268
+      ]
+    },
+    {
+      "file": "01_Taslar/tas_04_alt_sag.png",
+      "source_rect_xywh": [
+        467,
+        720,
+        273,
+        270
+      ],
+      "solution_row_col": [
+        1,
+        1
+      ],
+      "unity_normalized_file": "01_Taslar/tas_04_alt_sag_unity_268.png",
+      "unity_position_xy": [
+        469,
+        722
+      ],
+      "unity_size": [
+        268,
+        268
+      ]
+    }
+  ],
+  "ui": [
+    {
+      "file": "02_Arayuz/ust_baslik.png",
+      "source_rect_xywh": [
+        195,
+        0,
+        564,
+        254
+      ],
+      "note": "Yazi ve kartal tek asset"
+    },
+    {
+      "file": "02_Arayuz/gorev_parsomen.png",
+      "source_rect_xywh": [
+        177,
+        254,
+        573,
+        135
+      ],
+      "note": "Yazi dahil, degistirilebilir metin icin bos orijinal kaynak gerekli"
+    },
+    {
+      "file": "02_Arayuz/sure_cubugu.png",
+      "source_rect_xywh": [
+        28,
+        444,
+        102,
+        571
+      ],
+      "note": "Gosterge doluluk rengi kaynakta sabit; dinamik doluluk icin yazilimci mask uygulamali"
+    },
+    {
+      "file": "02_Arayuz/ipucu_butonu.png",
+      "source_rect_xywh": [
+        124,
+        1388,
+        300,
+        106
+      ]
+    },
+    {
+      "file": "02_Arayuz/sifirla_butonu.png",
+      "source_rect_xywh": [
+        438,
+        1388,
+        304,
+        106
+      ]
+    },
+    {
+      "file": "02_Arayuz/pano_cercevesi_ici_seffaf.png",
+      "source_rect_xywh": [
+        138,
+        359,
+        646,
+        709
+      ],
+      "note": "Sadece cerceve; merkez bos/transparan"
+    },
+    {
+      "file": "03_Referans_ve_Oynanis/bos_yuvalar_overlay.png",
+      "source_rect_xywh": [
+        0,
+        0,
+        864,
+        1536
+      ],
+      "note": "Opsiyonel: referans goruntunun ustune, parcalarin altina koyun. Bu kisim orijinalden kesilemedigi icin yeniden cizilmis basit bos yuva katmanidir."
+    }
+  ],
+  "gameplay": {
+    "rows": 2,
+    "columns": 2,
+    "recommended_start_order_1_based": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "solution_order_1_based": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "interaction": "Tap 2 tiles to swap positions",
+    "source_resolution": "864x1536",
+    "recommended_layer_order": [
+      "Original JPG as prototype scene",
+      "Blank slot overlay",
+      "Movable puzzle tiles",
+      "Optional interactive UI sprites / hitboxes"
+    ],
+    "caution": "Do not draw the decorative frame png above movable tiles with a full opaque panel; center is transparent."
+  }
+}

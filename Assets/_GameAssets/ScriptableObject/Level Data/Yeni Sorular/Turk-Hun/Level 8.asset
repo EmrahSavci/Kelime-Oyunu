@@ -21,10 +21,10 @@ MonoBehaviour:
     Metal i\u015F\xE7ili\u011Fi hem g\xFCnl\xFCk ya\u015Fam\u0131 hem de asker\xEE
     g\xFCc\xFC desteklemi\u015Ftir."
   secretPhrasePicture: {fileID: 21300000, guid: 59cc1ebde577f6d46a2bbf564b5b3489, type: 3}
-  Hint: "Ate\u015Fle \u015Fekillenen zanaat"
+  littleDescription: 
   questions:
   - question: "Havadaki nem yo\u011Funlu\u011Funa "
-    answer: "r\xFCtubet"
+    answer: rutubet
     secretRevealIndices: 00000000
   - question: "Gemide \xE7al\u0131\u015Fan meslek sahibi "
     answer: denizci

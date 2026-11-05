@@ -24,6 +24,7 @@ public class Unity_HalkaPrototip : PuzzleBase
     { 
         
         Sifirla();
+        PuzzleManager.Instance.ResetPuzzle(Sifirla);
         PuzzleManager.Instance.PuzzleComplete(CompletePuzzle);
         civilizationPuzzleAudioSource = GetComponent<AudioSource>();
         

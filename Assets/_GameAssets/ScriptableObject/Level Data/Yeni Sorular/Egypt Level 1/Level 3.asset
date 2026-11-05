@@ -36,5 +36,5 @@ MonoBehaviour:
     secretRevealIndices: 00000000
   - question: "Ma\u011Fara taban\u0131ndan yukar\u0131 do\u011Fru b\xFCy\xFCyen olu\u015Fum."
     answer: dikit
-    secretRevealIndices: 0000000001000000
+    secretRevealIndices: 0400000001000000
   goldReward: 10

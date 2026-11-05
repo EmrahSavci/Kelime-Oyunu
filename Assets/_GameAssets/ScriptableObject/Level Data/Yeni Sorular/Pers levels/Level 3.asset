@@ -21,11 +21,11 @@ MonoBehaviour:
   littleDescription: 
   questions:
   - question: "\u0130\xE7eceklerin s\u0131cakl\u0131\u011F\u0131n\u0131 koruyan kap "
-    answer: 'termos '
+    answer: termos
     secretRevealIndices: 00000000
-  - question: "H\xFCk\xFCmdar\u0131n ya\u015Fad\u0131\u011F\u0131 b\xFCy\xFCk yap\u0131."
-    answer: saray
-    secretRevealIndices: 03000000
+  - question: "Ticaret yollar\u0131nda t\xFCccarlar\u0131n birlikte yolculu\u011Fu"
+    answer: kervan
+    secretRevealIndices: 04000000
   - question: 'Su koymaya yarayan kulplu kap '
     answer: "S\xDCRAH\u0130"
     secretRevealIndices: 00000000

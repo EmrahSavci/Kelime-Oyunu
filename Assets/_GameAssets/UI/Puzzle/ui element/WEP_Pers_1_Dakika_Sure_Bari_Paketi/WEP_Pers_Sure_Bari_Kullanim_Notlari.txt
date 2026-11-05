@@ -1,0 +1,26 @@
+WEP Pers - 1 Dakikalik Dikey Sure Bari
+
+Videolar:
+- WEP_Pers_60_Saniye_Dikey_Sure_Bari.mp4 = TAM 60 saniye, 400x1200, 15 FPS, sessiz.
+  Video koyu mor sabit zemin uzerinde sunulur, saydam DEGiLDIR.
+- WEP_Pers_Sure_Bari_10_Saniyelik_Hizli_Onizleme.mp4 = 6x hizlandirilmis onizleme.
+
+Zaman renklendirmesi:
+- 60-21 saniye kalan: turkuaz
+- 21-19 saniye arasinda: turkuazdan sariya gecis
+- 19-11 saniye kalan: sari
+- 11-9 saniye arasinda: saridan kirmiziya gecis
+- 9-0 saniye kalan: kirmizi
+- Sure dolunca bar tamamen bosalir.
+
+Unity icin en dogru kurulum:
+1. WEP_Pers_Sure_Bari_Bos_Seffaf.png: alt katman UI Image, 400x1200 referans.
+2. WEP_Pers_Sure_Bari_Unity_Dolgu_Maskesi.png: ust katman Image, 124x768,
+   barin Ic pencere ortasinda (referans gorselin yaklasik x=138..261, y=246..1013 bolgesi).
+   Gerekirse gercek ekrana gore 1-2 px hizalayin.
+3. Ust Image Type=Filled, FillMethod=Vertical, Fill Origin=Bottom.
+4. WepPersTimer.cs scriptini baglayin ve fillImage'i atayin.
+5. 60 saniyelik sayac programatik azalir, kalan sureye gore renk degistirir.
+
+Not: JPEG/MP4 yerine PNG+UI Image kullanimi mobil uygulamada oyun duraklatma,
+geriden sayma, bitis olayi ve farkli ekranlara uyarlama icin daha sagliklidir.

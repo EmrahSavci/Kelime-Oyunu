@@ -27,8 +27,10 @@ public class CinEjderhaBulmacasi : PuzzleBase
     }
     private void Start()
     {
+        Sifirla();
         PuzzleManager.Instance.ResetPuzzle(Sifirla);
         PuzzleManager.Instance.PuzzleComplete(PuzzleComplete);
+        civilizationPuzzleAudioSource = GetComponent<AudioSource>();
     }
    
 
@@ -74,10 +76,12 @@ public class CinEjderhaBulmacasi : PuzzleBase
     public async void PuzzleComplete()
     {
         tamamlandi = true;
-        gameObject.SetActive(false);
+        
         civilizationPuzzleAudioSource.clip = completeSound;
         civilizationPuzzleAudioSource.Play();
         await UniTask.Delay(2000);
+       
         OnComplete?.Invoke();
+        gameObject.SetActive(false);
     }
 }
