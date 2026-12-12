@@ -1,0 +1,3120 @@
+fileFormatVersion: 2
+guid: 27254c89a4ca1754082ed311e95c5bb0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5529531837943845722
+    second: LEtter Box BG_0
+  - first:
+      213: -4829997108995482597
+    second: LEtter Box BG_1
+  - first:
+      213: -8843688810212535919
+    second: LEtter Box BG_2
+  - first:
+      213: 2317006232715698801
+    second: LEtter Box BG_3
+  - first:
+      213: -7348464175272708266
+    second: LEtter Box BG_4
+  - first:
+      213: -6002090794220768874
+    second: LEtter Box BG_5
+  - first:
+      213: -3850762387244602246
+    second: LEtter Box BG_6
+  - first:
+      213: 3673209453244743294
+    second: LEtter Box BG_7
+  - first:
+      213: 2244009689451508347
+    second: LEtter Box BG_8
+  - first:
+      213: -2822137951547273635
+    second: LEtter Box BG_9
+  - first:
+      213: 7003757135988094336
+    second: LEtter Box BG_10
+  - first:
+      213: -8533703596693194106
+    second: LEtter Box BG_11
+  - first:
+      213: -6592916268937891936
+    second: LEtter Box BG_12
+  - first:
+      213: -8763309091718873754
+    second: LEtter Box BG_13
+  - first:
+      213: 4391839592640475516
+    second: LEtter Box BG_14
+  - first:
+      213: -4185709421765967339
+    second: LEtter Box BG_15
+  - first:
+      213: 656048140363777034
+    second: LEtter Box BG_16
+  - first:
+      213: -6292233151212164053
+    second: LEtter Box BG_17
+  - first:
+      213: -2334442602928308222
+    second: LEtter Box BG_18
+  - first:
+      213: 7780724551067723543
+    second: LEtter Box BG_19
+  - first:
+      213: -4286422272412467902
+    second: LEtter Box BG_20
+  - first:
+      213: 2175078526450836157
+    second: LEtter Box BG_21
+  - first:
+      213: -7150852855284898175
+    second: LEtter Box BG_22
+  - first:
+      213: 8203401688157498763
+    second: LEtter Box BG_23
+  - first:
+      213: 6418636824890822479
+    second: LEtter Box BG_24
+  - first:
+      213: -1236360343152501206
+    second: LEtter Box BG_25
+  - first:
+      213: 4587724651862373531
+    second: LEtter Box BG_26
+  - first:
+      213: -5189226205243196615
+    second: LEtter Box BG_27
+  - first:
+      213: 3704726379658554692
+    second: LEtter Box BG_28
+  - first:
+      213: 293133752220260693
+    second: LEtter Box BG_29
+  - first:
+      213: 7350260535749632679
+    second: LEtter Box BG_30
+  - first:
+      213: 4316650087919867564
+    second: LEtter Box BG_31
+  - first:
+      213: -8115400314029602531
+    second: LEtter Box BG_32
+  - first:
+      213: 3895036104779730171
+    second: LEtter Box BG_33
+  - first:
+      213: 9075001870966535725
+    second: LEtter Box BG_34
+  - first:
+      213: 7963770495596492714
+    second: LEtter Box BG_35
+  - first:
+      213: 1824867159660885443
+    second: LEtter Box BG_36
+  - first:
+      213: 8262717164395416147
+    second: LEtter Box BG_37
+  - first:
+      213: -587480303405471617
+    second: LEtter Box BG_38
+  - first:
+      213: 435600919902210285
+    second: LEtter Box BG_39
+  - first:
+      213: 8641311996346234445
+    second: LEtter Box BG_40
+  - first:
+      213: -7823453076474495346
+    second: LEtter Box BG_41
+  - first:
+      213: -8196410698033637999
+    second: LEtter Box BG_42
+  - first:
+      213: 5292358248308947957
+    second: LEtter Box BG_43
+  - first:
+      213: -1075154168041541763
+    second: LEtter Box BG_44
+  - first:
+      213: -4912001304434848512
+    second: LEtter Box BG_45
+  - first:
+      213: -2512431642790922318
+    second: LEtter Box BG_46
+  - first:
+      213: -381460826196458096
+    second: LEtter Box BG_47
+  - first:
+      213: 810269611340000144
+    second: LEtter Box BG_48
+  - first:
+      213: -9054389367994233368
+    second: LEtter Box BG_49
+  - first:
+      213: -1568050207572588206
+    second: LEtter Box BG_50
+  - first:
+      213: 4124436526503354818
+    second: LEtter Box BG_51
+  - first:
+      213: -3586872541028998090
+    second: LEtter Box BG_52
+  - first:
+      213: -4059773398688864574
+    second: LEtter Box BG_53
+  - first:
+      213: -688362689817336870
+    second: LEtter Box BG_54
+  - first:
+      213: 8130883092376084049
+    second: LEtter Box BG_55
+  - first:
+      213: 4643030081200828281
+    second: LEtter Box BG_56
+  - first:
+      213: -7567974333205750423
+    second: LEtter Box BG_57
+  - first:
+      213: 5671787169742287120
+    second: LEtter Box BG_58
+  - first:
+      213: 6453095124879171663
+    second: LEtter Box BG_59
+  - first:
+      213: 6106801776872478147
+    second: LEtter Box BG_60
+  - first:
+      213: 5008793981222079979
+    second: LEtter Box BG_61
+  - first:
+      213: -7116454055726348995
+    second: LEtter Box BG_62
+  - first:
+      213: 4674936121543797368
+    second: LEtter Box BG_63
+  - first:
+      213: 589491624628954469
+    second: LEtter Box BG_64
+  - first:
+      213: 8329215253114679363
+    second: LEtter Box BG_65
+  - first:
+      213: 3069202675689790085
+    second: LEtter Box BG_66
+  - first:
+      213: -3721274897628611535
+    second: LEtter Box BG_67
+  - first:
+      213: -7931367878839218079
+    second: LEtter Box BG_68
+  - first:
+      213: 9004019413321133416
+    second: LEtter Box BG_69
+  - first:
+      213: 7821534255202040526
+    second: LEtter Box BG_70
+  - first:
+      213: -2900606199932836005
+    second: LEtter Box BG_71
+  - first:
+      213: -5490497197139282180
+    second: LEtter Box BG_72
+  - first:
+      213: -8950925573952429361
+    second: LEtter Box BG_73
+  - first:
+      213: 571168694074024917
+    second: LEtter Box BG_74
+  - first:
+      213: -8637832541245308392
+    second: LEtter Box BG_75
+  - first:
+      213: 7465692084730817256
+    second: LEtter Box BG_76
+  - first:
+      213: -5131914552336286304
+    second: LEtter Box BG_77
+  - first:
+      213: -5229845943370709959
+    second: LEtter Box BG_78
+  - first:
+      213: -7074316144965659681
+    second: LEtter Box BG_79
+  - first:
+      213: -2586766419020999430
+    second: LEtter Box BG_80
+  - first:
+      213: 5889569810135337792
+    second: LEtter Box BG_81
+  - first:
+      213: -1938425313779559023
+    second: LEtter Box BG_82
+  - first:
+      213: 6164427706588576008
+    second: LEtter Box BG_83
+  - first:
+      213: -8639460138565361136
+    second: LEtter Box BG_84
+  - first:
+      213: 4895558576928411202
+    second: LEtter Box BG_85
+  - first:
+      213: -8918575368638652909
+    second: LEtter Box BG_86
+  - first:
+      213: 3306150888747519257
+    second: LEtter Box BG_87
+  - first:
+      213: 6149553625186093372
+    second: LEtter Box BG_88
+  - first:
+      213: 2077177827360783143
+    second: LEtter Box BG_89
+  - first:
+      213: -3854331398354640565
+    second: LEtter Box BG_90
+  - first:
+      213: -6861675948019778412
+    second: LEtter Box BG_91
+  - first:
+      213: 5842570696931968711
+    second: LEtter Box BG_92
+  - first:
+      213: -3384115856053624320
+    second: LEtter Box BG_93
+  - first:
+      213: 950838941880522009
+    second: LEtter Box BG_94
+  - first:
+      213: 8589547849770833811
+    second: LEtter Box BG_95
+  - first:
+      213: 7267303770810620426
+    second: LEtter Box BG_96
+  - first:
+      213: 3059668075616360934
+    second: LEtter Box BG_97
+  - first:
+      213: 2009388920315401707
+    second: LEtter Box BG_98
+  - first:
+      213: -7115533300681286195
+    second: LEtter Box BG_99
+  - first:
+      213: 4843466683025061272
+    second: LEtter Box BG_100
+  - first:
+      213: 436983902977234340
+    second: LEtter Box BG_101
+  - first:
+      213: 5166249260012242510
+    second: LEtter Box BG_102
+  - first:
+      213: -8264629917586693351
+    second: LEtter Box BG_103
+  - first:
+      213: -7104583318704245061
+    second: LEtter Box BG_104
+  - first:
+      213: 8650378070612131478
+    second: LEtter Box BG_105
+  - first:
+      213: -5992262339672847794
+    second: LEtter Box BG_106
+  - first:
+      213: -8428892228292744909
+    second: LEtter Box BG_107
+  - first:
+      213: -1501172013145226389
+    second: LEtter Box BG_108
+  - first:
+      213: -7225460708710818493
+    second: LEtter Box BG_109
+  - first:
+      213: -6698764239338890402
+    second: LEtter Box BG_110
+  - first:
+      213: 5043748662130387420
+    second: LEtter Box BG_111
+  - first:
+      213: 9063770859282186100
+    second: LEtter Box BG_112
+  - first:
+      213: -2193173663722291373
+    second: LEtter Box BG_113
+  - first:
+      213: 4454594186099760465
+    second: LEtter Box BG_114
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 228, y: 417, z: 233, w: 365}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LEtter Box BG_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1250
+        width: 101
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a531bdee8e7dcbc40800000000000000
+      internalID: 5529531837943845722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1359
+        width: 103
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c1924483768fcb0800000000000000
+      internalID: -4829997108995482597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_2
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1179
+        width: 764
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1915f2b02e7e44580800000000000000
+      internalID: -8843688810212535919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_3
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1379
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172a26384e8a72020800000000000000
+      internalID: 2317006232715698801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_4
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1373
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657bf2434c2050a90800000000000000
+      internalID: -7348464175272708266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_5
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1369
+        width: 84
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69134dc193a44bca0800000000000000
+      internalID: -6002090794220768874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1266
+        width: 259
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ca9d1d2085f8ac0800000000000000
+      internalID: -3850762387244602246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1365
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e7246498cd9f230800000000000000
+      internalID: 3673209453244743294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_8
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1300
+        width: 55
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72ba4c5ce2542f10800000000000000
+      internalID: 2244009689451508347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_9
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1320
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e40e24c70c5d8d0800000000000000
+      internalID: -2822137951547273635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_10
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1336
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0857da7f108523160800000000000000
+      internalID: 7003757135988094336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_11
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1326
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68af0a4dac1329980800000000000000
+      internalID: -8533703596693194106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_12
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1286
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af201c85914184a0800000000000000
+      internalID: -6592916268937891936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_13
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1279
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d3523afc8726680800000000000000
+      internalID: -8763309091718873754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_14
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1306
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71f4dd27d2f2fc30800000000000000
+      internalID: 4391839592640475516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1214
+        width: 83
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51242ae257f59e5c0800000000000000
+      internalID: -4185709421765967339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1266
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0440f9ce40ca1900800000000000000
+      internalID: 656048140363777034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_17
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1222
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cef02694f7da8a0800000000000000
+      internalID: -6292233151212164053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1276
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2008bef22d46a9fd0800000000000000
+      internalID: -2334442602928308222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_19
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1255
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7176d8151cfaafb60800000000000000
+      internalID: 7780724551067723543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_20
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1267
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d388757a19384c0800000000000000
+      internalID: -4286422272412467902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_21
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1261
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2aeaf456e6f2e10800000000000000
+      internalID: 2175078526450836157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_22
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1262
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186e7a7073113cc90800000000000000
+      internalID: -7150852855284898175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_23
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1252
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8da7743f5658d170800000000000000
+      internalID: 8203401688157498763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_24
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1263
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fcbd15f24931950800000000000000
+      internalID: 6418636824890822479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1252
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ed30481d097dee0800000000000000
+      internalID: -1236360343152501206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1107
+        height: 1235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b943f89934fdaaf30800000000000000
+      internalID: 4587724651862373531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1163
+        width: 6
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bb451924a2cf7b0800000000000000
+      internalID: -5189226205243196615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_28
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1208
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d21998305d96330800000000000000
+      internalID: 3704726379658554692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_29
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 1186
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55914c4389b611400800000000000000
+      internalID: 293133752220260693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1143
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2edef830f510660800000000000000
+      internalID: 7350260535749632679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_31
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1175
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca65f166262d7eb30800000000000000
+      internalID: 4316650087919867564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_32
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1178
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d190c20696e406f80800000000000000
+      internalID: -8115400314029602531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_33
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1183
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc87b453b2fd0630800000000000000
+      internalID: 3895036104779730171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_34
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1117
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2637f6ce12e0fd70800000000000000
+      internalID: 9075001870966535725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_35
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1151
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7f3c6621ff48e60800000000000000
+      internalID: 7963770495596492714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_36
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1125
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5fcdd530b335910800000000000000
+      internalID: 1824867159660885443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1058
+        width: 15
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35acf47bb711ba270800000000000000
+      internalID: 8262717164395416147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_38
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1099
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f786af2d6c9d8d7f0800000000000000
+      internalID: -587480303405471617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_39
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1085
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8ca9e8ab09b0600800000000000000
+      internalID: 435600919902210285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_40
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1092
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46f98f1a7b1ce770800000000000000
+      internalID: 8641311996346234445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 996
+        width: 11
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8efccb90e28d6390800000000000000
+      internalID: -7823453076474495346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_42
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1044
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1955e7685ef704e80800000000000000
+      internalID: -8196410698033637999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_43
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 457
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb309669cb327940800000000000000
+      internalID: 5292358248308947957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_44
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 442
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f6a170bf84411f0800000000000000
+      internalID: -1075154168041541763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_45
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 386
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00dc7e8a6d015dbb0800000000000000
+      internalID: -4912001304434848512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 337
+        width: 5
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7fef87bbc022dd0800000000000000
+      internalID: -2512431642790922318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_47
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 359
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09545de4667c4baf0800000000000000
+      internalID: -381460826196458096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_48
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 356
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09be6342be7ae3b00800000000000000
+      internalID: 810269611340000144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 275
+        width: 5
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed41ae87d8585280800000000000000
+      internalID: -9054389367994233368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_50
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 256
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25988a3e4aa2d3ae0800000000000000
+      internalID: -1568050207572588206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_51
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 249
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1e0ec2b21fc3930800000000000000
+      internalID: 4124436526503354818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_52
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 198
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6342d519d6ed83ec0800000000000000
+      internalID: -3586872541028998090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_53
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 184
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6e19e7a99c8a7c0800000000000000
+      internalID: -4059773398688864574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_54
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 200
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad32eccd7c17276f0800000000000000
+      internalID: -688362689817336870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_55
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 198
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e5e4fd713b6d070800000000000000
+      internalID: 8130883092376084049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_56
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 141
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fad6f424b5f6040800000000000000
+      internalID: 4643030081200828281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_57
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 164
+        width: 81
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d5ff7d07729f690800000000000000
+      internalID: -7567974333205750423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_58
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 192
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0117b16616c36be40800000000000000
+      internalID: 5671787169742287120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_59
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 196
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f406a3c73dffd8950800000000000000
+      internalID: 6453095124879171663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_60
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 194
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c555306cd7bfb450800000000000000
+      internalID: 6106801776872478147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_61
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 192
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed4bd3969fc28540800000000000000
+      internalID: 5008793981222079979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_62
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 177
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d350b0cadb64d3d90800000000000000
+      internalID: -7116454055726348995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_63
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 184
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87aa24832a5b0e040800000000000000
+      internalID: 4674936121543797368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_64
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 176
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565a314628b4e2800800000000000000
+      internalID: 589491624628954469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_65
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 184
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3407aa38421579370800000000000000
+      internalID: 8329215253114679363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_66
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 176
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a1b2c729ff79a20800000000000000
+      internalID: 3069202675689790085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_67
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 110
+        width: 89
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cb44f52306b5cc0800000000000000
+      internalID: -3721274897628611535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_68
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 112
+        width: 106
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16058d6bfee1ee190800000000000000
+      internalID: -7931367878839218079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_69
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 172
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d2ab973f3b4fc70800000000000000
+      internalID: 9004019413321133416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_70
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 150
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecafddff6fbab8c60800000000000000
+      internalID: 7821534255202040526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_71
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 128
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5725bb770afeb7d0800000000000000
+      internalID: -2900606199932836005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_72
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 152
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf63c3c93e5ddc3b0800000000000000
+      internalID: -5490497197139282180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_73
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 142
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc22b915d9ce7c380800000000000000
+      internalID: -8950925573952429361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_74
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 152
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d32b1da6e23de700800000000000000
+      internalID: 571168694074024917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 123
+        width: 5
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81283c5a111402880800000000000000
+      internalID: -8637832541245308392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_76
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 152
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea63d865677b9760800000000000000
+      internalID: 7465692084730817256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_77
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 142
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad765a97e6c7c8b0800000000000000
+      internalID: -5131914552336286304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_78
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 160
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9340f5bc2dadb67b0800000000000000
+      internalID: -5229845943370709959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_79
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 158
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3d28e82faf2dd90800000000000000
+      internalID: -7074316144965659681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_80
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 103
+        width: 134
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4185da5a5f91cd0800000000000000
+      internalID: -2586766419020999430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_81
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 144
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b4bfcb984fbb150800000000000000
+      internalID: 5889569810135337792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_82
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 123
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1955b8482745915e0800000000000000
+      internalID: -1938425313779559023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_83
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 120
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809b9cea6527c8550800000000000000
+      internalID: 6164427706588576008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_84
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0122aad17c87a1880800000000000000
+      internalID: -8639460138565361136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_85
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 112
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e4fe2869480f340800000000000000
+      internalID: 4895558576928411202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_86
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 101
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e9eb174fada3480800000000000000
+      internalID: -8918575368638652909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_87
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 103
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d43a177bec1ed20800000000000000
+      internalID: 3306150888747519257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_88
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 130
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39ce6cb07a975550800000000000000
+      internalID: 6149553625186093372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_89
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 120
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b38278a3e93dc10800000000000000
+      internalID: 2077177827360783143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_90
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 130
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41ef6aa30aa28ac0800000000000000
+      internalID: -3854331398354640565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_91
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 123
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c707a741e66c0a0800000000000000
+      internalID: -6861675948019778412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_92
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 134
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c68cb5f71bf41150800000000000000
+      internalID: 5842570696931968711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_93
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 108
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00228290f843901d0800000000000000
+      internalID: -3384115856053624320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_94
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 124
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9159569dafe023d00800000000000000
+      internalID: 950838941880522009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_95
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 112
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3979fce8244343770800000000000000
+      internalID: 8589547849770833811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_96
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 112
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a16069646aad460800000000000000
+      internalID: 7267303770810620426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_97
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 116
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e957b967ef167a20800000000000000
+      internalID: 3059668075616360934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_98
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 114
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5510ba398c2eb10800000000000000
+      internalID: 2009388920315401707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_99
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 108
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcddd69a92c804d90800000000000000
+      internalID: -7115533300681286195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_100
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 79
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895f5235943773340800000000000000
+      internalID: 4843466683025061272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_101
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 88
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a595856b8a701600800000000000000
+      internalID: 436983902977234340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_102
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 56
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46872c745432b740800000000000000
+      internalID: 5166249260012242510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_103
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 86
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913ed2ab0e22e4d80800000000000000
+      internalID: -8264629917586693351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_104
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 68
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6b7730d13776d90800000000000000
+      internalID: -7104583318704245061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_105
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 70
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e3aa706015c0870800000000000000
+      internalID: 8650378070612131478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_106
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 71
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a49d2862537dca0800000000000000
+      internalID: -5992262339672847794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_107
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 71
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3396f823d2f860b80800000000000000
+      internalID: -8428892228292744909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_108
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 69
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6388b1f104ca2be0800000000000000
+      internalID: -1501172013145226389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_109
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 41
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ddfbe74c10abb90800000000000000
+      internalID: -7225460708710818493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_110
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 48
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b9d187a653903a0800000000000000
+      internalID: -6698764239338890402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_111
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd922ae6faefef540800000000000000
+      internalID: 5043748662130387420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_112
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f3d09139bf8cd70800000000000000
+      internalID: 9063770859282186100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_113
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 47
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f371b3c284091e0800000000000000
+      internalID: -2193173663722291373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEtter Box BG_114
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 37
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d1ff09fc5e1dd30800000000000000
+      internalID: 4454594186099760465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LEtter Box BG_0: 5529531837943845722
+      LEtter Box BG_1: -4829997108995482597
+      LEtter Box BG_10: 7003757135988094336
+      LEtter Box BG_100: 4843466683025061272
+      LEtter Box BG_101: 436983902977234340
+      LEtter Box BG_102: 5166249260012242510
+      LEtter Box BG_103: -8264629917586693351
+      LEtter Box BG_104: -7104583318704245061
+      LEtter Box BG_105: 8650378070612131478
+      LEtter Box BG_106: -5992262339672847794
+      LEtter Box BG_107: -8428892228292744909
+      LEtter Box BG_108: -1501172013145226389
+      LEtter Box BG_109: -7225460708710818493
+      LEtter Box BG_11: -8533703596693194106
+      LEtter Box BG_110: -6698764239338890402
+      LEtter Box BG_111: 5043748662130387420
+      LEtter Box BG_112: 9063770859282186100
+      LEtter Box BG_113: -2193173663722291373
+      LEtter Box BG_114: 4454594186099760465
+      LEtter Box BG_12: -6592916268937891936
+      LEtter Box BG_13: -8763309091718873754
+      LEtter Box BG_14: 4391839592640475516
+      LEtter Box BG_15: -4185709421765967339
+      LEtter Box BG_16: 656048140363777034
+      LEtter Box BG_17: -6292233151212164053
+      LEtter Box BG_18: -2334442602928308222
+      LEtter Box BG_19: 7780724551067723543
+      LEtter Box BG_2: -8843688810212535919
+      LEtter Box BG_20: -4286422272412467902
+      LEtter Box BG_21: 2175078526450836157
+      LEtter Box BG_22: -7150852855284898175
+      LEtter Box BG_23: 8203401688157498763
+      LEtter Box BG_24: 6418636824890822479
+      LEtter Box BG_25: -1236360343152501206
+      LEtter Box BG_26: 4587724651862373531
+      LEtter Box BG_27: -5189226205243196615
+      LEtter Box BG_28: 3704726379658554692
+      LEtter Box BG_29: 293133752220260693
+      LEtter Box BG_3: 2317006232715698801
+      LEtter Box BG_30: 7350260535749632679
+      LEtter Box BG_31: 4316650087919867564
+      LEtter Box BG_32: -8115400314029602531
+      LEtter Box BG_33: 3895036104779730171
+      LEtter Box BG_34: 9075001870966535725
+      LEtter Box BG_35: 7963770495596492714
+      LEtter Box BG_36: 1824867159660885443
+      LEtter Box BG_37: 8262717164395416147
+      LEtter Box BG_38: -587480303405471617
+      LEtter Box BG_39: 435600919902210285
+      LEtter Box BG_4: -7348464175272708266
+      LEtter Box BG_40: 8641311996346234445
+      LEtter Box BG_41: -7823453076474495346
+      LEtter Box BG_42: -8196410698033637999
+      LEtter Box BG_43: 5292358248308947957
+      LEtter Box BG_44: -1075154168041541763
+      LEtter Box BG_45: -4912001304434848512
+      LEtter Box BG_46: -2512431642790922318
+      LEtter Box BG_47: -381460826196458096
+      LEtter Box BG_48: 810269611340000144
+      LEtter Box BG_49: -9054389367994233368
+      LEtter Box BG_5: -6002090794220768874
+      LEtter Box BG_50: -1568050207572588206
+      LEtter Box BG_51: 4124436526503354818
+      LEtter Box BG_52: -3586872541028998090
+      LEtter Box BG_53: -4059773398688864574
+      LEtter Box BG_54: -688362689817336870
+      LEtter Box BG_55: 8130883092376084049
+      LEtter Box BG_56: 4643030081200828281
+      LEtter Box BG_57: -7567974333205750423
+      LEtter Box BG_58: 5671787169742287120
+      LEtter Box BG_59: 6453095124879171663
+      LEtter Box BG_6: -3850762387244602246
+      LEtter Box BG_60: 6106801776872478147
+      LEtter Box BG_61: 5008793981222079979
+      LEtter Box BG_62: -7116454055726348995
+      LEtter Box BG_63: 4674936121543797368
+      LEtter Box BG_64: 589491624628954469
+      LEtter Box BG_65: 8329215253114679363
+      LEtter Box BG_66: 3069202675689790085
+      LEtter Box BG_67: -3721274897628611535
+      LEtter Box BG_68: -7931367878839218079
+      LEtter Box BG_69: 9004019413321133416
+      LEtter Box BG_7: 3673209453244743294
+      LEtter Box BG_70: 7821534255202040526
+      LEtter Box BG_71: -2900606199932836005
+      LEtter Box BG_72: -5490497197139282180
+      LEtter Box BG_73: -8950925573952429361
+      LEtter Box BG_74: 571168694074024917
+      LEtter Box BG_75: -8637832541245308392
+      LEtter Box BG_76: 7465692084730817256
+      LEtter Box BG_77: -5131914552336286304
+      LEtter Box BG_78: -5229845943370709959
+      LEtter Box BG_79: -7074316144965659681
+      LEtter Box BG_8: 2244009689451508347
+      LEtter Box BG_80: -2586766419020999430
+      LEtter Box BG_81: 5889569810135337792
+      LEtter Box BG_82: -1938425313779559023
+      LEtter Box BG_83: 6164427706588576008
+      LEtter Box BG_84: -8639460138565361136
+      LEtter Box BG_85: 4895558576928411202
+      LEtter Box BG_86: -8918575368638652909
+      LEtter Box BG_87: 3306150888747519257
+      LEtter Box BG_88: 6149553625186093372
+      LEtter Box BG_89: 2077177827360783143
+      LEtter Box BG_9: -2822137951547273635
+      LEtter Box BG_90: -3854331398354640565
+      LEtter Box BG_91: -6861675948019778412
+      LEtter Box BG_92: 5842570696931968711
+      LEtter Box BG_93: -3384115856053624320
+      LEtter Box BG_94: 950838941880522009
+      LEtter Box BG_95: 8589547849770833811
+      LEtter Box BG_96: 7267303770810620426
+      LEtter Box BG_97: 3059668075616360934
+      LEtter Box BG_98: 2009388920315401707
+      LEtter Box BG_99: -7115533300681286195
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

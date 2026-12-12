@@ -7,22 +7,23 @@ using Cysharp.Threading.Tasks;
 public class AnswerSlot : MonoBehaviour
 {
     Image letterImage;
-    [SerializeField] private TMP_Text letterText;
+    public TMP_Text letterText;
     [SerializeField] private ParticleSystem sparkEffect;
 
-    [SerializeField] private GameObject flowEffect;
+    [SerializeField] private Image flowEffect;
 
     public Image letterBg;
     public bool isHaveLetter;
     public bool isUseHint = false;
     public string Letter => letterText.text;
     public RectTransform RectTransform { get; private set; }
-    public int Index => transform.GetSiblingIndex();
+    public int Index;
     private void Awake()
     {
         RectTransform = GetComponent<RectTransform>();
         letterImage = GetComponent<Image>();
-       // flowEffect=transform.GetChild(0).gameObject;
+        Index = transform.GetSiblingIndex()+1;
+        // flowEffect=transform.GetChild(0).gameObject;
     }
 
     public void SetLetter(string letter)
@@ -36,13 +37,13 @@ public class AnswerSlot : MonoBehaviour
         else
         {
             letterText.text = letter;
-            flowEffect.SetActive(false);
+            flowEffect.enabled=false;
         }
-            
+        
     }
     public void ShowFlowEffect(bool enable)
     {
-        flowEffect.SetActive(enable);
+        flowEffect.enabled = enable;
     }
     public void PlaySparkEffect()
     {
@@ -62,14 +63,9 @@ public class AnswerSlot : MonoBehaviour
     {
        LeanTween.scale(gameObject, Vector3.one * scale, 0.3f).setEase(LeanTweenType.easeOutBack);
     }
-    public async void ChangeColor(Color color,int duration)
+    public async void ChangeColor(Sprite color)
     {
-        for (int i = 0; i < 10; i++)
-        {
-            letterBg.color = color;
-            await UniTask.Delay(duration);
-            
-        }
-        letterBg.color = Color.white;
+        letterBg.sprite = color;
+        // letterBg.color = Color.white;
     }
 }

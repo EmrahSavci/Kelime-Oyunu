@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 4900fc08eb8302d48899dc3b1c850f84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7437190158523924364
+    second: Doga_Clsoe_0
+  - first:
+      213: 6923735080803083740
+    second: Doga_Clsoe_1
+  - first:
+      213: 7057906556437286030
+    second: Doga_Clsoe_2
+  - first:
+      213: 4882054230565723882
+    second: Doga_Clsoe_3
+  - first:
+      213: -7693891845743053374
+    second: Doga_Clsoe_4
+  - first:
+      213: -2038786234576677319
+    second: Doga_Clsoe_5
+  - first:
+      213: -8208532815372474597
+    second: Doga_Clsoe_6
+  - first:
+      213: 763816268933957722
+    second: Doga_Clsoe_7
+  - first:
+      213: -5250612812715735952
+    second: Doga_Clsoe_8
+  - first:
+      213: 2230992887062944880
+    second: Doga_Clsoe_9
+  - first:
+      213: 992141838318818107
+    second: Doga_Clsoe_10
+  - first:
+      213: 4759607611602645424
+    second: Doga_Clsoe_11
+  - first:
+      213: 5043036838251528862
+    second: Doga_Clsoe_12
+  - first:
+      213: -5232078168010004313
+    second: Doga_Clsoe_13
+  - first:
+      213: -7835050343690593638
+    second: Doga_Clsoe_14
+  - first:
+      213: 8602844626171770867
+    second: Doga_Clsoe_15
+  - first:
+      213: 710507445566193670
+    second: Doga_Clsoe_16
+  - first:
+      213: 3073867333523967882
+    second: Doga_Clsoe_17
+  - first:
+      213: -5675008291828005528
+    second: Doga_Clsoe_18
+  - first:
+      213: -1923976917238369859
+    second: Doga_Clsoe_19
+  - first:
+      213: -3497678709032114546
+    second: Doga_Clsoe_20
+  - first:
+      213: -7571361837819930772
+    second: Doga_Clsoe_21
+  - first:
+      213: -6630157837137732663
+    second: Doga_Clsoe_22
+  - first:
+      213: -8686350030834551528
+    second: Doga_Clsoe_23
+  - first:
+      213: -8338939642606484032
+    second: Doga_Clsoe_24
+  - first:
+      213: 1648763727291156276
+    second: Doga_Clsoe_25
+  - first:
+      213: -507963768232432834
+    second: Doga_Clsoe_26
+  - first:
+      213: 5073705282939227521
+    second: Doga_Clsoe_27
+  - first:
+      213: -3426659960949467795
+    second: Doga_Clsoe_28
+  - first:
+      213: 4624042424374585054
+    second: Doga_Clsoe_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Doga_Clsoe_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2151
+        height: 704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f79d59b05363760800000000000000
+      internalID: 7437190158523924364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_1
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 677
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5ad2a5f5c061060800000000000000
+      internalID: 6923735080803083740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_2
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 675
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c48526e98b2f160800000000000000
+      internalID: 7057906556437286030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_3
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 680
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee101bd47a80c340800000000000000
+      internalID: 4882054230565723882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_4
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 671
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5f53a512ec93590800000000000000
+      internalID: -7693891845743053374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_5
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 677
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936d91bb8b6c4b3e0800000000000000
+      internalID: -2038786234576677319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_6
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 675
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17269425ee651e80800000000000000
+      internalID: -8208532815372474597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_7
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 679
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58097789de999a00800000000000000
+      internalID: 763816268933957722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_8
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 682
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074c6fc37731227b0800000000000000
+      internalID: -5250612812715735952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_9
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 669
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c5fc1e53416fe10800000000000000
+      internalID: 2230992887062944880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_10
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 667
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33dbcfcebbc4cd00800000000000000
+      internalID: 992141838318818107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_11
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 669
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b132dfb7e58d0240800000000000000
+      internalID: 4759607611602645424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_12
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 665
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92013509477cf540800000000000000
+      internalID: 5043036838251528862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_13
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 659
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8efae70ace367b0800000000000000
+      internalID: -5232078168010004313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_14
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 659
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a150b693f444390800000000000000
+      internalID: -7835050343690593638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_15
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 665
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7b8d09b91736770800000000000000
+      internalID: 8602844626171770867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_16
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 653
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6004e3fd1ca3cd900800000000000000
+      internalID: 710507445566193670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_17
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 659
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f8f55cd0298aa20800000000000000
+      internalID: 3073867333523967882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_18
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 30
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865023ca6025e31b0800000000000000
+      internalID: -5675008291828005528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_19
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1b4fbff29ac45e0800000000000000
+      internalID: -1923976917238369859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_20
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 36
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86a1b1eebfb57fc0800000000000000
+      internalID: -3497678709032114546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_21
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 39
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c675bc6f58e1de690800000000000000
+      internalID: -7571361837819930772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_22
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 18
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb12a04392fcf3a0800000000000000
+      internalID: -6630157837137732663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_23
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 23
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81537615ba2e37780800000000000000
+      internalID: -8686350030834551528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_24
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 15
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5840f9392264c80800000000000000
+      internalID: -8338939642606484032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_25
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 15
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4370dbbdfd591e610800000000000000
+      internalID: 1648763727291156276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_26
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 17
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bacb3e4a953f8f0800000000000000
+      internalID: -507963768232432834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_27
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d8d9cb21c696640800000000000000
+      internalID: 5073705282939227521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_28
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d659d85bbee0270d0800000000000000
+      internalID: -3426659960949467795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doga_Clsoe_29
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6ee23f516eb2040800000000000000
+      internalID: 4624042424374585054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Doga_Clsoe_0: 7437190158523924364
+      Doga_Clsoe_1: 6923735080803083740
+      Doga_Clsoe_10: 992141838318818107
+      Doga_Clsoe_11: 4759607611602645424
+      Doga_Clsoe_12: 5043036838251528862
+      Doga_Clsoe_13: -5232078168010004313
+      Doga_Clsoe_14: -7835050343690593638
+      Doga_Clsoe_15: 8602844626171770867
+      Doga_Clsoe_16: 710507445566193670
+      Doga_Clsoe_17: 3073867333523967882
+      Doga_Clsoe_18: -5675008291828005528
+      Doga_Clsoe_19: -1923976917238369859
+      Doga_Clsoe_2: 7057906556437286030
+      Doga_Clsoe_20: -3497678709032114546
+      Doga_Clsoe_21: -7571361837819930772
+      Doga_Clsoe_22: -6630157837137732663
+      Doga_Clsoe_23: -8686350030834551528
+      Doga_Clsoe_24: -8338939642606484032
+      Doga_Clsoe_25: 1648763727291156276
+      Doga_Clsoe_26: -507963768232432834
+      Doga_Clsoe_27: 5073705282939227521
+      Doga_Clsoe_28: -3426659960949467795
+      Doga_Clsoe_29: 4624042424374585054
+      Doga_Clsoe_3: 4882054230565723882
+      Doga_Clsoe_4: -7693891845743053374
+      Doga_Clsoe_5: -2038786234576677319
+      Doga_Clsoe_6: -8208532815372474597
+      Doga_Clsoe_7: 763816268933957722
+      Doga_Clsoe_8: -5250612812715735952
+      Doga_Clsoe_9: 2230992887062944880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

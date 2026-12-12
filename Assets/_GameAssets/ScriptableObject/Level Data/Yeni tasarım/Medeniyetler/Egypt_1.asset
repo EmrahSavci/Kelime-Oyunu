@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Egypt_1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  LevelBackground: {fileID: 21300000, guid: 34282777bb9d05e46bd18d1636d29674, type: 3}
+  secretPhrase: keops
+  completionInfo: "<b>KEOPS</b>, Antik M\u0131s\u0131r firavunu Khufu\u2019nun Yunanca
+    ad\u0131d\u0131r. Giza\u2019daki \xFC\xE7 ana piramidin en b\xFCy\xFC\u011F\xFC
+    olan B\xFCy\xFCk Piramit, onun mezar\u0131 olarak in\u015Fa edilmi\u015Ftir."
+  secretPhrasePicture: {fileID: 21300000, guid: fb0aa4d27f2df9341b045b06b9521baa, type: 3}
+  littleDescription: Keops Kimdir?
+  questions:
+  - question: "Eski M\u0131s\u0131rl\u0131lar\u0131n alet yapt\u0131\u011F\u0131
+      k\u0131z\u0131l renkli metal."
+    answer: BAKIR
+    secretRevealIndices: 02000000
+  - question: "Eski M\u0131s\u0131r tanr\u0131\xE7as\u0131 Hathor\u2019un bazen bi\xE7iminde
+      tasvir edildi\u011Fi di\u015Fi s\u0131\u011F\u0131r."
+    answer: "\u0130NEK"
+    secretRevealIndices: 02000000
+  - question: "Piramit duvar\u0131ndaki tek par\xE7a, iri ve yontulmu\u015F ta\u015F"
+    answer: BLOK
+    secretRevealIndices: 02000000
+  - question: "M\u0131s\u0131rl\u0131lar\u0131n sap\u0131ndan yaz\u0131 yapra\u011F\u0131
+      \xFCretti\u011Fi bitki."
+    answer: "PAP\u0130R\xDCS"
+    secretRevealIndices: 02000000
+  - question: "Nil k\u0131y\u0131s\u0131nda olgunla\u015Fan ekinleri toplama i\u015Fi."
+    answer: HASAT
+    secretRevealIndices: 02000000
+  goldReward: 10

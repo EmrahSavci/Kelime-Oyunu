@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: e20a8b4fe5044e1429a7e9f815b67b9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4719864107599642563
+    second: word_explorer_puzzle_0
+  - first:
+      213: -5960300769770395371
+    second: word_explorer_puzzle_1
+  - first:
+      213: -8646014889722293687
+    second: word_explorer_puzzle_2
+  - first:
+      213: 4134241078488242501
+    second: word_explorer_puzzle_3
+  - first:
+      213: 9016025310340533619
+    second: word_explorer_puzzle_4
+  - first:
+      213: -5703634296172350863
+    second: word_explorer_puzzle_5
+  - first:
+      213: -447707787350663006
+    second: word_explorer_puzzle_6
+  - first:
+      213: -8842023930515140224
+    second: word_explorer_puzzle_7
+  - first:
+      213: -1415036146959624282
+    second: word_explorer_puzzle_8
+  - first:
+      213: -1213015920701254457
+    second: word_explorer_puzzle_9
+  - first:
+      213: 5497407321252121943
+    second: word_explorer_puzzle_10
+  - first:
+      213: 6676539492023624203
+    second: word_explorer_puzzle_11
+  - first:
+      213: -8125968579684136076
+    second: word_explorer_puzzle_12
+  - first:
+      213: -793472930283815918
+    second: word_explorer_puzzle_13
+  - first:
+      213: 293735484754174995
+    second: word_explorer_puzzle_14
+  - first:
+      213: 2184784469547212396
+    second: word_explorer_puzzle_15
+  - first:
+      213: -8544689055717135786
+    second: word_explorer_puzzle_16
+  - first:
+      213: -7858490168915148624
+    second: word_explorer_puzzle_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: word_explorer_puzzle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30486ed99caf7eb0800000000000000
+      internalID: -4719864107599642563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 10
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51929576702c84da0800000000000000
+      internalID: -5960300769770395371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_2
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 10
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9425d5f244f230880800000000000000
+      internalID: -8646014889722293687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_3
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 10
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5499e135b56cf5930800000000000000
+      internalID: 4134241078488242501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_4
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 10
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d47c4304b5f1d70800000000000000
+      internalID: 9016025310340533619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_5
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 10
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17279e7a3de98d0b0800000000000000
+      internalID: -5703634296172350863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_6
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 0
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0a9c3b32c69c9f0800000000000000
+      internalID: -447707787350663006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_7
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 10
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081542e0512da4580800000000000000
+      internalID: -8842023930515140224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_8
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 10
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7522c1f18cc5ce0800000000000000
+      internalID: -1415036146959624282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_9
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 10
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c455bb62708a2fe0800000000000000
+      internalID: -1213015920701254457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_10
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 10
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d4dd805d6ba4c40800000000000000
+      internalID: 5497407321252121943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_11
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 10
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b026fee4b45d7ac50800000000000000
+      internalID: 6676539492023624203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_12
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 10
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b01f741a2ca3f80800000000000000
+      internalID: -8125968579684136076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_13
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 10
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c7b8be2940df4f0800000000000000
+      internalID: -793472930283815918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_14
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 10
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31423bafdde831400800000000000000
+      internalID: 293735484754174995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_15
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 9
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ed62a46e9e15e10800000000000000
+      internalID: 2184784469547212396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_16
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 10
+        width: 14
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aefc5539a2b6980800000000000000
+      internalID: -8544689055717135786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: word_explorer_puzzle_17
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 8
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0c9e2d3d801f290800000000000000
+      internalID: -7858490168915148624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      word_explorer_puzzle_0: -4719864107599642563
+      word_explorer_puzzle_1: -5960300769770395371
+      word_explorer_puzzle_10: 5497407321252121943
+      word_explorer_puzzle_11: 6676539492023624203
+      word_explorer_puzzle_12: -8125968579684136076
+      word_explorer_puzzle_13: -793472930283815918
+      word_explorer_puzzle_14: 293735484754174995
+      word_explorer_puzzle_15: 2184784469547212396
+      word_explorer_puzzle_16: -8544689055717135786
+      word_explorer_puzzle_17: -7858490168915148624
+      word_explorer_puzzle_2: -8646014889722293687
+      word_explorer_puzzle_3: 4134241078488242501
+      word_explorer_puzzle_4: 9016025310340533619
+      word_explorer_puzzle_5: -5703634296172350863
+      word_explorer_puzzle_6: -447707787350663006
+      word_explorer_puzzle_7: -8842023930515140224
+      word_explorer_puzzle_8: -1415036146959624282
+      word_explorer_puzzle_9: -1213015920701254457
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

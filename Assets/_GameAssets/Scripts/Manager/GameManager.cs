@@ -2,7 +2,7 @@ using Cysharp.Threading.Tasks;
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Globalization;
+using System.Threading;
 
 using TMPro;
 using UnityEngine;
@@ -25,6 +25,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text civilizationNameText;
     [SerializeField] private Transform questionViewParent;
     [SerializeField] private QuestionView questionView;
+    [SerializeField] private TextMeshProUGUI questionText;
    public List<QuestionView> currentQuestionViewList;
     [SerializeField] private SecretPhraseView secretPhraseView;
     public List<SecretSlot> secretSlots;
@@ -49,7 +50,11 @@ public class GameManager : MonoBehaviour
     public int interstitialAdsShowCount = 0;
     
     [SerializeField] private int interstitialMaxAdsShowCount = 2;
-    private readonly CultureInfo trCulture = new CultureInfo("tr-TR");
+    [Header("Swipe Keyboard")]
+    [SerializeField] private WordSwipeKeyboard swipeKeyboard;
+    private int levelVersion;
+    private bool levelCompleted;
+
 
     void Awake()
     {
@@ -70,6 +75,9 @@ public class GameManager : MonoBehaviour
 
     public void StartLevel(int _civilizationIndex,int _civilizationLevelIndex)
     {
+        levelVersion++;
+        levelCompleted = false;
+        if (swipeKeyboard) swipeKeyboard.CancelSelection();
         CivilizationIndex = _civilizationIndex;
         if(isTestLevel)
             CivilizationLevelIndex = testLevelIndex;
@@ -77,13 +85,19 @@ public class GameManager : MonoBehaviour
             CivilizationLevelIndex= _civilizationLevelIndex;
         currentLevel = levelDataPool[CivilizationIndex].datas[CivilizationLevelIndex];
         currentCivilizationType = levelDataPool[CivilizationIndex].civilization;
-        background.sprite = levelDataPool[CivilizationIndex].backgroundSprite;
+        if (swipeKeyboard && !currentLevel.TryGetKeyboardCounts(out _, out string keyboardError))
+        {
+            inputLocked = true;
+            Debug.LogError($"{currentLevel.name}: {keyboardError}", currentLevel);
+            return;
+        }
+        background.sprite = currentLevel.LevelBackground;
         currentQuestionIndex = 0;
         correctAnswerCount = 0;
         currentInput = "";
         inputLocked = false;
 
-        levelText.text = "SEVİYE " + currentLevel.levelNumber;
+        levelText.text = "Bölüm " + currentLevel.levelNumber;
         civilizationNameText.text=levelDataPool[CivilizationIndex].CivilizationName;
         //levelCompletePanel.SetActive(false);
        // hintText.text = currentLevel.Hint;
@@ -91,11 +105,16 @@ public class GameManager : MonoBehaviour
        secretSlots.Clear();
 
         secretPhraseView.CreateSecretPhrase(currentLevel.secretPhrase);
-        levelAnalytics.StartLevel(currentCivilizationType, CivilizationLevelIndex + 1, isTestLevel); // Açılan medeniyetin 1 tabanlı level numarası için GA Start olayını kaydeder.
         LoadCurrentQuestion();
         GameArea.gameObject.SetActive(true);
+        if (swipeKeyboard && !swipeKeyboard.PrepareLevel(currentLevel))
+        {
+            inputLocked = true;
+            return; // Gecersiz level datasiyla oyunu baslatma.
+        }
+        levelAnalytics.StartLevel(currentCivilizationType, CivilizationLevelIndex + 1, isTestLevel);
         autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
-
+        questionText.text = currentLevel.questions[currentQuestionIndex].question;
         TopPanel.Instance.OnGameInInfoPanel?.Invoke(true);
         SoundManager.Instance.PlayMusic(levelDataPool[CivilizationIndex].ambienceSound);
         BannerAdManager.Instance.ShowBanner();
@@ -110,6 +129,7 @@ public class GameManager : MonoBehaviour
         }
         foreach (Transform child in questionViewParent)
         {
+            child.gameObject.SetActive(false);
             Destroy(child.gameObject);
         }
         autoQuestionScroll.questionItems.Clear();
@@ -127,6 +147,12 @@ public class GameManager : MonoBehaviour
                 question.answer.Length
             );
             autoQuestionScroll.questionItems.Add(_questionView.GetComponent<RectTransform>());
+            // Yeni sistemde sorular sirayla cevaplanir. Eski satir tiklamasi slotlari temizleyebilir.
+            if (swipeKeyboard && _questionView.TryGetComponent<Button>(out var rowButton))
+            {
+                rowButton.transition = Selectable.Transition.None;
+                rowButton.interactable = false;
+            }
             
         }
         
@@ -144,11 +170,12 @@ public class GameManager : MonoBehaviour
     }
     public void SelectQuestionPanel(int index)
     {
+        if (swipeKeyboard || inputLocked || index < 0 || index >= currentQuestionViewList.Count) return;
         currentQuestionViewList[currentQuestionIndex].ShowBg(false);
         currentQuestionIndex = index;
         currentInput = "";
         autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
-
+        questionText.text = currentLevel.questions[currentQuestionIndex].question;
         for (int i = 0; i < currentQuestionViewList.Count; i++)
         {
             currentQuestionViewList[i].CloseAllSlotsEffect();
@@ -157,6 +184,7 @@ public class GameManager : MonoBehaviour
     }
     public void OnKeyboardLetterPressed(string letter)
     {
+        if (swipeKeyboard) return; // Eski klavye icin geriye uyumluluk.
         if (inputLocked)
             return;
 
@@ -202,6 +230,7 @@ public class GameManager : MonoBehaviour
 
     public void OnBackspacePressed()
     {
+        if (swipeKeyboard) return; // Geri surukleme ile son harf kaldirilir.
         if (inputLocked)
             return;
 
@@ -246,7 +275,7 @@ public class GameManager : MonoBehaviour
 
         if (normalizedInput == normalizedAnswer)
         {
-            CorrectAnswerRoutine(question);
+            CorrectAnswerRoutine(question).Forget();
         }
         else
         {
@@ -255,68 +284,112 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    private async void CorrectAnswerRoutine(QuestionData question)
+    public bool CanStartSwipe()
     {
-        if (currentQuestionViewList[currentQuestionIndex].isCompletedQuestion)
-            return;
-        inputLocked = true;
-        currentInput ="";
-       await currentQuestionViewList[currentQuestionIndex].PlayCorrectAnimation();
-
-        if (correctAnswerEffect != null)
-            correctAnswerEffect.Play();
-
-        for (int i = 0; i < question.secretRevealIndices.Length;)
-        {
-            SecretKeyAnimation.Instance.SpawnSecretLetterBox(
-    question.answer[question.secretRevealIndices[i]].ToString(),
-    currentQuestionViewList[currentQuestionIndex].slots[question.secretRevealIndices[i]].RectTransform,
-    GetSecretBoxIndex(question.answer[question.secretRevealIndices[i]].ToString()),
-    () =>
-    {
-        secretSlots[GetSecretBoxIndex(question.answer[question.secretRevealIndices[i]].ToString())].Reveal();
-        i++;
-    });
-            await UniTask.Delay(1000);
-        }
-        
-
-        //secretPhraseView.RevealLetters(question.secretRevealIndices);
-
-        await UniTask.Delay(700);
-        inputLocked = false;
-        currentQuestionViewList[currentQuestionIndex].ShowBg(false);
-
-        currentQuestionIndex++;
-        if (currentQuestionIndex >= currentLevel.questions.Length)
-            currentQuestionIndex = currentLevel.questions.Length - 1;
-
-            correctAnswerCount++;
-        if (correctAnswerCount >= currentLevel.questions.Length)
-            inputLocked = true;
-        else
-            currentQuestionViewList[currentQuestionIndex].ShowBg(true);
-
-        //autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
-
-       
-        if(correctAnswerCount >= currentLevel.questions.Length)
-            CompleteLevel();
-        
-            
+        return !inputLocked && !levelCompleted && currentLevel != null &&
+            (!swipeKeyboard || swipeKeyboard.IsReady) &&
+            GameArea.activeInHierarchy && currentQuestionViewList != null &&
+            currentQuestionIndex >= 0 && currentQuestionIndex < currentQuestionViewList.Count &&
+            currentQuestionViewList[currentQuestionIndex] != null &&
+            !currentQuestionViewList[currentQuestionIndex].isCompletedQuestion;
     }
-    int GetSecretBoxIndex(string letter)
+
+    // Parmağın kalktığı anda çağrılır. Yanlış cevaplar üst slotlara hiç yazılmaz.
+    public async UniTask SubmitSwipeAnswerAsync(string word, WordSwipeKeyboard keyboard, CancellationToken token)
     {
-        for(int i=0;i<currentLevel.secretPhrase.Length;i++)
+        if (!CanStartSwipe()) return;
+        int myVersion = levelVersion;
+        int questionIndex = currentQuestionIndex;
+        var question = currentLevel.questions[questionIndex];
+        var view = currentQuestionViewList[questionIndex];
+        string answer = NormalizeText(question.answer);
+        string submitted = NormalizeText(word);
+        inputLocked = true;
+        currentInput = submitted;
+        try
         {
-            if(currentLevel.secretPhrase[i].ToString().ToUpper(trCulture) == letter.ToUpper(trCulture) && secretSlots[i].IsRevealed==false)
+            if (submitted != answer || answer.Length != view.slots.Length)
             {
-                return i;
-                
+                await keyboard.ShowWrongAsync(token);
+                return;
+            }
+            await keyboard.FlyLettersAsync(view, answer, token);
+            token.ThrowIfCancellationRequested();
+            if (myVersion != levelVersion || levelCompleted || !view) return;
+            // Uçuş tamamlanmadan gerçek kutulara dokunma; ipuçlarını koru.
+            for (int i = 0; i < answer.Length; i++)
+                if (!view.slots[i].isHaveLetter && !view.slots[i].isUseHint)
+                    view.SetSlotLetter(i, answer[i].ToString());
+            keyboard.ClearVisuals();
+            await CorrectAnswerRoutine(question);
+        }
+        finally
+        {
+            if (myVersion == levelVersion && !levelCompleted && questionIndex == currentQuestionIndex)
+            {
+                currentInput = "";
+                inputLocked = false;
             }
         }
-        return 0;
     }
+
+    private async UniTask CorrectAnswerRoutine(QuestionData question)
+    {
+        int myVersion = levelVersion;
+        int index = currentQuestionIndex;
+        var view = currentQuestionViewList[index];
+        if (view.isCompletedQuestion || levelCompleted) return;
+        inputLocked = true;
+        // Dogru cevabin tum giris yollari (swipe / ipucu / cevabi goster) burada tuketilir.
+        if (swipeKeyboard && !swipeKeyboard.ConsumeAnswer(question.answer))
+        {
+            Debug.LogError("Klavye sayaclari cevapla uyusmuyor: " + question.answer, this);
+            inputLocked = true;
+            return;
+        }
+        currentInput = "";
+        try
+        {
+            // Mevcut QuestionView.PlayCorrectAnimation(int) API'si korunur.
+            // Gizli harf olmayan sorularda 0 kullanilir; mevcut level verilerinde
+            // en az bir gecerli gizli harf indeksi bulunmasi beklenir.
+            int secretIndexForAnimation = 0;
+            if (question.secretRevealIndices != null && question.secretRevealIndices.Length > 0)
+                secretIndexForAnimation = Mathf.Clamp(question.secretRevealIndices[0], 0, view.slots.Length - 1);
+            await view.PlayCorrectAnimation(secretIndexForAnimation);
+            if (myVersion != levelVersion || levelCompleted || !view) return;
+            if (correctAnswerEffect != null) correctAnswerEffect.Play();
+            await UniTask.Delay(100 * view.slots.Length);
+            if (myVersion != levelVersion || levelCompleted || !view) return;
+            if (question.secretRevealIndices != null)
+                foreach (int secretIndex in question.secretRevealIndices)
+                    if (secretIndex >= 0 && secretIndex < view.slots.Length && view.slots[secretIndex].isHaveLetter)
+                    {
+                        view.slots[secretIndex].ChangeColor(view.pinkSlotSprite);
+                        view.slots[secretIndex].letterText.color = Color.white;
+                    }
+            await UniTask.Delay(700);
+            if (myVersion != levelVersion || levelCompleted || !view) return;
+            view.ShowBg(false);
+            correctAnswerCount++;
+            if (correctAnswerCount >= currentLevel.questions.Length)
+            {
+                if (swipeKeyboard && swipeKeyboard.RemainingTotal != 0)
+                    Debug.LogError("Level sonunda tum klavye sayaclari sifir olmali.", this);
+                CompleteLevel();
+                return;
+            }
+            currentQuestionIndex = Mathf.Min(index + 1, currentLevel.questions.Length - 1);
+            questionText.text = currentLevel.questions[currentQuestionIndex].question;
+            currentQuestionViewList[currentQuestionIndex].ShowBg(true);
+            // Yeni soruda klavye degismez. Kalan sayaclarla devam edilir.
+        }
+        finally
+        {
+            if (myVersion == levelVersion && !levelCompleted) inputLocked = false;
+        }
+    }
+
     private IEnumerator WrongAnswerRoutine()
     {
         inputLocked = true;
@@ -331,13 +404,11 @@ public class GameManager : MonoBehaviour
 
         inputLocked = false;
     }
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.A))
-            CompleteLevel();
-    }
     public void CompleteLevel()
     {
+        if (levelCompleted) return;
+        levelCompleted = true;
+        if (swipeKeyboard) swipeKeyboard.CancelSelection();
         levelAnalytics.CompleteLevel(); // Medeniyet ve level indeksleri ilerletilmeden GA Complete olayını yalnızca bir kez kaydeder.
         inputLocked = true;
 
@@ -356,15 +427,19 @@ public class GameManager : MonoBehaviour
             interstitialAdsShowCount = 0;
         }
 
+        string title =
+            levelDataPool[CivilizationIndex]
+            .civilization
+            .ToString()+" . Bölüm "+currentLevel.levelNumber;
         // Level Complete panel
         levelCompletePanel.Init(
+            title,
             currentLevel.goldReward,
             currentLevel.secretPhrase,
             currentLevel.littleDescription,
             currentLevel.completionInfo,
-            currentLevel.secretPhrasePicture,
-            levelDataPool[CivilizationIndex].TreasureDiscoveryPicture,
-            levelDataPool[CivilizationIndex].treasureDiscoveryText
+            currentLevel.secretPhrasePicture
+            
         );
 
         levelCompletePanel.gameObject.SetActive(true);
@@ -478,15 +553,23 @@ public class GameManager : MonoBehaviour
 
     public void ForceSetInput(string answer)
     {
-        if (inputLocked || currentQuestionViewList[currentQuestionIndex].isCompletedQuestion) return;
+        if (inputLocked || levelCompleted || (swipeKeyboard && (swipeKeyboard.IsBusy || !CanStartSwipe())) || currentQuestionViewList[currentQuestionIndex].isCompletedQuestion) return;
         currentInput = NormalizeText(answer);
-        currentQuestionViewList[currentQuestionIndex].FillAnswer(answer);
+        if (swipeKeyboard)
+        {
+            var view = currentQuestionViewList[currentQuestionIndex];
+            if (currentInput != NormalizeText(GetCurrentQuestion().answer) || currentInput.Length != view.slots.Length) return;
+            for (int i = 0; i < currentInput.Length; i++)
+                if (!view.slots[i].isHaveLetter && !view.slots[i].isUseHint)
+                    view.SetSlotLetter(i, currentInput[i].ToString());
+        }
+        else currentQuestionViewList[currentQuestionIndex].FillAnswer(answer);
         SoundManager.Instance.PlayshowAnswerClick();
         CheckAnswer();
     }
     public void AddRandomLetter()
     {
-        if (inputLocked)
+        if (inputLocked || levelCompleted || (swipeKeyboard && (swipeKeyboard.IsBusy || !CanStartSwipe())))
             return;
 
         Vibration.VibratePop();
@@ -565,9 +648,6 @@ public class GameManager : MonoBehaviour
     }
     public string NormalizeText(string value)
     {
-        return value
-            .Trim()
-            .ToUpper(trCulture)
-            .Replace(" ", "");
+        return LevelData.NormalizeKeyboardText(value);
     }
 }

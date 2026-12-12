@@ -3,17 +3,11 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-public class CivilizationLevelSelect : MonoBehaviour, IPanel
+public class CivilizationLevelSelect : MonoBehaviour
 {
     public static CivilizationLevelSelect Instance;
 
-    [SerializeField] private TopPanel topPanel;
-    [SerializeField] private CanvasGroup myCanvasGroup;
-    [SerializeField] private Button levelStartButton;
-    [SerializeField] private TextMeshProUGUI levelText;
-    [SerializeField] private TextMeshProUGUI civilizationNameText;
-    [SerializeField] private Image menuBackground;
-    [SerializeField] private Sprite[] menuBgSprites;
+    
     [Space(10)]
     [Header("Data Info")]
     [SerializeField] private string civilizationName;
@@ -22,33 +16,21 @@ public class CivilizationLevelSelect : MonoBehaviour, IPanel
 
     bool isClicableStartButton = true;
 
-    public void ShowTopArea()
-    {
-        //topPanel.OnInfoPanel?.Invoke(true, civilizationName);
-        topPanel.ShowCivilizationArea(true, civilizationName);
-    }
+   
 
     private void Awake()
     {
         Instance = this;
-        int index = PlayerPrefs.GetInt(SaveData.civilization, 0);
-
-        civilizationName = PlayerPrefs.GetString(SaveData.civilizationNameKey, "Egypt");
-        civilizationNameText.text = civilizationName;
-        menuBackground.sprite = menuBgSprites[index];
+       
     }
-    void Start()
-    {
-        levelStartButton.onClick.RemoveAllListeners();
-        levelStartButton.onClick.AddListener(LoadLevel);
-    }
+    
     public void GetCivilizationData(
     string _civilizationName,
     int currentLevel,
     int civilizationIndex
 )
     {
-        menuBackground.sprite = menuBgSprites[civilizationIndex];
+        // menuBackground.sprite = menuBgSprites[civilizationIndex];
         civilizationName =
             _civilizationName;
 
@@ -59,28 +41,17 @@ public class CivilizationLevelSelect : MonoBehaviour, IPanel
                 10
             );
 
-        civilizationLevel =
-            civilizationIndex;
+        
 
-        levelText.text =
-            "Seviye " +
-            levelIndex;
+      
 
-        civilizationNameText.text = civilizationName;
+      
 
-        isClicableStartButton = true;
-
-        ShowTopArea();
-        OpenPanel();
-        myCanvasGroup.blocksRaycasts =
-            true;
+       
+       
     }
-    public void OpenPanel()
-    {
-        LeanTween.value(0, 1, 0.3f).setOnUpdate((float value) => myCanvasGroup.alpha = value);
-        myCanvasGroup.blocksRaycasts = true;
-    }
-    void LoadLevel()
+    
+   public void LoadLevel()
     {
         if (isClicableStartButton == false)
             return;

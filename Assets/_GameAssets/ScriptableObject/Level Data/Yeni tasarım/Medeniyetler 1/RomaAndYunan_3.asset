@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: RomaAndYunan_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 15
+  LevelBackground: {fileID: 21300000, guid: d738c595f90c47b4e91979eee58cbd7c, type: 3}
+  secretPhrase: "T\u0130YATRO"
+  completionInfo: "<b>T\u0130YATRO</b>, Antik Yunan\u2019da a\xE7\u0131k hava sahnelerinde
+    geli\u015Fen bir g\xF6steri sanat\u0131d\u0131r. Atina\u2019daki Dionysos Tiyatrosu\u2019nda
+    d\xFCzenlenen \u015Fenliklerde tragedya ve komedya yazarlar\u0131 oyunlar\u0131yla
+    yar\u0131\u015F\u0131rd\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: faaa9f5c38a1947438f04705106e75f0, type: 3}
+  littleDescription: Tiyatro Nedir?
+  questions:
+  - question: "Romal\u0131 yazar Cicero\u2019nun eserlerini kaleme ald\u0131\u011F\u0131
+      dil."
+    answer: "LAT\u0130NCE"
+    secretRevealIndices: 02000000
+  - question: "\xDCzerinde Parthenon y\xFCkselen Akropolis\u2019in bulundu\u011Fu
+      kent."
+    answer: "AT\u0130NA"
+    secretRevealIndices: 02000000
+  - question: "Myron\u2019un Disk Atan adl\u0131 eseri hangi sanat dal\u0131na ait?"
+    answer: HEYKEL
+    secretRevealIndices: 02000000
+  - question: "Ad\u0131n\u0131 antik Traklardan alan, Edirne\u2019yi de kapsayan
+      b\xF6lge."
+    answer: TRAKYA
+    secretRevealIndices: 02000000
+  - question: "Aristoteles\u2019in de inceledi\u011Fi, s\xF6zle ikna etme sanat\u0131."
+    answer: "RETOR\u0130K"
+    secretRevealIndices: 02000000
+  - question: "Antik \xE7a\u011Fda yaz\u0131 yazmak i\xE7in inceltilen hayvan derisi."
+    answer: "PAR\u015E\xD6MEN"
+    secretRevealIndices: 02000000
+  - question: "Demokritos\u2019a g\xF6re maddeyi olu\u015Fturan b\xF6l\xFCnemez par\xE7ac\u0131k."
+    answer: ATOM
+    secretRevealIndices: 02000000
+  goldReward: 10

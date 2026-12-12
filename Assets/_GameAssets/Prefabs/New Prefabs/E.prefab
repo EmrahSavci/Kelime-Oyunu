@@ -34,8 +34,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 1.3}
-  m_SizeDelta: {x: 103.41, y: 125.31}
+  m_AnchoredPosition: {x: 0.52, y: -6.77}
+  m_SizeDelta: {x: 110.8, y: 133}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1698857346026275571
 CanvasRenderer:
@@ -65,8 +65,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: dfc37fdd69789824488681ae09fdfa73, type: 3}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 9d44aa33e35c459489130baff46e4aa8, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -74,7 +74,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 15
+  m_PixelsPerUnitMultiplier: 9.8
 --- !u!1 &5573465307781559090
 GameObject:
   m_ObjectHideFlags: 0
@@ -184,9 +184,9 @@ MonoBehaviour:
     m_FadeDuration: 0.1
   m_SpriteState:
     m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 21300000, guid: 1c7b361d02dddcd4cbaeef9a61439fa5, type: 3}
+    m_PressedSprite: {fileID: 21300000, guid: 7ca2f985d49091e47b63f9e7e3cfab97, type: 3}
     m_SelectedSprite: {fileID: 0}
-    m_DisabledSprite: {fileID: 21300000, guid: a42b8df2813db6b4699cb2e4f77a2683, type: 3}
+    m_DisabledSprite: {fileID: 21300000, guid: 9d44aa33e35c459489130baff46e4aa8, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -210,7 +210,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ade5f3c871bc50340a25a387d3425b2a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeyboardKey
-  letter: E
+  letter: Q
   letterText: {fileID: 7364640039199638875}
   button: {fileID: 4442175221119025914}
 --- !u!1 &7597805049840350903
@@ -247,8 +247,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 75.63, y: 86.05}
+  m_AnchoredPosition: {x: 0, y: -5.56}
+  m_SizeDelta: {x: 75.63, y: 89.92}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4346380958361332167
 CanvasRenderer:
@@ -278,10 +278,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: e
+  m_text: q
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: fc325d3c6b3825e4d975b5b3939a9b1a, type: 2}
-  m_sharedMaterial: {fileID: 1346847360449771246, guid: fc325d3c6b3825e4d975b5b3939a9b1a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e2fa80876bdf81c43b622c4427fe85a9, type: 2}
+  m_sharedMaterial: {fileID: -108979025088322375, guid: e2fa80876bdf81c43b622c4427fe85a9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

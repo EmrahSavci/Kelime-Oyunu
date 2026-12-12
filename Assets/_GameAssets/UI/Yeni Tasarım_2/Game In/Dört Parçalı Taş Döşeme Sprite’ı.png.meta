@@ -1,0 +1,344 @@
+fileFormatVersion: 2
+guid: 2bb1acf92a1285a439029291f660a548
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3831689083023780291
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_0"
+  - first:
+      213: -7511827605576815937
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_1"
+  - first:
+      213: -6251663331019372996
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_2"
+  - first:
+      213: -2714421319164742224
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_3"
+  - first:
+      213: 4537611804683373549
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_4"
+  - first:
+      213: 2223731877676349680
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_5"
+  - first:
+      213: 9107179361648643452
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_6"
+  - first:
+      213: -2828598807142876702
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_7"
+  - first:
+      213: 8921137658429223531
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_8"
+  - first:
+      213: -6441123270660004145
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_9"
+  - first:
+      213: 5237104860735530260
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_10"
+  - first:
+      213: 3456667269101949408
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_11"
+  - first:
+      213: 4090622830997367782
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_12"
+  - first:
+      213: -3118406437632306258
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_13"
+  - first:
+      213: 8292693550499794975
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_14"
+  - first:
+      213: -6144375164757815316
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_15"
+  - first:
+      213: 4779432516882808997
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_16"
+  - first:
+      213: 2270535570625378864
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_17"
+  - first:
+      213: -7390930793736802418
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_18"
+  - first:
+      213: 6785021808732503480
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_19"
+  - first:
+      213: -2589804056971709536
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_20"
+  - first:
+      213: 8081997766197026938
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_21"
+  - first:
+      213: 3386415515062769810
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_22"
+  - first:
+      213: 2971022672393818740
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_23"
+  - first:
+      213: 5333688315733490721
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_24"
+  - first:
+      213: -137091906330747510
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_25"
+  - first:
+      213: 5427742120972695742
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_26"
+  - first:
+      213: -3112352684156819849
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_27"
+  - first:
+      213: 1898718567975099243
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_28"
+  - first:
+      213: 4008352599842619382
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_29"
+  - first:
+      213: 8310130663873434115
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_30"
+  - first:
+      213: 520043761581574101
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_31"
+  - first:
+      213: 3862026180556444207
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_32"
+  - first:
+      213: -7308498468849532978
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_33"
+  - first:
+      213: 22973933716343630
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_34"
+  - first:
+      213: 1811716804940937302
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_35"
+  - first:
+      213: 7189417703762168101
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_36"
+  - first:
+      213: -3296233324669899811
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_37"
+  - first:
+      213: 4942201458399240883
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_38"
+  - first:
+      213: -8911777132440117928
+    second: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_39"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9ef5b7be4ec2530800000000000000
+      internalID: 3831689083023780291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaee939790a0c790800000000000000
+      internalID: -7511827605576815937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36414bb251ad39a0800000000000000
+      internalID: -6251663331019372996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5307c1130745ad0800000000000000
+      internalID: -2714421319164742224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2f46df0e8b16197479ce3c27b6632384
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":627.0,"y":627.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_0": 3831689083023780291
+      "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_1": -7511827605576815937
+      "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_2": -6251663331019372996
+      "D\xF6rt Par\xE7al\u0131 Ta\u015F D\xF6\u015Feme Sprite\u2019\u0131_3": -2714421319164742224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

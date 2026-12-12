@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Uzay
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: b264a8d7e2f2e5c4d875cbafe5a501fe, type: 2}
+  CivilizationName: Uzay
+  civilization: 1
+  backgroundSprite: {fileID: 21300000, guid: 5e782e9a4b9437a45b5ca57bf0a0c904, type: 3}
+  TreasureDiscoveryPicture: {fileID: 0}
+  treasureDiscoveryText: 
+  ambienceSound: {fileID: 8300000, guid: 1f8f57a7d4f85ad4eb04b3c39d92622c, type: 3}

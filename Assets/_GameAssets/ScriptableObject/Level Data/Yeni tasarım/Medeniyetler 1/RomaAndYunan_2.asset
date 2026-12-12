@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: RomaAndYunan_2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 14
+  LevelBackground: {fileID: 21300000, guid: d738c595f90c47b4e91979eee58cbd7c, type: 3}
+  secretPhrase: SENATO
+  completionInfo: "<b>SENATO</b>, Antik Roma\u2019n\u0131n y\xF6netiminde etkili
+    bir meclisti. Cumhuriyet d\xF6neminde devlet g\xF6revlilerine dan\u0131\u015Fmanl\u0131k
+    yapar ve Roma siyasetini y\xF6nlendirmede \xF6nemli rol oynard\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: fcc1ae42b80fea940af901cbc3c4978e, type: 3}
+  littleDescription: Senato Nedir?
+  questions:
+  - question: "Antik evlerde su ta\u015F\u0131maya yarayan dar boyunlu toprak kap."
+    answer: "TEST\u0130"
+    secretRevealIndices: 02000000
+  - question: "Kolezyum\u2019da gladyat\xF6rlerin d\xF6v\xFC\u015Ft\xFC\u011F\xFC
+      kum kapl\u0131 alan."
+    answer: ARENA
+    secretRevealIndices: 02000000
+  - question: "Roma Cumhuriyeti\u2019nde bir y\u0131ll\u0131\u011F\u0131na se\xE7ilen
+      iki y\xF6neticiden her biri."
+    answer: "KONS\xDCL"
+    secretRevealIndices: 02000000
+  - question: "Atina\u2019da Akademia\u2019y\u0131 kuran, Aristoteles\u2019in hocas\u0131."
+    answer: PLATON
+    secretRevealIndices: 02000000
+  - question: "Roma Forumu\u2019nda toplulu\u011Fa seslenen usta konu\u015Fmac\u0131."
+    answer: "HAT\u0130P"
+    secretRevealIndices: 02000000
+  - question: "Antik Yunan meydan\u0131n\u0131n kenar\u0131ndaki \xFCst\xFC \xF6rt\xFCl\xFC,
+      s\xFCtunlu ge\xE7it."
+    answer: STOA
+    secretRevealIndices: 02000000
+  goldReward: 10

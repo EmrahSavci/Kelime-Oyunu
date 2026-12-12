@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Egypt_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 3
+  LevelBackground: {fileID: 21300000, guid: 34282777bb9d05e46bd18d1636d29674, type: 3}
+  secretPhrase: SAKKARA
+  completionInfo: "<b>SAKKARA</b>, Antik M\u0131s\u0131r\u2019\u0131n Memfis kenti
+    yak\u0131n\u0131ndaki geni\u015F bir mezarl\u0131k alan\u0131d\u0131r. Buradaki
+    en tan\u0131nm\u0131\u015F yap\u0131, Firavun Zoser i\xE7in in\u015Fa edilen
+    Basamakl\u0131 Piramit\u2019tir."
+  secretPhrasePicture: {fileID: 21300000, guid: 30b84377c39ee4149a6364186740141d, type: 3}
+  littleDescription: Sakkara Nedir?
+  questions:
+  - question: "Uzun s\xF6zc\xFC\u011F\xFCn\xFCn kar\u015F\u0131t anlaml\u0131s\u0131."
+    answer: KISA
+    secretRevealIndices: 02000000
+  - question: "Bir metindeki s\xF6z veya ifade."
+    answer: "\u0130BARE"
+    secretRevealIndices: 02000000
+  - question: "Kal\u0131c\u0131, yok olmayan anlam\u0131ndaki s\xF6zc\xFCk."
+    answer: "BAK\u0130"
+    secretRevealIndices: 02000000
+  - question: "Seyrek s\xF6zc\xFC\u011F\xFCn\xFCn kar\u015F\u0131t anlaml\u0131s\u0131."
+    answer: SIK
+    secretRevealIndices: 02000000
+  - question: "Ekin bi\xE7mek i\xE7in kullan\u0131lan kavisli el aleti."
+    answer: ORAK
+    secretRevealIndices: 02000000
+  - question: "Bitkilerin kontroll\xFC ko\u015Fullarda yeti\u015Ftirildi\u011Fi caml\u0131
+      yap\u0131."
+    answer: SERA
+    secretRevealIndices: 02000000
+  - question: "G\xF6\xE7ebelerin bir arada kurdu\u011Fu \xE7ad\u0131r toplulu\u011Fu."
+    answer: OBA
+    secretRevealIndices: 02000000
+  keyboardLetters:
+  - O
+  - R
+  - E
+  - B
+  - A
+  - S
+  - "\u0130"
+  - K
+  - I
+  goldReward: 10

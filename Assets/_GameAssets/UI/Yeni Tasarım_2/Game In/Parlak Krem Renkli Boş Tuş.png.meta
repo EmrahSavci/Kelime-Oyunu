@@ -1,0 +1,2782 @@
+fileFormatVersion: 2
+guid: 9d44aa33e35c459489130baff46e4aa8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7630609789849873003
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_0"
+  - first:
+      213: -804405258466507663
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_1"
+  - first:
+      213: 1848563502054667113
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_2"
+  - first:
+      213: 2984291431404115495
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_3"
+  - first:
+      213: -3592438623454104707
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_4"
+  - first:
+      213: -2571607082745013767
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_5"
+  - first:
+      213: 2513240186329978067
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_6"
+  - first:
+      213: -2836642257017986655
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_7"
+  - first:
+      213: -7671323119209722761
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_8"
+  - first:
+      213: -5048747360734583889
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_9"
+  - first:
+      213: -5442449060311513258
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_10"
+  - first:
+      213: 2554424603822374213
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_11"
+  - first:
+      213: -8759776337789184584
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_12"
+  - first:
+      213: 5686336100088492516
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_13"
+  - first:
+      213: 3505617253046057022
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_14"
+  - first:
+      213: -7597181121782679781
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_15"
+  - first:
+      213: 5682375851733609469
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_16"
+  - first:
+      213: 1569895441467293359
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_17"
+  - first:
+      213: -8182477791794546191
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_18"
+  - first:
+      213: -209481772208313610
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_19"
+  - first:
+      213: -516968656135758919
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_20"
+  - first:
+      213: 627589470717998903
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_21"
+  - first:
+      213: 7452789008920190570
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_22"
+  - first:
+      213: 8782129715396982818
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_23"
+  - first:
+      213: -2637036409768005451
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_24"
+  - first:
+      213: 6525152261205183198
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_25"
+  - first:
+      213: -5822334343466877642
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_26"
+  - first:
+      213: -832621429910867396
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_27"
+  - first:
+      213: -789489655704158916
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_28"
+  - first:
+      213: 8015528014379545848
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_29"
+  - first:
+      213: -3200695123173039307
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_30"
+  - first:
+      213: 2905930698500147139
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_31"
+  - first:
+      213: 6041076118760853303
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_32"
+  - first:
+      213: 5320606613266675191
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_33"
+  - first:
+      213: -8596308237956917656
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_34"
+  - first:
+      213: 194513031292662260
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_35"
+  - first:
+      213: 828092481334771936
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_36"
+  - first:
+      213: 5026314555779914838
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_37"
+  - first:
+      213: -6147297991306760102
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_38"
+  - first:
+      213: -4640592755243581602
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_39"
+  - first:
+      213: 6812688396834772947
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_40"
+  - first:
+      213: -5817006423221232406
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_41"
+  - first:
+      213: 6559021648959027602
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_42"
+  - first:
+      213: 4056546224771235226
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_43"
+  - first:
+      213: -7294953662379092396
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_44"
+  - first:
+      213: 98228241480109912
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_45"
+  - first:
+      213: 6303444598073671793
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_46"
+  - first:
+      213: 7180718139878383850
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_47"
+  - first:
+      213: 3006615594667653475
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_48"
+  - first:
+      213: 3369924025609091994
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_49"
+  - first:
+      213: -5975036277768037779
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_50"
+  - first:
+      213: -1907351839534292561
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_51"
+  - first:
+      213: -3064874845296223092
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_52"
+  - first:
+      213: 3220082485917756451
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_53"
+  - first:
+      213: -917757117281424550
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_54"
+  - first:
+      213: 4344953671887318827
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_55"
+  - first:
+      213: -5939040256706400136
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_56"
+  - first:
+      213: 5803075266517750465
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_57"
+  - first:
+      213: 7341025224065677253
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_58"
+  - first:
+      213: -2814074594036724743
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_59"
+  - first:
+      213: 2264756961769528364
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_60"
+  - first:
+      213: -4389480750773250782
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_61"
+  - first:
+      213: -2443933829371645694
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_62"
+  - first:
+      213: -5168171198647635604
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_63"
+  - first:
+      213: 8342750856052878865
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_64"
+  - first:
+      213: -1831631218451420798
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_65"
+  - first:
+      213: 4050038709159719894
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_66"
+  - first:
+      213: 7573909300885366147
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_67"
+  - first:
+      213: -5729981890401646603
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_68"
+  - first:
+      213: 4088256837505058959
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_69"
+  - first:
+      213: 6182754097286059326
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_70"
+  - first:
+      213: 3430230545352836365
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_71"
+  - first:
+      213: 3344781095773994853
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_72"
+  - first:
+      213: 3077219489283649677
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_73"
+  - first:
+      213: 2517740491346296256
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_74"
+  - first:
+      213: -2968783189872364633
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_75"
+  - first:
+      213: -1948572617215165161
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_76"
+  - first:
+      213: -384674379034331881
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_77"
+  - first:
+      213: -1695523684339630330
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_78"
+  - first:
+      213: 993741173087937284
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_79"
+  - first:
+      213: 2187452969946763509
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_80"
+  - first:
+      213: -7725681432383781094
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_81"
+  - first:
+      213: 6760338435592995399
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_82"
+  - first:
+      213: 8385625351130931334
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_83"
+  - first:
+      213: 9178478956643150623
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_84"
+  - first:
+      213: -5015183183318114966
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_85"
+  - first:
+      213: -8940971774272613972
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_86"
+  - first:
+      213: 3740517180590204253
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_87"
+  - first:
+      213: -6390982593647219248
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_88"
+  - first:
+      213: 8714678760966526506
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_89"
+  - first:
+      213: 3388858759536435709
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_90"
+  - first:
+      213: 6832521581868545655
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_91"
+  - first:
+      213: -6661141125956147952
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_92"
+  - first:
+      213: -6006240771617669773
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_93"
+  - first:
+      213: -8373331155656161412
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_94"
+  - first:
+      213: 6779239112196286038
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_95"
+  - first:
+      213: -7934547864934632196
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_96"
+  - first:
+      213: -7023031523325351120
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_97"
+  - first:
+      213: -1629383915120191715
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_98"
+  - first:
+      213: -4580339436371112033
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_99"
+  - first:
+      213: -8693840315533856710
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_100"
+  - first:
+      213: -3343377188266590339
+    second: "Parlak Krem Renkli Bo\u015F Tu\u015F_101"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 420, y: 410, z: 420, w: 410}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1052
+        width: 164
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6aae97dc2f55e960800000000000000
+      internalID: 7630609789849873003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_1"
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1229
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174c5a9edad26d4f0800000000000000
+      internalID: -804405258466507663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_2"
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 996
+        width: 124
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96378b406ba67a910800000000000000
+      internalID: 1848563502054667113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_3"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1052
+        width: 73
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7269513de355a6920800000000000000
+      internalID: 2984291431404115495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_4"
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1156
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73ff930b18152ec0800000000000000
+      internalID: -3592438623454104707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_5"
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1155
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9da13bbf0df4cd0800000000000000
+      internalID: -2571607082745013767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_6"
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1162
+        width: 80
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d45f6d32a2d0e220800000000000000
+      internalID: 2513240186329978067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_7"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1015
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1a49b75e832a8d0800000000000000
+      internalID: -2836642257017986655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_8"
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1114
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c434a744cf98590800000000000000
+      internalID: -7671323119209722761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_9"
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1025
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa369ba560f3fe9b0800000000000000
+      internalID: -5048747360734583889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_10"
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1156
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65749fb3a698874b0800000000000000
+      internalID: -5442449060311513258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_11"
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1156
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54db95ca4a3237320800000000000000
+      internalID: 2554424603822374213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_12"
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1076
+        width: 47
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5143205d50f6680800000000000000
+      internalID: -8759776337789184584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_13"
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1160
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e131473e8ce9ee40800000000000000
+      internalID: 5686336100088492516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_14"
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1154
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e387a4e615476a030800000000000000
+      internalID: 3505617253046057022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_15"
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1052
+        width: 116
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17f6d57504619690800000000000000
+      internalID: -7597181121782679781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_16"
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1153
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbe6da0bbadbde40800000000000000
+      internalID: 5682375851733609469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_17"
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1050
+        width: 124
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faeb92b169369c510800000000000000
+      internalID: 1569895441467293359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_18"
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1039
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9309d0dcff17e80800000000000000
+      internalID: -8182477791794546191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_19"
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1028
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faaa942075c71df0800000000000000
+      internalID: -209481772208313610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_20"
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1060
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb540b0fbb53d8f0800000000000000
+      internalID: -516968656135758919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_21"
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1026
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737fbea6c45a5b800800000000000000
+      internalID: 627589470717998903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_22"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1032
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e9f96fd10ad6760800000000000000
+      internalID: 7452789008920190570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_23"
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1030
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b3a9427460e970800000000000000
+      internalID: 8782129715396982818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_24"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1034
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0b1006b5d576bd0800000000000000
+      internalID: -2637036409768005451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_25"
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 1034
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edac87ae86ffd8a50800000000000000
+      internalID: 6525152261205183198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_26"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 1163
+        height: 1031
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d791e33c9e23fa0800000000000000
+      internalID: -5822334343466877642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_27"
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1020
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32f8cd883fe174f0800000000000000
+      internalID: -832621429910867396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_28"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 886
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d78ed475b2b05f0800000000000000
+      internalID: -789489655704158916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_29"
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 851
+        width: 88
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4f840d240ec3f60800000000000000
+      internalID: 8015528014379545848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_30"
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 907
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53322f45eb8d493d0800000000000000
+      internalID: -3200695123173039307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_31"
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 821
+        width: 180
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c70102f290f35820800000000000000
+      internalID: 2905930698500147139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_32"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 690
+        width: 5
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f06d719b636d350800000000000000
+      internalID: 6041076118760853303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_33"
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 690
+        width: 100
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5ba55668796d940800000000000000
+      internalID: 5320606613266675191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_34"
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 730
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86650d8e337c3b880800000000000000
+      internalID: -8596308237956917656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_35"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 675
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f13266429c03b200800000000000000
+      internalID: 194513031292662260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_36"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 585
+        width: 11
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0812f69b9fd7b00800000000000000
+      internalID: 828092481334771936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_37"
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 641
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c13aa357e01c540800000000000000
+      internalID: 5026314555779914838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_38"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 578
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5030b3fb0960baa0800000000000000
+      internalID: -6147297991306760102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_39"
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 552
+        width: 54
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f747cd97d499fb0800000000000000
+      internalID: -4640592755243581602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_40"
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 393
+        width: 51
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d713c270088b8e50800000000000000
+      internalID: 6812688396834772947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_41"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 463
+        width: 23
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec9bb75a77d54fa0800000000000000
+      internalID: -5817006423221232406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_42"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 535
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299bc444073560b50800000000000000
+      internalID: 6559021648959027602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_43"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 12
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9df0768c4fbb4830800000000000000
+      internalID: 4056546224771235226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_44"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 401
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45695fc5b4e13ca90800000000000000
+      internalID: -7294953662379092396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_45"
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 356
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f4550b01afc5100800000000000000
+      internalID: 98228241480109912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_46"
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 351
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170498107755a7750800000000000000
+      internalID: 6303444598073671793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_47"
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 369
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0a7a76a1907a360800000000000000
+      internalID: 7180718139878383850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_48"
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 361
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369b05024f4a9b920800000000000000
+      internalID: 3006615594667653475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_49"
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 344
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bfb72fb0064ce20800000000000000
+      internalID: 3369924025609091994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_50"
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 345
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a50979928641da0800000000000000
+      internalID: -5975036277768037779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_51"
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 324
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1eed68b99b785e0800000000000000
+      internalID: -1907351839534292561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_52"
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 321
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c961d01906775d0800000000000000
+      internalID: -3064874845296223092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_53"
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 288
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ca590d5f700bc20800000000000000
+      internalID: 3220082485917756451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_54"
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 238
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5baa5aa3c87343f0800000000000000
+      internalID: -917757117281424550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_55"
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 256
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f6f5218506c4c30800000000000000
+      internalID: 4344953671887318827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_56"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 230
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87035485a5a449da0800000000000000
+      internalID: -5939040256706400136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_57"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 232
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c255a9753aa88050800000000000000
+      internalID: 5803075266517750465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_58"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 234
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7fd9ffb8f80e560800000000000000
+      internalID: 7341025224065677253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_59"
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 234
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb4dfaf01662f8d0800000000000000
+      internalID: -2814074594036724743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_60"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 192
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c9dd025780e6f10800000000000000
+      internalID: 2264756961769528364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_61"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 192
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225debd738e6513c0800000000000000
+      internalID: -4389480750773250782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_62"
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 178
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2013eb57127651ed0800000000000000
+      internalID: -2443933829371645694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_63"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 160
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61f33e4da7f648b0800000000000000
+      internalID: -5168171198647635604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_64"
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 160
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e2e98a3b767c370800000000000000
+      internalID: 8342750856052878865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_65"
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 155
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289efa87c1db496e0800000000000000
+      internalID: -1831631218451420798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_66"
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 158
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3fb0a7fb0a43830800000000000000
+      internalID: 4050038709159719894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_67"
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 143
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385ac40816eeb1960800000000000000
+      internalID: 7573909300885366147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_68"
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 138
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7403554d30b70b0800000000000000
+      internalID: -5729981890401646603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_69"
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 131
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f880d06eee76cb830800000000000000
+      internalID: 4088256837505058959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_70"
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 138
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e359356081e8dc550800000000000000
+      internalID: 6182754097286059326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_71"
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 114
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d054371c180aa9f20800000000000000
+      internalID: 3430230545352836365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_72"
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 130
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ffc096fac0b6e20800000000000000
+      internalID: 3344781095773994853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_73"
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8039aa52da74ba20800000000000000
+      internalID: 3077219489283649677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_74"
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 124
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd305723afc0f220800000000000000
+      internalID: 2517740491346296256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_75"
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 103
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3b1880b63ccc6d0800000000000000
+      internalID: -2968783189872364633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_76"
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 113
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d36d3578745f4e0800000000000000
+      internalID: -1948572617215165161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_77"
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 108
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715f67bb0bc59aaf0800000000000000
+      internalID: -384674379034331881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_78"
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 105
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fbcae313a4878e0800000000000000
+      internalID: -1695523684339630330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_79"
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 114
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4032694f45a7acd00800000000000000
+      internalID: 993741173087937284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_80"
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 114
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0dc84f2e46b5e10800000000000000
+      internalID: 2187452969946763509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_81"
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 94
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a170fee6badd8c490800000000000000
+      internalID: -7725681432383781094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_82"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 103
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742c0f64dfb81dd50800000000000000
+      internalID: 6760338435592995399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_83"
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 55
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6806ba1f3d9bf5470800000000000000
+      internalID: 8385625351130931334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_84"
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 67
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bec1d3bf1806f70800000000000000
+      internalID: 9178478956643150623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_85"
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 63
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d9fc2677d766ab0800000000000000
+      internalID: -5015183183318114966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_86"
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 66
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1dfa7ea894be380800000000000000
+      internalID: -8940971774272613972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_87"
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 33
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d552351ce8cf8e330800000000000000
+      internalID: 3740517180590204253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_88"
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 38
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dde3f3213bae47a0800000000000000
+      internalID: -6390982593647219248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_89"
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 47
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a261d072922c0f870800000000000000
+      internalID: 8714678760966526506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_90"
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1e32c3615a70f20800000000000000
+      internalID: 3388858759536435709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_91"
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 21
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776f67fad2ef1de50800000000000000
+      internalID: 6832521581868545655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_92"
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 31
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01563ac207fde83a0800000000000000
+      internalID: -6661141125956147952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_93"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 39
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37db24437db85aca0800000000000000
+      internalID: -6006240771617669773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_94"
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7747608da3fbcb80800000000000000
+      internalID: -8373331155656161412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_95"
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656e4e9fd02b41e50800000000000000
+      internalID: 6779239112196286038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_96"
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 31
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4bc3181c2d2e190800000000000000
+      internalID: -7934547864934632196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_97"
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 29
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b62d50a0e298e90800000000000000
+      internalID: -7023031523325351120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_98"
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 38
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17968846f34369e0800000000000000
+      internalID: -1629383915120191715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_99"
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 27
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f0360ec8d5f60c0800000000000000
+      internalID: -4580339436371112033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_100"
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 31
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3072a28b46495780800000000000000
+      internalID: -8693840315533856710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Renkli Bo\u015F Tu\u015F_101"
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fb9374920f991d0800000000000000
+      internalID: -3343377188266590339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_0": 7630609789849873003
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_1": -804405258466507663
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_10": -5442449060311513258
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_100": -8693840315533856710
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_101": -3343377188266590339
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_11": 2554424603822374213
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_12": -8759776337789184584
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_13": 5686336100088492516
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_14": 3505617253046057022
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_15": -7597181121782679781
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_16": 5682375851733609469
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_17": 1569895441467293359
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_18": -8182477791794546191
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_19": -209481772208313610
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_2": 1848563502054667113
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_20": -516968656135758919
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_21": 627589470717998903
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_22": 7452789008920190570
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_23": 8782129715396982818
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_24": -2637036409768005451
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_25": 6525152261205183198
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_26": -5822334343466877642
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_27": -832621429910867396
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_28": -789489655704158916
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_29": 8015528014379545848
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_3": 2984291431404115495
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_30": -3200695123173039307
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_31": 2905930698500147139
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_32": 6041076118760853303
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_33": 5320606613266675191
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_34": -8596308237956917656
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_35": 194513031292662260
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_36": 828092481334771936
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_37": 5026314555779914838
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_38": -6147297991306760102
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_39": -4640592755243581602
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_4": -3592438623454104707
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_40": 6812688396834772947
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_41": -5817006423221232406
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_42": 6559021648959027602
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_43": 4056546224771235226
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_44": -7294953662379092396
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_45": 98228241480109912
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_46": 6303444598073671793
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_47": 7180718139878383850
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_48": 3006615594667653475
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_49": 3369924025609091994
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_5": -2571607082745013767
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_50": -5975036277768037779
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_51": -1907351839534292561
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_52": -3064874845296223092
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_53": 3220082485917756451
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_54": -917757117281424550
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_55": 4344953671887318827
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_56": -5939040256706400136
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_57": 5803075266517750465
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_58": 7341025224065677253
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_59": -2814074594036724743
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_6": 2513240186329978067
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_60": 2264756961769528364
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_61": -4389480750773250782
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_62": -2443933829371645694
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_63": -5168171198647635604
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_64": 8342750856052878865
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_65": -1831631218451420798
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_66": 4050038709159719894
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_67": 7573909300885366147
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_68": -5729981890401646603
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_69": 4088256837505058959
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_7": -2836642257017986655
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_70": 6182754097286059326
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_71": 3430230545352836365
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_72": 3344781095773994853
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_73": 3077219489283649677
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_74": 2517740491346296256
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_75": -2968783189872364633
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_76": -1948572617215165161
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_77": -384674379034331881
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_78": -1695523684339630330
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_79": 993741173087937284
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_8": -7671323119209722761
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_80": 2187452969946763509
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_81": -7725681432383781094
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_82": 6760338435592995399
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_83": 8385625351130931334
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_84": 9178478956643150623
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_85": -5015183183318114966
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_86": -8940971774272613972
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_87": 3740517180590204253
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_88": -6390982593647219248
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_89": 8714678760966526506
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_9": -5048747360734583889
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_90": 3388858759536435709
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_91": 6832521581868545655
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_92": -6661141125956147952
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_93": -6006240771617669773
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_94": -8373331155656161412
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_95": 6779239112196286038
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_96": -7934547864934632196
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_97": -7023031523325351120
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_98": -1629383915120191715
+      "Parlak Krem Renkli Bo\u015F Tu\u015F_99": -4580339436371112033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

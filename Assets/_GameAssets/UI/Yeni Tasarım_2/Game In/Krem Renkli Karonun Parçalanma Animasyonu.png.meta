@@ -1,0 +1,687 @@
+fileFormatVersion: 2
+guid: ab8e217f2a902174fadba0642ccc341b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6533931546896808818
+    second: "Krem Renkli Karonun Par\xE7alanma Animasyonu_0"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 666
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e844f7850efc255a0800000000000000
+      internalID: -6533931546896808818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_1"
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 666
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f942d635bc043488791540bd4efb36
+      internalID: -2003831980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_2"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 666
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5fedd1ce1a2ce488b6424b91f5a4b9
+      internalID: -1937428745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_3"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 666
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 361c9cfb1f7f09f4ea31a22eb9eee6ec
+      internalID: 763597451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_4"
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 666
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4475aaaffec022d4688f3c74ebdb533d
+      internalID: 2143952187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_5"
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 666
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93543f30eafa87b4aa07660ba00fb84e
+      internalID: 836711595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 445
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28432410d13afb48ad991fcba469755
+      internalID: 1432754100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_7"
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 445
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb3a472b26e557940972a45a99941ec3
+      internalID: -1156791923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_8"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 445
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a638de11bd579e47ba57ce40cd77ecd
+      internalID: 1687072059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_9"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 445
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a155bdc7a135a7b4da369d2007dd8637
+      internalID: 1339886769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_10"
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 445
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715e21da84681664983d0fdef0cffe53
+      internalID: 1842597177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_11"
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 445
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b677d69c8804fa748b845415c9f43364
+      internalID: 1818726459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_12"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e36f8a4566777c45a144ba895407d6d
+      internalID: -335029939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_13"
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 224
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b46cacbf93158ad4c8f98e5d5b385007
+      internalID: -1921189505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_14"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 224
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2818fd1a0badd847aa245c363a98dd3
+      internalID: 783446869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_15"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 224
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d7ff624b62c01c42993291925883df2
+      internalID: -1496590024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_16"
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 224
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ae93fd1926f6249bd12cbce6369d9c
+      internalID: 212215721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_17"
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 224
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae419c5fea4d6b04786a10f848ca8d3c
+      internalID: -921962853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_18"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8eb0e91dee8a747aa42bee4de4e00d
+      internalID: 420375763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_19"
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 3
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c42b33ad7ef05ce41841155fcdf4892e
+      internalID: -1109732550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_20"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 3
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d9dbbae291387c45b43599b9c0a59d6
+      internalID: 493115545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_21"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 3
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7efbfdc40159ca40bdf21ccbf5a6c89
+      internalID: 603699513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_22"
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 3
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0d5b18ebe7ef3d4ca18f5f1c6c15bc0
+      internalID: -1052430057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Krem Renkli Karonun Par\xE7alanma Animasyonu_23"
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 3
+        width: 295
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6160f90834a2f3b4cbb38cda6bbec177
+      internalID: 412776695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 134b22255d97ce940ad4d7c8d45ccb29
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":4.0},"gridSpriteSize":{"x":295.0,"y":221.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_0": -6533931546896808818
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_1": -2003831980
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_10": 1842597177
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_11": 1818726459
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_12": -335029939
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_13": -1921189505
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_14": 783446869
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_15": -1496590024
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_16": 212215721
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_17": -921962853
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_18": 420375763
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_19": -1109732550
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_2": -1937428745
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_20": 493115545
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_21": 603699513
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_22": -1052430057
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_23": 412776695
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_3": 763597451
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_4": 2143952187
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_5": 836711595
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_6": 1432754100
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_7": -1156791923
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_8": 1687072059
+      "Krem Renkli Karonun Par\xE7alanma Animasyonu_9": 1339886769
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

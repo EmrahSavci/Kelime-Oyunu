@@ -1,0 +1,384 @@
+{
+  "canvas": {
+    "width": 864,
+    "height": 1536,
+    "origin": "top-left",
+    "units": "px",
+    "x_axis": "right",
+    "y_axis": "down"
+  },
+  "layers": [
+    {
+      "file": "zemin/mavi_zemin.png",
+      "x": 0,
+      "y": 0,
+      "w": 864,
+      "h": 1536,
+      "z": 0,
+      "anchor": "stretch",
+      "role": "background"
+    },
+    {
+      "file": "zemin/pusula.png",
+      "x": 24,
+      "y": 162,
+      "w": 821,
+      "h": 833,
+      "z": 1,
+      "anchor": "top-center",
+      "role": "compass"
+    },
+    {
+      "file": "zemin/alt_dalga.png",
+      "x": 0,
+      "y": 1364,
+      "w": 864,
+      "h": 172,
+      "z": 2,
+      "anchor": "bottom-center",
+      "role": "bottom-wave"
+    },
+    {
+      "file": "ui/ayar_zemini.png",
+      "x": 32,
+      "y": 30,
+      "w": 141,
+      "h": 137,
+      "z": 10,
+      "anchor": "top-left",
+      "role": "button-base"
+    },
+    {
+      "file": "ui/altin_zemini.png",
+      "x": 517,
+      "y": 31,
+      "w": 319,
+      "h": 138,
+      "z": 10,
+      "anchor": "top-right",
+      "role": "button-base"
+    },
+    {
+      "file": "ui/oyna_zemini.png",
+      "x": 151,
+      "y": 961,
+      "w": 568,
+      "h": 183,
+      "z": 10,
+      "anchor": "center",
+      "role": "button-base"
+    },
+    {
+      "file": "ui/alt_cubuk_zemini.png",
+      "x": 37,
+      "y": 1264,
+      "w": 788,
+      "h": 162,
+      "z": 10,
+      "anchor": "bottom-center",
+      "role": "button-base"
+    },
+    {
+      "file": "logo/tas_golgesi.png",
+      "x": 146,
+      "y": 482,
+      "w": 571,
+      "h": 248,
+      "z": 11,
+      "anchor": "center",
+      "role": "logo-shadow"
+    },
+    {
+      "file": "logo/tas_w.png",
+      "x": 161,
+      "y": 488,
+      "w": 206,
+      "h": 223,
+      "z": 13,
+      "anchor": "center",
+      "role": "logo-tile"
+    },
+    {
+      "file": "logo/tas_p.png",
+      "x": 505,
+      "y": 508,
+      "w": 196,
+      "h": 204,
+      "z": 13,
+      "anchor": "center",
+      "role": "logo-tile"
+    },
+    {
+      "file": "logo/tas_e.png",
+      "x": 345,
+      "y": 483,
+      "w": 185,
+      "h": 210,
+      "z": 14,
+      "anchor": "center",
+      "role": "logo-tile"
+    },
+    {
+      "file": "logo/word_explorer_puzzle.png",
+      "x": 137,
+      "y": 729,
+      "w": 593,
+      "h": 59,
+      "z": 16,
+      "anchor": "center",
+      "role": "wordmark"
+    },
+    {
+      "file": "ui/ayar_disli.png",
+      "x": 58,
+      "y": 55,
+      "w": 77,
+      "h": 73,
+      "z": 21,
+      "anchor": "top-left",
+      "role": "icon"
+    },
+    {
+      "file": "ui/altin.png",
+      "x": 560,
+      "y": 56,
+      "w": 80,
+      "h": 80,
+      "z": 21,
+      "anchor": "top-right",
+      "role": "coin"
+    },
+    {
+      "file": "ui/oynat.png",
+      "x": 275,
+      "y": 992,
+      "w": 84,
+      "h": 92,
+      "z": 21,
+      "anchor": "center",
+      "role": "icon"
+    },
+    {
+      "file": "ui/magaza.png",
+      "x": 116,
+      "y": 1288,
+      "w": 100,
+      "h": 94,
+      "z": 21,
+      "anchor": "bottom-center",
+      "role": "icon"
+    },
+    {
+      "file": "ui/koleksiyon.png",
+      "x": 463,
+      "y": 1287,
+      "w": 101,
+      "h": 94,
+      "z": 21,
+      "anchor": "bottom-center",
+      "role": "icon"
+    },
+    {
+      "file": "ui/alt_ayirici.png",
+      "x": 421,
+      "y": 1285,
+      "w": 13,
+      "h": 100,
+      "z": 21,
+      "anchor": "bottom-center",
+      "role": "line"
+    },
+    {
+      "file": "metin/altin_ornek.png",
+      "x": 656,
+      "y": 72,
+      "w": 135,
+      "h": 45,
+      "z": 22,
+      "anchor": "top-right",
+      "role": "text"
+    },
+    {
+      "file": "metin/oyna.png",
+      "x": 387,
+      "y": 1000,
+      "w": 205,
+      "h": 84,
+      "z": 22,
+      "anchor": "center",
+      "role": "text"
+    },
+    {
+      "file": "metin/magaza.png",
+      "x": 230,
+      "y": 1312,
+      "w": 148,
+      "h": 48,
+      "z": 22,
+      "anchor": "bottom-center",
+      "role": "text"
+    },
+    {
+      "file": "metin/koleksiyon.png",
+      "x": 570,
+      "y": 1312,
+      "w": 198,
+      "h": 48,
+      "z": 22,
+      "anchor": "bottom-center",
+      "role": "text"
+    }
+  ],
+  "hit_areas_xywh": {
+    "ayarlar": [
+      44,
+      47,
+      108,
+      96
+    ],
+    "altin": [
+      538,
+      48,
+      282,
+      96
+    ],
+    "oyna": [
+      164,
+      963,
+      536,
+      155
+    ],
+    "magaza": [
+      58,
+      1272,
+      370,
+      128
+    ],
+    "koleksiyon": [
+      429,
+      1272,
+      376,
+      128
+    ]
+  },
+  "dynamic_fields": [
+    {
+      "sprite": "metin/altin_ornek.png",
+      "localize": false,
+      "sample": "3.250",
+      "reference_rect": [
+        656,
+        72,
+        135,
+        45
+      ]
+    },
+    {
+      "sprite": "metin/oyna.png",
+      "localize": true,
+      "sample": "Oyna",
+      "reference_rect": [
+        387,
+        1000,
+        205,
+        84
+      ]
+    },
+    {
+      "sprite": "metin/magaza.png",
+      "localize": true,
+      "sample": "Mağaza",
+      "reference_rect": [
+        230,
+        1312,
+        148,
+        48
+      ]
+    },
+    {
+      "sprite": "metin/koleksiyon.png",
+      "localize": true,
+      "sample": "Koleksiyon",
+      "reference_rect": [
+        570,
+        1312,
+        198,
+        48
+      ]
+    }
+  ],
+  "optional_groups": [
+    {
+      "file": "hazir/arka_plan.png",
+      "replaces": [
+        "zemin/mavi_zemin.png",
+        "zemin/pusula.png",
+        "zemin/alt_dalga.png"
+      ],
+      "x": 0,
+      "y": 0,
+      "w": 864,
+      "h": 1536
+    },
+    {
+      "file": "hazir/wep_logo.png",
+      "replaces": [
+        "logo/tas_golgesi.png",
+        "logo/tas_w.png",
+        "logo/tas_p.png",
+        "logo/tas_e.png",
+        "logo/word_explorer_puzzle.png"
+      ],
+      "x": 137,
+      "y": 482,
+      "w": 593,
+      "h": 306
+    },
+    {
+      "file": "hazir/ayarlar.png",
+      "replaces": [
+        "ui/ayar_zemini.png",
+        "ui/ayar_disli.png"
+      ],
+      "x": 32,
+      "y": 30,
+      "w": 141,
+      "h": 137
+    },
+    {
+      "file": "hazir/altin_sayaci_yazisiz.png",
+      "replaces": [
+        "ui/altin_zemini.png",
+        "ui/altin.png"
+      ],
+      "x": 517,
+      "y": 31,
+      "w": 319,
+      "h": 138
+    },
+    {
+      "file": "hazir/oyna_yazisiz.png",
+      "replaces": [
+        "ui/oyna_zemini.png",
+        "ui/oynat.png"
+      ],
+      "x": 151,
+      "y": 961,
+      "w": 568,
+      "h": 183
+    },
+    {
+      "file": "hazir/alt_menu_yazisiz.png",
+      "replaces": [
+        "ui/alt_cubuk_zemini.png",
+        "ui/alt_ayirici.png",
+        "ui/magaza.png",
+        "ui/koleksiyon.png"
+      ],
+      "x": 37,
+      "y": 1264,
+      "w": 788,
+      "h": 162
+    }
+  ]
+}

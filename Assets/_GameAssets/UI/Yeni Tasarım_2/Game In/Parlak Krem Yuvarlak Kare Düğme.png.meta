@@ -1,0 +1,1690 @@
+fileFormatVersion: 2
+guid: 7ca2f985d49091e47b63f9e7e3cfab97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1007602123380462141
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_0"
+  - first:
+      213: 625302900939778953
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_1"
+  - first:
+      213: 2059170712773255545
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_2"
+  - first:
+      213: 1914165393286987122
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_3"
+  - first:
+      213: -3051390107992440774
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_4"
+  - first:
+      213: -8941580000183022145
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_5"
+  - first:
+      213: 6482131161283015879
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_6"
+  - first:
+      213: 2349382381674351845
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_7"
+  - first:
+      213: 8163137712639685268
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_8"
+  - first:
+      213: 7366140619667803261
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_9"
+  - first:
+      213: 1870246706351135756
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_10"
+  - first:
+      213: 8765928856139886002
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_11"
+  - first:
+      213: 2028041534786110409
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_12"
+  - first:
+      213: -6202566591193228439
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_13"
+  - first:
+      213: 748716309987133945
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_14"
+  - first:
+      213: -6693331610704170642
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_15"
+  - first:
+      213: -2778556075376938291
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_16"
+  - first:
+      213: 3234053203364122597
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_17"
+  - first:
+      213: 2816039790223096498
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_18"
+  - first:
+      213: -5048571191197646485
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_19"
+  - first:
+      213: -8375252666834345070
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_20"
+  - first:
+      213: 2451585138481639387
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_21"
+  - first:
+      213: -2136454353985712869
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_22"
+  - first:
+      213: -8214076169881828399
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_23"
+  - first:
+      213: 1697708653392363119
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_24"
+  - first:
+      213: -2075625929377564159
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_25"
+  - first:
+      213: 3194426138350070015
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_26"
+  - first:
+      213: 8303410583300436426
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_27"
+  - first:
+      213: 1825427391303656853
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_28"
+  - first:
+      213: 2421925934588453500
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_29"
+  - first:
+      213: -7717302737953779605
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_30"
+  - first:
+      213: 6112106153959924454
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_31"
+  - first:
+      213: 1840715848203131860
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_32"
+  - first:
+      213: 8298618342407153831
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_33"
+  - first:
+      213: -4265324229500061748
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_34"
+  - first:
+      213: -7192828868819570916
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_35"
+  - first:
+      213: -3929143663505454879
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_36"
+  - first:
+      213: -3991333291540631326
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_37"
+  - first:
+      213: 8132103818261933891
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_38"
+  - first:
+      213: 2505573527601069991
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_39"
+  - first:
+      213: -6604678596962238145
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_40"
+  - first:
+      213: 8141659264054705642
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_41"
+  - first:
+      213: -3677950739141101624
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_42"
+  - first:
+      213: 2023747564772264180
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_43"
+  - first:
+      213: -1720529510835601085
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_44"
+  - first:
+      213: 3579652740718175294
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_45"
+  - first:
+      213: 2290278382605155950
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_46"
+  - first:
+      213: 419745784907158729
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_47"
+  - first:
+      213: -5792418231934377273
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_48"
+  - first:
+      213: 7135330688471445312
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_49"
+  - first:
+      213: 8024800154985033710
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_50"
+  - first:
+      213: -4720778859787632718
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_51"
+  - first:
+      213: 1932112489080588374
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_52"
+  - first:
+      213: -7369280697173171772
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_53"
+  - first:
+      213: 1585296786785016419
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_54"
+  - first:
+      213: -5528247931828854847
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_55"
+  - first:
+      213: -496858000342068917
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_56"
+  - first:
+      213: 6024571153335200805
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_57"
+  - first:
+      213: -6095424822260067809
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_58"
+  - first:
+      213: -8930796759054643022
+    second: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_59"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 420, y: 420, z: 420, w: 420}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_0"
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1100
+        width: 298
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd6af015374402f0800000000000000
+      internalID: -1007602123380462141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_1"
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1217
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b6987eca58da800800000000000000
+      internalID: 625302900939778953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_2"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1173
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971ecb27ad4a39c10800000000000000
+      internalID: 2059170712773255545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_3"
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1179
+        width: 84
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d7734984b709a10800000000000000
+      internalID: 1914165393286987122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_4"
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1175
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3048fd1dd847a5d0800000000000000
+      internalID: -3051390107992440774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_5"
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1165
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd8a564d5029e380800000000000000
+      internalID: -8941580000183022145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_6"
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1175
+        width: 93
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4b3c782f725f950800000000000000
+      internalID: 6482131161283015879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_7"
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1148
+        width: 64
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecc24d14deaa9020800000000000000
+      internalID: 2349382381674351845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_8"
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1115
+        width: 19
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492bb7edf7a494170800000000000000
+      internalID: 8163137712639685268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_9"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 891
+        width: 130
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c00e8bdd9c93660800000000000000
+      internalID: 7366140619667803261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_10"
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1126
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c576e687374f910800000000000000
+      internalID: 1870246706351135756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_11"
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 1094
+        width: 72
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd609cc9d5d6a970800000000000000
+      internalID: 8765928856139886002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_12"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 1088
+        height: 1082
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c30aa6e70d052c10800000000000000
+      internalID: 2028041534786110409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_13"
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1051
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bd8344c8e0ce9a0800000000000000
+      internalID: -6202566591193228439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_14"
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1060
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9035e5489f36a00800000000000000
+      internalID: 748716309987133945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_15"
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1042
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61b514ec528c13a0800000000000000
+      internalID: -6693331610704170642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_16"
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1002
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc277aa88f59079d0800000000000000
+      internalID: -2778556075376938291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_17"
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 986
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef8b33f04aa1ec20800000000000000
+      internalID: 3234053203364122597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_18"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 980
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bafc99e445941720800000000000000
+      internalID: 2816039790223096498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_19"
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 972
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61c465004fdfe9b0800000000000000
+      internalID: -5048571191197646485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_20"
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 881
+        width: 80
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2932231d21025cb80800000000000000
+      internalID: -8375252666834345070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_21"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 690
+        width: 75
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf23d3c1b7c50220800000000000000
+      internalID: 2451585138481639387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_22"
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 773
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d48df951ac952e0800000000000000
+      internalID: -2136454353985712869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_23"
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 650
+        width: 34
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d341385e3db10e80800000000000000
+      internalID: -8214076169881828399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_24"
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 550
+        width: 65
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6efe8186097f8710800000000000000
+      internalID: 1697708653392363119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_25"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 357
+        width: 13
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a3cd0e635e133e0800000000000000
+      internalID: -2075625929377564159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_26"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 393
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff82495e5a1e45c20800000000000000
+      internalID: 3194426138350070015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_27"
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 417
+        width: 74
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac177d1aee3ab3370800000000000000
+      internalID: 8303410583300436426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_28"
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 375
+        width: 64
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5952ce57a88355910800000000000000
+      internalID: 1825427391303656853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_29"
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 166
+        width: 118
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72637b3ec86c9120800000000000000
+      internalID: 2421925934588453500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_30"
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 63
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b609d104c02a6e490800000000000000
+      internalID: -7717302737953779605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_31"
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 31
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2a248e92092d450800000000000000
+      internalID: 6112106153959924454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_32"
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 97
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db5498bf498b8910800000000000000
+      internalID: 1840715848203131860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_33"
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 15
+        width: 86
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a828b91a6d9a2370800000000000000
+      internalID: 8298618342407153831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_34"
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 67
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc738c046368ec4c0800000000000000
+      internalID: -4265324229500061748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_35"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 79
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fa5d7c040fd2c90800000000000000
+      internalID: -7192828868819570916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_36"
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 87
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8c741d7a0e879c0800000000000000
+      internalID: -3929143663505454879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_37"
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0b781b48feb98c0800000000000000
+      internalID: -3991333291540631326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_38"
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 95
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fa91446590bd070800000000000000
+      internalID: 8132103818261933891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_39"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 71
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afb84729d595c220800000000000000
+      internalID: 2505573527601069991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_40"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31c0742fc77754a0800000000000000
+      internalID: -6604678596962238145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_41"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 55
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedbf3cd6fbfcf070800000000000000
+      internalID: 8141659264054705642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_42"
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 49
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7fb141a4b45fcc0800000000000000
+      internalID: -3677950739141101624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_43"
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 95
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8005910bbc51c10800000000000000
+      internalID: 2023747564772264180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_44"
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 120
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341411196837f18e0800000000000000
+      internalID: -1720529510835601085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_45"
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 128
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34a2cda33b7da130800000000000000
+      internalID: 3579652740718175294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_46"
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 87
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ebfe7fd04b8cf10800000000000000
+      internalID: 2290278382605155950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_47"
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 31
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4db55419c33d500800000000000000
+      internalID: 419745784907158729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_48"
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 25
+        width: 82
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c22e0fbe423d9fa0800000000000000
+      internalID: -5792418231934377273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_49"
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 31
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fa841e479c50360800000000000000
+      internalID: 7135330688471445312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_50"
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefe1674931dd5f60800000000000000
+      internalID: 8024800154985033710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_51"
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 45
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf3f2783ac6c7eb0800000000000000
+      internalID: -4720778859787632718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_52"
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6588eb1721e30da10800000000000000
+      internalID: 1932112489080588374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_53"
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 82
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1a9d2004e0bb990800000000000000
+      internalID: -7369280697173171772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_54"
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 62
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a93ef370b100610800000000000000
+      internalID: 1585296786785016419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_55"
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 93
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf9d01cbc7b743b0800000000000000
+      internalID: -5528247931828854847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_56"
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 60
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41dcc9f74eca19f0800000000000000
+      internalID: -496858000342068917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_57"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 49
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c2c9e5b839b9350800000000000000
+      internalID: 6024571153335200805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_58"
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 128
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12171a4b63b86ba0800000000000000
+      internalID: -6095424822260067809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_59"
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 23
+        width: 122
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0965f3aaf6f0480800000000000000
+      internalID: -8930796759054643022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_0": -1007602123380462141
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_1": 625302900939778953
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_10": 1870246706351135756
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_11": 8765928856139886002
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_12": 2028041534786110409
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_13": -6202566591193228439
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_14": 748716309987133945
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_15": -6693331610704170642
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_16": -2778556075376938291
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_17": 3234053203364122597
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_18": 2816039790223096498
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_19": -5048571191197646485
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_2": 2059170712773255545
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_20": -8375252666834345070
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_21": 2451585138481639387
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_22": -2136454353985712869
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_23": -8214076169881828399
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_24": 1697708653392363119
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_25": -2075625929377564159
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_26": 3194426138350070015
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_27": 8303410583300436426
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_28": 1825427391303656853
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_29": 2421925934588453500
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_3": 1914165393286987122
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_30": -7717302737953779605
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_31": 6112106153959924454
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_32": 1840715848203131860
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_33": 8298618342407153831
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_34": -4265324229500061748
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_35": -7192828868819570916
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_36": -3929143663505454879
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_37": -3991333291540631326
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_38": 8132103818261933891
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_39": 2505573527601069991
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_4": -3051390107992440774
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_40": -6604678596962238145
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_41": 8141659264054705642
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_42": -3677950739141101624
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_43": 2023747564772264180
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_44": -1720529510835601085
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_45": 3579652740718175294
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_46": 2290278382605155950
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_47": 419745784907158729
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_48": -5792418231934377273
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_49": 7135330688471445312
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_5": -8941580000183022145
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_50": 8024800154985033710
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_51": -4720778859787632718
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_52": 1932112489080588374
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_53": -7369280697173171772
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_54": 1585296786785016419
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_55": -5528247931828854847
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_56": -496858000342068917
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_57": 6024571153335200805
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_58": -6095424822260067809
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_59": -8930796759054643022
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_6": 6482131161283015879
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_7": 2349382381674351845
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_8": 8163137712639685268
+      "Parlak Krem Yuvarlak Kare D\xFC\u011Fme_9": 7366140619667803261
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

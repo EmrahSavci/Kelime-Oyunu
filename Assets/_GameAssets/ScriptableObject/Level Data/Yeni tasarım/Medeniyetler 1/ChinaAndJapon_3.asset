@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: ChinaAndJapon_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 9
+  LevelBackground: {fileID: 21300000, guid: 1bc85fe1098529f4197736753aa803ba, type: 3}
+  secretPhrase: SAMURAY
+  completionInfo: "<b>SAMURAY</b>, Japonya\u2019n\u0131n tarih\xEE sava\u015F\xE7\u0131
+    s\u0131n\u0131f\u0131n\u0131n bir \xFCyesidir. Samuraylar b\xF6lgesel beylerin
+    hizmetinde g\xF6rev yapar, d\xF6neme g\xF6re k\u0131l\u0131\xE7, yay ve m\u0131zrak
+    gibi farkl\u0131 silahlar kullan\u0131rlard\u0131."
+  secretPhrasePicture: {fileID: 21300000, guid: 382ffc450e1e9534399308a97bf9216e, type: 3}
+  littleDescription: Samuray Kimdir?
+  questions:
+  - question: "Japon ustalar\u0131n oyulmu\u015F tahta kal\u0131ptan k\xE2\u011F\u0131da
+      resim aktarma i\u015Fi."
+    answer: BASKI
+    secretRevealIndices: 02000000
+  - question: "Fuji Da\u011F\u0131\u2019n\u0131n zirvesindeki \xE7anak bi\xE7imli
+      volkan a\u011Fz\u0131.\r\n\r\n"
+    answer: KRATER
+    secretRevealIndices: 02000000
+  - question: "Japonya\u2019da obi denen geni\u015F ku\u015Fakla ba\u011Flanan giysi."
+    answer: "K\u0130MONO"
+    secretRevealIndices: 02000000
+  - question: "japonca k\xF6kenli, deniz taban\u0131ndaki bir depremin ard\u0131ndan
+      olu\u015Fabilen b\xFCy\xFCk dalgalara verilen ad."
+    answer: "TSUNAM\u0130"
+    secretRevealIndices: 02000000
+  - question: "\xC7in\u2019in mavi beyaz vazolar\u0131nda kullan\u0131lan ince, sert
+      seramik."
+    answer: PORSELEN
+    secretRevealIndices: 02000000
+  - question: "Hideyo\u015Fi\u2019nin 1583\u2019te kalesini kurdu\u011Fu Japon kenti."
+    answer: OSAKA
+    secretRevealIndices: 02000000
+  - question: "Japon mutfa\u011F\u0131nda tofu yap\u0131m\u0131nda kullan\u0131lan
+      fasulye."
+    answer: SOYA
+    secretRevealIndices: 02000000
+  goldReward: 10

@@ -1,0 +1,1572 @@
+{
+  "levels": [
+    {
+      "civilization": "Mısır",
+      "levelNumber": 1,
+      "secretPhrase": "KEOPS",
+      "keyboardLetters": [
+        "R",
+        "İ",
+        "N",
+        "O",
+        "K",
+        "E",
+        "S",
+        "A",
+        "P"
+      ],
+      "keyboardCounts": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        4,
+        3
+      ],
+      "questions": [
+        {
+          "question": "Temiz, arı anlamına gelen sözcük.",
+          "answer": "PAK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            8,
+            5
+          ]
+        },
+        {
+          "question": "Sütünden yararlanılan dişi sığır.",
+          "answer": "İNEK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            3,
+            6,
+            5
+          ]
+        },
+        {
+          "question": "Arpta üç farklı notanın birlikte tınlaması.",
+          "answer": "AKOR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            4,
+            1
+          ]
+        },
+        {
+          "question": "İçine sıvı veya yiyecek konan nesne.",
+          "answer": "KAP",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            8,
+            9
+          ]
+        },
+        {
+          "question": "Demirin nemli havada yüzeyinde oluşan kızıl tabaka.",
+          "answer": "PAS",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            8,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Mısır",
+      "levelNumber": 2,
+      "secretPhrase": "SFENKS",
+      "keyboardLetters": [
+        "F",
+        "Ü",
+        "Y",
+        "E",
+        "K",
+        "A",
+        "N",
+        "İ",
+        "S"
+      ],
+      "keyboardCounts": [
+        1,
+        2,
+        2,
+        2,
+        5,
+        2,
+        2,
+        2,
+        3
+      ],
+      "questions": [
+        {
+          "question": "Bir kayıp nedeniyle duyulan derin üzüntü.",
+          "answer": "YAS",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            6,
+            9
+          ]
+        },
+        {
+          "question": "Nemli ortamda yüzeylerde oluşan mantar tabakası.",
+          "answer": "KÜF",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            2,
+            1
+          ]
+        },
+        {
+          "question": "Sütünden yararlanılan dişi sığır.",
+          "answer": "İNEK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            7,
+            4,
+            5
+          ]
+        },
+        {
+          "question": "İki kanadıyla uçan, küçük böcek.",
+          "answer": "SİNEK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            8,
+            7,
+            4,
+            5
+          ]
+        },
+        {
+          "question": "Taşınması gereken eşya veya ağırlık.",
+          "answer": "YÜK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            2,
+            5
+          ]
+        },
+        {
+          "question": "Vücudun hareket etmesini sağlayan doku.",
+          "answer": "KAS",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Mısır",
+      "levelNumber": 3,
+      "secretPhrase": "SAKKARA",
+      "keyboardLetters": [
+        "O",
+        "R",
+        "E",
+        "B",
+        "A",
+        "S",
+        "İ",
+        "K",
+        "I"
+      ],
+      "keyboardCounts": [
+        2,
+        3,
+        2,
+        3,
+        6,
+        3,
+        2,
+        4,
+        2
+      ],
+      "questions": [
+        {
+          "question": "Uzun sözcüğünün karşıt anlamlısı.",
+          "answer": "KISA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            9,
+            6,
+            5
+          ]
+        },
+        {
+          "question": "Bir metindeki söz veya ifade.",
+          "answer": "İBARE",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            7,
+            4,
+            5,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Kalıcı, yok olmayan anlamındaki sözcük.",
+          "answer": "BAKİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            5,
+            8,
+            7
+          ]
+        },
+        {
+          "question": "Seyrek sözcüğünün karşıt anlamlısı.",
+          "answer": "SIK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            6,
+            9,
+            8
+          ]
+        },
+        {
+          "question": "Ekin biçmek için kullanılan kavisli el aleti.",
+          "answer": "ORAK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            1,
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "question": "Bitkilerin kontrollü koşullarda yetiştirildiği camlı yapı.",
+          "answer": "SERA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            6,
+            3,
+            2,
+            5
+          ]
+        },
+        {
+          "question": "Göçebelerin bir arada kurduğu çadır topluluğu.",
+          "answer": "OBA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Pers",
+      "levelNumber": 1,
+      "secretPhrase": "KİROS",
+      "keyboardLetters": [
+        "T",
+        "R",
+        "U",
+        "A",
+        "O",
+        "B",
+        "S",
+        "K",
+        "İ"
+      ],
+      "keyboardCounts": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        1,
+        3,
+        3,
+        2
+      ],
+      "questions": [
+        {
+          "question": "Giysileri asmaya yarayan araç.",
+          "answer": "ASKİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "question": "Kimononun beline sarılan geniş Japon kuşağı.",
+          "answer": "OBİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            6,
+            9
+          ]
+        },
+        {
+          "question": "Sık ağaçlardan oluşan küçük orman.",
+          "answer": "KORU",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Bir karşılaşmanın sayılarla gösterilen sonucu.",
+          "answer": "SKOR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            7,
+            8,
+            5,
+            2
+          ]
+        },
+        {
+          "question": "Su içmek veya dökmek için kullanılan yuvarlak kap.",
+          "answer": "TAS",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Pers",
+      "levelNumber": 2,
+      "secretPhrase": "SATRAP",
+      "keyboardLetters": [
+        "T",
+        "N",
+        "O",
+        "S",
+        "A",
+        "Y",
+        "P",
+        "R",
+        "İ"
+      ],
+      "keyboardCounts": [
+        1,
+        4,
+        1,
+        1,
+        6,
+        2,
+        1,
+        3,
+        1
+      ],
+      "questions": [
+        {
+          "question": "Bir kayıp nedeniyle duyulan derin üzüntü.",
+          "answer": "YAS",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            6,
+            5,
+            4
+          ]
+        },
+        {
+          "question": "Bir elçinin isteğine hükümdarın verdiği olumlu yanıt.",
+          "answer": "ONAY",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "question": "Elçinin sözünü pekiştirmek için ettiği yemin.",
+          "answer": "ANT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            2,
+            1
+          ]
+        },
+        {
+          "question": "İçinde çok sayıda kırmızı tane bulunan meyve.",
+          "answer": "NAR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "question": "Persepolis kalıntılarının bugün bulunduğu ülke.",
+          "answer": "İRAN",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            8,
+            5,
+            2
+          ]
+        },
+        {
+          "question": "Telleri iki elle çekilerek çalınan büyük, üçgen çalgı.",
+          "answer": "ARP",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            8,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Pers",
+      "levelNumber": 3,
+      "secretPhrase": "EKBATAN",
+      "keyboardLetters": [
+        "N",
+        "E",
+        "K",
+        "İ",
+        "B",
+        "A",
+        "R",
+        "O",
+        "T"
+      ],
+      "keyboardCounts": [
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        1,
+        2,
+        2
+      ],
+      "questions": [
+        {
+          "question": "Sütünden yararlanılan dişi sığır.",
+          "answer": "İNEK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Futbolda savunmanın sağ ya da sol kenarında oynayan oyuncu.",
+          "answer": "BEK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Bir araçta veya yapıda ayrılmış küçük kapalı bölüm.",
+          "answer": "KABİN",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            6,
+            5,
+            4,
+            1
+          ]
+        },
+        {
+          "question": "Bir nesnenin boyutları için kullanılan sözcük.",
+          "answer": "EBAT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            5,
+            6,
+            9
+          ]
+        },
+        {
+          "question": "Bir geminin izleyeceği belirlenmiş yol.",
+          "answer": "ROTA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            7,
+            8,
+            9,
+            6
+          ]
+        },
+        {
+          "question": "Göçebelerin bir arada kurduğu çadır topluluğu.",
+          "answer": "OBA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            6
+          ]
+        },
+        {
+          "question": "Yük taşımaktan çok, üstüne binmek için ayrılan hayvan.",
+          "answer": "BİNEK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            4,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Çin ve Japonya",
+      "levelNumber": 1,
+      "secretPhrase": "KİTAP",
+      "keyboardLetters": [
+        "N",
+        "İ",
+        "K",
+        "O",
+        "B",
+        "E",
+        "T",
+        "A",
+        "P"
+      ],
+      "keyboardCounts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "questions": [
+        {
+          "question": "Yasak Şehir’in bulunduğu Çin başkenti.",
+          "answer": "PEKİN",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            6,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "question": "Kimononun beline sarılan geniş Japon kuşağı.",
+          "answer": "OBİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            5,
+            2
+          ]
+        },
+        {
+          "question": "Flütçüye hangi sesi çalacağını gösteren işaret.",
+          "answer": "NOTA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            1,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "question": "Bir kalıbın eni ve boyu için kullanılan sözcük.",
+          "answer": "EBAT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            6,
+            5,
+            8,
+            7
+          ]
+        },
+        {
+          "question": "Üstü düz olan, mezuniyet törenlerinde de takılan başlık.",
+          "answer": "KEP",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Çin ve Japonya",
+      "levelNumber": 2,
+      "secretPhrase": "MATBAA",
+      "keyboardLetters": [
+        "İ",
+        "B",
+        "G",
+        "M",
+        "A",
+        "R",
+        "I",
+        "T",
+        "D"
+      ],
+      "keyboardCounts": [
+        2,
+        2,
+        1,
+        4,
+        6,
+        3,
+        1,
+        3,
+        1
+      ],
+      "questions": [
+        {
+          "question": "Eksik olmayan, bütün anlamına gelen sözcük.",
+          "answer": "TAM",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            4
+          ]
+        },
+        {
+          "question": "Kilogramın binde biri olan kütle birimi.",
+          "answer": "GRAM",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            6,
+            5,
+            4
+          ]
+        },
+        {
+          "question": "Güneşin battığı ana yön.",
+          "answer": "BATI",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            5,
+            8,
+            7
+          ]
+        },
+        {
+          "question": "Bir kurala ya da otoriteye bağlı olan.",
+          "answer": "TABİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            2,
+            1
+          ]
+        },
+        {
+          "question": "Bir yeri yapılar ve yollarla bayındır hâle getirme işi.",
+          "answer": "İMAR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            1,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "question": "Acıklı olayları konu alan tiyatro türü.",
+          "answer": "DRAM",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            6,
+            5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Çin ve Japonya",
+      "levelNumber": 3,
+      "secretPhrase": "SAMURAY",
+      "keyboardLetters": [
+        "Y",
+        "A",
+        "R",
+        "O",
+        "M",
+        "U",
+        "H",
+        "İ",
+        "S"
+      ],
+      "keyboardCounts": [
+        1,
+        3,
+        5,
+        2,
+        4,
+        4,
+        1,
+        2,
+        3
+      ],
+      "questions": [
+        {
+          "question": "Duygu, duyumsama anlamına gelen sözcük.",
+          "answer": "HİS",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "question": "Bir yeri bayındır hâle getirme işi.",
+          "answer": "İMAR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "İki güreşçinin birbirini çemberden çıkarmaya çalıştığı Japon sporu.",
+          "answer": "SUMO",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            6,
+            5,
+            4
+          ]
+        },
+        {
+          "question": "Omurgayı oluşturan kemiklerden her biri.",
+          "answer": "OMUR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "question": "Eski bir kenti çevreleyen savunma duvarı.",
+          "answer": "SUR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            6,
+            3
+          ]
+        },
+        {
+          "question": "Çare anlamında kullanılan eski bir sözcük.",
+          "answer": "UMAR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            6,
+            5,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Trenin üzerinde ilerlediği metal yol.",
+          "answer": "RAY",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Moğollar ve Türkler",
+      "levelNumber": 1,
+      "secretPhrase": "KAĞAN",
+      "keyboardLetters": [
+        "K",
+        "İ",
+        "Ğ",
+        "Ü",
+        "D",
+        "A",
+        "N",
+        "O",
+        "B"
+      ],
+      "keyboardCounts": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1,
+        2,
+        2
+      ],
+      "questions": [
+        {
+          "question": "Yatay bir yüzeyle 90 derece açı oluşturan.",
+          "answer": "DİK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            2,
+            1
+          ]
+        },
+        {
+          "question": "Bozkırda bir arada kurulan göçebe çadırlarının bütünü.",
+          "answer": "OBA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            9,
+            6
+          ]
+        },
+        {
+          "question": "Heybenin ağzını kapatmak için düğümlenen ip.",
+          "answer": "BAĞ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            6,
+            3
+          ]
+        },
+        {
+          "question": "Bir yapının duvarlarla ayrılmış iç bölümü.",
+          "answer": "ODA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            6
+          ]
+        },
+        {
+          "question": "Bugünden önceki gün.",
+          "answer": "DÜN",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Moğollar ve Türkler",
+      "levelNumber": 2,
+      "secretPhrase": "KERVAN",
+      "keyboardLetters": [
+        "T",
+        "N",
+        "K",
+        "L",
+        "A",
+        "R",
+        "E",
+        "V",
+        "O"
+      ],
+      "keyboardCounts": [
+        1,
+        1,
+        1,
+        2,
+        6,
+        3,
+        1,
+        4,
+        1
+      ],
+      "questions": [
+        {
+          "question": "Tarlaya su taşımak için açılan küçük kanal.",
+          "answer": "ARK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "question": "Yanan bir maddenin çıkardığı ışıklı, sıcak gaz.",
+          "answer": "ALEV",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "question": "Yok sözcüğünün karşıt anlamlısı.",
+          "answer": "VAR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            6
+          ]
+        },
+        {
+          "question": "Yanardağdan yeryüzüne çıkan erimiş kaya.",
+          "answer": "LAV",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "question": "Bozkırda geniş yer kaplayan düz arazi.",
+          "answer": "OVA",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            8,
+            5
+          ]
+        },
+        {
+          "question": "Emek harcamadan elde edilen gelir veya kazanç.",
+          "answer": "RANT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            6,
+            5,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Moğollar ve Türkler",
+      "levelNumber": 3,
+      "secretPhrase": "KUBİLAY",
+      "keyboardLetters": [
+        "Y",
+        "O",
+        "R",
+        "İ",
+        "B",
+        "U",
+        "K",
+        "A",
+        "L"
+      ],
+      "keyboardCounts": [
+        1,
+        3,
+        1,
+        2,
+        6,
+        3,
+        3,
+        4,
+        3
+      ],
+      "questions": [
+        {
+          "question": "Kalıcı, yok olmayan anlamındaki sözcük.",
+          "answer": "BAKİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            8,
+            7,
+            4
+          ]
+        },
+        {
+          "question": "Gereğinden çok yemek yiyen kişi.",
+          "answer": "OBUR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "question": "Bir öneriye olumlu yanıt verme, onaylama.",
+          "answer": "KABUL",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            7,
+            8,
+            5,
+            6,
+            9
+          ]
+        },
+        {
+          "question": "Kimononun beline sarılan geniş Japon kuşağı.",
+          "answer": "OBİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "question": "Arıların çiçek özlerinden ürettiği tatlı besin.",
+          "answer": "BAL",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            8,
+            9
+          ]
+        },
+        {
+          "question": "Hanın haberini bir sonraki obaya götüren görevli.",
+          "answer": "ULAK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            6,
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "question": "Bir kişinin başından ayaklarına kadar olan uzunluk.",
+          "answer": "BOY",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Roma ve Antik Yunan",
+      "levelNumber": 1,
+      "secretPhrase": "AGORA",
+      "keyboardLetters": [
+        "N",
+        "İ",
+        "G",
+        "A",
+        "R",
+        "Z",
+        "K",
+        "O",
+        "E"
+      ],
+      "keyboardCounts": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        1,
+        3,
+        3,
+        1
+      ],
+      "questions": [
+        {
+          "question": "İki niceliğin birbirine bölünmesiyle bulunan ilişki.",
+          "answer": "ORAN",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            4,
+            1
+          ]
+        },
+        {
+          "question": "Birbirini izleyen uyumlu seslerden oluşan melodi.",
+          "answer": "EZGİ",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            9,
+            6,
+            3,
+            2
+          ]
+        },
+        {
+          "question": "Birden fazla sesin uyumlu biçimde birlikte tınlaması.",
+          "answer": "AKOR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            7,
+            8,
+            5
+          ]
+        },
+        {
+          "question": "Soğuk havada gökten düşen beyaz buz kristalleri.",
+          "answer": "KAR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            7,
+            4,
+            5
+          ]
+        },
+        {
+          "question": "Bağ kenarındaki ekinleri biçen kavisli el aleti.",
+          "answer": "ORAK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Roma ve Antik Yunan",
+      "levelNumber": 2,
+      "secretPhrase": "SENATO",
+      "keyboardLetters": [
+        "S",
+        "A",
+        "T",
+        "E",
+        "N",
+        "O",
+        "K",
+        "İ",
+        "M"
+      ],
+      "keyboardCounts": [
+        1,
+        3,
+        5,
+        1,
+        4,
+        3,
+        1,
+        2,
+        1
+      ],
+      "questions": [
+        {
+          "question": "Hamamda su dökmeye yarayan küçük, yuvarlak kap.",
+          "answer": "TAS",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "question": "Sütünden yararlanılan dişi sığır.",
+          "answer": "İNEK",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            4,
+            7
+          ]
+        },
+        {
+          "question": "Bin kilograma eşit kütle birimi.",
+          "answer": "TON",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            6,
+            5
+          ]
+        },
+        {
+          "question": "Bir düşünce veya davranışta ısrar etme.",
+          "answer": "İNAT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            8,
+            5,
+            2,
+            3
+          ]
+        },
+        {
+          "question": "Müzikte bir sesi gösteren işaret.",
+          "answer": "NOT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "question": "Bir kimyasal elementin özelliklerini taşıyan temel birim.",
+          "answer": "ATOM",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            3,
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "civilization": "Roma ve Antik Yunan",
+      "levelNumber": 3,
+      "secretPhrase": "TİYATRO",
+      "keyboardLetters": [
+        "U",
+        "Y",
+        "G",
+        "T",
+        "A",
+        "R",
+        "O",
+        "M",
+        "İ"
+      ],
+      "keyboardCounts": [
+        1,
+        3,
+        1,
+        5,
+        6,
+        3,
+        1,
+        3,
+        1
+      ],
+      "questions": [
+        {
+          "question": "Yutmak fiilinin ikinci tekil kişi emir biçimi.",
+          "answer": "YUT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            1,
+            4
+          ]
+        },
+        {
+          "question": "Bir iş yerinde yönetme yetkisi olan kişi.",
+          "answer": "AMİR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            8,
+            9,
+            6
+          ]
+        },
+        {
+          "question": "Atın yavrusu.",
+          "answer": "TAY",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            5,
+            2
+          ]
+        },
+        {
+          "question": "Kilogramın binde biri olan kütle birimi.",
+          "answer": "GRAM",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            3,
+            6,
+            5,
+            8
+          ]
+        },
+        {
+          "question": "Gezinti için kullanılan özel tekne.",
+          "answer": "YAT",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "question": "Azerbaycan müziğinde kullanılan uzun saplı telli çalgı.",
+          "answer": "TAR",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "question": "Demokritos’un bölünemez saydığı madde parçacığı.",
+          "answer": "ATOM",
+          "secretRevealIndices": [
+            2
+          ],
+          "keyPath": [
+            5,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

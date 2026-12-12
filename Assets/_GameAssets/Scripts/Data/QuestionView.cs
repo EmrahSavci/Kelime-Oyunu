@@ -9,23 +9,16 @@ public class QuestionView : MonoBehaviour
     Button questionButton;
    public bool isCompletedQuestion = false;
     [Header("UI")]
-    [SerializeField] private TMP_Text questionNumberText;
-    [SerializeField] private TMP_Text questionText;
+    
     [SerializeField] private Transform answerSlotParent;
     [SerializeField] private AnswerSlot answerSlotPrefab;
-    [SerializeField] private Sprite selectedBg;
-    [SerializeField] private GameObject background;
-
-    [SerializeField] private Image numberBg;
-    [SerializeField] private Sprite orangeNumberBg;
-    [SerializeField] private Sprite currentNumberBg;
+    [SerializeField] private GameObject arrow;
+    [SerializeField] private Sprite normalSlotSprite;
+    [SerializeField] private Sprite greenSlotSprite;
+   public Sprite pinkSlotSprite;
     public AnswerSlot[] slots;
+    int secretLetterIndex;
 
-    [Header("Letter Box Colors")]
-    [SerializeField] private Color greenColor;
-    [SerializeField] private Color redColor;
-    [SerializeField] private Color orangeColor;
-    [SerializeField] private Color completeColor;
     void Start()
     {
         questionButton=GetComponent<Button>();
@@ -44,8 +37,8 @@ public class QuestionView : MonoBehaviour
     }
     public void CreateQuestion(int number, string question, int answerLength)
     {
-        questionNumberText.text = number.ToString();
-        questionText.text = question;
+       // questionNumberText.text = number.ToString();
+        //questionText.text = question;
 
        // ClearOldSlots();
 
@@ -63,32 +56,22 @@ public class QuestionView : MonoBehaviour
 
     public void ShowBg(bool enable)
     {
-        background.SetActive(enable);
 
+        arrow.SetActive(enable);
         if (enable)
         {
-            numberBg.sprite = orangeNumberBg;
-            numberBg.color = orangeColor;
-
+            
+           
             RefreshFlowEffect();
 
-            LeanTween.scale(
-                numberBg.gameObject,
-                Vector3.one * 1.1f,
-                0.5f
-            )
-            .setEaseLinear()
-            .setLoopPingPong();
+           
         }
         else
         {
-            numberBg.sprite = currentNumberBg;
-            numberBg.color = Color.white;
-
+           
             CloseAllSlotsEffect();
 
-            LeanTween.cancel(numberBg.gameObject);
-            numberBg.transform.localScale = Vector3.one;
+           
         }
     }
     public void SetSlotLetter(int index, string letter)
@@ -227,11 +210,12 @@ public class QuestionView : MonoBehaviour
         
     }
 
-    public async Task PlayCorrectAnimation()
+    public async Task PlayCorrectAnimation(int secretLetterIndex)
     {
         isCompletedQuestion = true;
         questionButton.interactable = false;
-       SoundManager.Instance.PlaySuccess();
+        this.secretLetterIndex = secretLetterIndex;
+        SoundManager.Instance.PlaySuccess();
         StartCoroutine(ScaleRoutine(1.15f));
     }
 
@@ -245,17 +229,27 @@ public class QuestionView : MonoBehaviour
     {
         foreach (AnswerSlot slot in slots)
         {
-            slot.ScaleAnimation(1.2f);
-            slot.PlaySparkEffect();
-            slot.ChangeColor(greenColor,35);
+            //slot.ScaleAnimation(1.2f);
+            //slot.PlaySparkEffect();
+            slot.ChangeColor(greenSlotSprite);
             slot.ShowFlowEffect(false);
             yield return new WaitForSeconds(0.1f);
         }
+        //foreach (AnswerSlot slot in slots)
+        //{
+        //    if (slot.Index==secretLetterIndex)
+        //    {
+        //        slot.ChangeColor(pinkSlotSprite);
+        //        break;
+        //    }
 
 
-       
+
+        //}
+
+
         //transform.localScale = Vector3.one * targetScale;
-        
+
         // transform.localScale = Vector3.one;
         foreach (AnswerSlot slot in slots)
         {
@@ -264,11 +258,7 @@ public class QuestionView : MonoBehaviour
             yield return new WaitForSeconds(0.1f);
         }
        // selectedBg.gameObject.SetActive(false);
-       for (int i = 0;i < slots.Length;i++)
-        {
-            // slots[i].GetComponent<Image>().sprite = selectedBg;
-            slots[i].letterBg.color = completeColor;
-        }
+       
     }
 
     private IEnumerator ShakeRoutine()
@@ -277,7 +267,7 @@ public class QuestionView : MonoBehaviour
         foreach (AnswerSlot slot in slots)
         {
             
-            slot.ChangeColor(redColor,35);
+            slot.ChangeColor(normalSlotSprite);
             slot.ShowFlowEffect(false);
             slot.SetLetter("");
         }

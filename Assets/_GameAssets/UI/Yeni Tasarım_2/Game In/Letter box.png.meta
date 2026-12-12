@@ -1,0 +1,5798 @@
+fileFormatVersion: 2
+guid: 00582b92fc0d48046a54269dd1f529ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4810252657720862631
+    second: Letter box_0
+  - first:
+      213: -3741617943387279390
+    second: Letter box_1
+  - first:
+      213: 1175659328054958370
+    second: Letter box_2
+  - first:
+      213: 6634715408966793579
+    second: Letter box_3
+  - first:
+      213: 2264836918266970780
+    second: Letter box_4
+  - first:
+      213: 1692271256494202609
+    second: Letter box_5
+  - first:
+      213: 2697448516132507383
+    second: Letter box_6
+  - first:
+      213: -6792748048712627500
+    second: Letter box_7
+  - first:
+      213: 173884165080574716
+    second: Letter box_8
+  - first:
+      213: 1077135108997975233
+    second: Letter box_9
+  - first:
+      213: -7111475890136789861
+    second: Letter box_10
+  - first:
+      213: -679163540099151462
+    second: Letter box_11
+  - first:
+      213: -8274104305961198913
+    second: Letter box_12
+  - first:
+      213: 1178725378086450156
+    second: Letter box_13
+  - first:
+      213: 7186156732619012603
+    second: Letter box_14
+  - first:
+      213: -7636331735199405891
+    second: Letter box_15
+  - first:
+      213: 4435027518046976862
+    second: Letter box_16
+  - first:
+      213: -2574418487308225265
+    second: Letter box_17
+  - first:
+      213: -1469674282487671934
+    second: Letter box_18
+  - first:
+      213: 2215075523660388173
+    second: Letter box_19
+  - first:
+      213: -4381668783426370009
+    second: Letter box_20
+  - first:
+      213: 1210986793873361211
+    second: Letter box_21
+  - first:
+      213: 1896621632623522010
+    second: Letter box_22
+  - first:
+      213: 2568698567431392152
+    second: Letter box_23
+  - first:
+      213: -4529758870691235047
+    second: Letter box_24
+  - first:
+      213: -7188956831550461518
+    second: Letter box_25
+  - first:
+      213: -281879321719514594
+    second: Letter box_26
+  - first:
+      213: -305147936183461231
+    second: Letter box_27
+  - first:
+      213: -8475199945211461282
+    second: Letter box_28
+  - first:
+      213: 8939087959514783807
+    second: Letter box_29
+  - first:
+      213: -4654438157964193705
+    second: Letter box_30
+  - first:
+      213: 585305675191523475
+    second: Letter box_31
+  - first:
+      213: -3829226919537602047
+    second: Letter box_32
+  - first:
+      213: -1057567400388282622
+    second: Letter box_33
+  - first:
+      213: 3667717881619531287
+    second: Letter box_34
+  - first:
+      213: -5748210047899324950
+    second: Letter box_35
+  - first:
+      213: 4045948584360306873
+    second: Letter box_36
+  - first:
+      213: 2281198669159569030
+    second: Letter box_37
+  - first:
+      213: -7464627960470637981
+    second: Letter box_38
+  - first:
+      213: 2308191977694199244
+    second: Letter box_39
+  - first:
+      213: -4465105613533962850
+    second: Letter box_40
+  - first:
+      213: -8573950853056011887
+    second: Letter box_41
+  - first:
+      213: 3471457232590779051
+    second: Letter box_42
+  - first:
+      213: 7593861589578333990
+    second: Letter box_43
+  - first:
+      213: -582323800709742936
+    second: Letter box_44
+  - first:
+      213: -2196621064922150364
+    second: Letter box_45
+  - first:
+      213: -6644021625397805153
+    second: Letter box_46
+  - first:
+      213: -5158582417799272902
+    second: Letter box_47
+  - first:
+      213: -4243587670531618146
+    second: Letter box_48
+  - first:
+      213: -2150509386254728026
+    second: Letter box_49
+  - first:
+      213: -4576434310724625303
+    second: Letter box_50
+  - first:
+      213: 3901692743648851126
+    second: Letter box_51
+  - first:
+      213: -5272405469445320872
+    second: Letter box_52
+  - first:
+      213: -1102796645157098941
+    second: Letter box_53
+  - first:
+      213: -7725601167632306467
+    second: Letter box_54
+  - first:
+      213: 8486901709127166780
+    second: Letter box_55
+  - first:
+      213: 6556783392267377581
+    second: Letter box_56
+  - first:
+      213: 4423971048605072480
+    second: Letter box_57
+  - first:
+      213: -3980293125669750824
+    second: Letter box_58
+  - first:
+      213: 4863089188940671976
+    second: Letter box_59
+  - first:
+      213: -4412661554138925852
+    second: Letter box_60
+  - first:
+      213: -5430036124144345021
+    second: Letter box_61
+  - first:
+      213: -942749921442867638
+    second: Letter box_62
+  - first:
+      213: 7810262081327674827
+    second: Letter box_63
+  - first:
+      213: 7831666239245889903
+    second: Letter box_64
+  - first:
+      213: -588774202765774032
+    second: Letter box_65
+  - first:
+      213: -825339756555591006
+    second: Letter box_66
+  - first:
+      213: 1312182287427597685
+    second: Letter box_67
+  - first:
+      213: 7213220871913302091
+    second: Letter box_68
+  - first:
+      213: -7059306383818597234
+    second: Letter box_69
+  - first:
+      213: -5919919600313043681
+    second: Letter box_70
+  - first:
+      213: 717066759646991063
+    second: Letter box_71
+  - first:
+      213: 6787577141639312100
+    second: Letter box_72
+  - first:
+      213: -8586577957846329244
+    second: Letter box_73
+  - first:
+      213: 765045543008184961
+    second: Letter box_74
+  - first:
+      213: -2563718172814857765
+    second: Letter box_75
+  - first:
+      213: -6597428790199912260
+    second: Letter box_76
+  - first:
+      213: 3070855875029956882
+    second: Letter box_77
+  - first:
+      213: 5418494685631783496
+    second: Letter box_78
+  - first:
+      213: -2791181331309842457
+    second: Letter box_79
+  - first:
+      213: -3278546990887080393
+    second: Letter box_80
+  - first:
+      213: -4694147102195476693
+    second: Letter box_81
+  - first:
+      213: 1483618531868163414
+    second: Letter box_82
+  - first:
+      213: -7165476997635681157
+    second: Letter box_83
+  - first:
+      213: 5644379335655881850
+    second: Letter box_84
+  - first:
+      213: 1123160770431584986
+    second: Letter box_85
+  - first:
+      213: 7828341663915946879
+    second: Letter box_86
+  - first:
+      213: -8527394263476090910
+    second: Letter box_87
+  - first:
+      213: 270619324466243583
+    second: Letter box_88
+  - first:
+      213: 8779432898434325842
+    second: Letter box_89
+  - first:
+      213: -4325260121177783879
+    second: Letter box_90
+  - first:
+      213: -4720865163875789688
+    second: Letter box_91
+  - first:
+      213: -6879842457427400972
+    second: Letter box_92
+  - first:
+      213: -841987015108054807
+    second: Letter box_93
+  - first:
+      213: 287854892014082129
+    second: Letter box_94
+  - first:
+      213: -7460383878504951520
+    second: Letter box_95
+  - first:
+      213: 7752759918635968279
+    second: Letter box_96
+  - first:
+      213: 3538983976606468408
+    second: Letter box_97
+  - first:
+      213: -920010587325747931
+    second: Letter box_98
+  - first:
+      213: 2548298359490883765
+    second: Letter box_99
+  - first:
+      213: -4259630065188293317
+    second: Letter box_100
+  - first:
+      213: -2724184004539118486
+    second: Letter box_101
+  - first:
+      213: -3852399143825763861
+    second: Letter box_102
+  - first:
+      213: -5218190350730135234
+    second: Letter box_103
+  - first:
+      213: 2940172461955881587
+    second: Letter box_104
+  - first:
+      213: 8542616908632391893
+    second: Letter box_105
+  - first:
+      213: 5044691521298140015
+    second: Letter box_106
+  - first:
+      213: 2822833837542063497
+    second: Letter box_107
+  - first:
+      213: 5228552441496237988
+    second: Letter box_108
+  - first:
+      213: 4001048665100483726
+    second: Letter box_109
+  - first:
+      213: -21027459447847252
+    second: Letter box_110
+  - first:
+      213: 2666731490878889911
+    second: Letter box_111
+  - first:
+      213: -3233840596367490119
+    second: Letter box_112
+  - first:
+      213: 2524509885946940716
+    second: Letter box_113
+  - first:
+      213: 3970210772586105981
+    second: Letter box_114
+  - first:
+      213: -1448460074286616137
+    second: Letter box_115
+  - first:
+      213: -7931148842187968701
+    second: Letter box_116
+  - first:
+      213: -4452927971403553582
+    second: Letter box_117
+  - first:
+      213: 4061170728642120573
+    second: Letter box_118
+  - first:
+      213: -5782235256566971960
+    second: Letter box_119
+  - first:
+      213: 6534418468066473286
+    second: Letter box_120
+  - first:
+      213: -577512677008382024
+    second: Letter box_121
+  - first:
+      213: 2673332746756401647
+    second: Letter box_122
+  - first:
+      213: -85814058174350181
+    second: Letter box_123
+  - first:
+      213: 3391075189635962477
+    second: Letter box_124
+  - first:
+      213: -5194287561195885031
+    second: Letter box_125
+  - first:
+      213: 3442442311439543019
+    second: Letter box_126
+  - first:
+      213: 1785249538959064010
+    second: Letter box_127
+  - first:
+      213: -8930234800047030507
+    second: Letter box_128
+  - first:
+      213: 6570704765009884077
+    second: Letter box_129
+  - first:
+      213: 3319383038476980460
+    second: Letter box_130
+  - first:
+      213: -3068872715642844870
+    second: Letter box_131
+  - first:
+      213: 5649071400900045420
+    second: Letter box_132
+  - first:
+      213: 7928642070879923397
+    second: Letter box_133
+  - first:
+      213: 1954440941930110480
+    second: Letter box_134
+  - first:
+      213: -624191425711695968
+    second: Letter box_135
+  - first:
+      213: -5686438172107822550
+    second: Letter box_136
+  - first:
+      213: 3492495895915889409
+    second: Letter box_137
+  - first:
+      213: -7966906044539867527
+    second: Letter box_138
+  - first:
+      213: 7365188617925832874
+    second: Letter box_139
+  - first:
+      213: 134551626827343469
+    second: Letter box_140
+  - first:
+      213: -3109036695036176822
+    second: Letter box_141
+  - first:
+      213: -5009309927002219192
+    second: Letter box_142
+  - first:
+      213: 6971424559557505977
+    second: Letter box_143
+  - first:
+      213: 2597676721480087736
+    second: Letter box_144
+  - first:
+      213: 8694096047252512259
+    second: Letter box_145
+  - first:
+      213: -4472300549340558070
+    second: Letter box_146
+  - first:
+      213: 4143165420259198300
+    second: Letter box_147
+  - first:
+      213: -2448738918181075517
+    second: Letter box_148
+  - first:
+      213: -5447754685207141365
+    second: Letter box_149
+  - first:
+      213: -5435769651726859234
+    second: Letter box_150
+  - first:
+      213: -4568604687403147655
+    second: Letter box_151
+  - first:
+      213: 1535969618958983726
+    second: Letter box_152
+  - first:
+      213: -740509470424177161
+    second: Letter box_153
+  - first:
+      213: 4770034322344110600
+    second: Letter box_154
+  - first:
+      213: -2908859139148548617
+    second: Letter box_155
+  - first:
+      213: 4787940563455078388
+    second: Letter box_156
+  - first:
+      213: -796773964798720585
+    second: Letter box_157
+  - first:
+      213: 8612936285661748176
+    second: Letter box_158
+  - first:
+      213: 2164023374675512015
+    second: Letter box_159
+  - first:
+      213: -283841413057412210
+    second: Letter box_160
+  - first:
+      213: 307459993759036115
+    second: Letter box_161
+  - first:
+      213: 161184088502642097
+    second: Letter box_162
+  - first:
+      213: -4485085703152830707
+    second: Letter box_163
+  - first:
+      213: 7932758593708048187
+    second: Letter box_164
+  - first:
+      213: 7948147193008409297
+    second: Letter box_165
+  - first:
+      213: 370357838850131418
+    second: Letter box_166
+  - first:
+      213: 7686202522426280831
+    second: Letter box_167
+  - first:
+      213: -7757032584185151420
+    second: Letter box_168
+  - first:
+      213: -6035415746479227999
+    second: Letter box_169
+  - first:
+      213: 7924262932667615243
+    second: Letter box_170
+  - first:
+      213: 3089151264187393763
+    second: Letter box_171
+  - first:
+      213: 1267441382699397874
+    second: Letter box_172
+  - first:
+      213: 5900304437955517876
+    second: Letter box_173
+  - first:
+      213: -763193489419531077
+    second: Letter box_174
+  - first:
+      213: -9196691196295765678
+    second: Letter box_175
+  - first:
+      213: 5464353168237925539
+    second: Letter box_176
+  - first:
+      213: 3031658087440043510
+    second: Letter box_177
+  - first:
+      213: 8583079606898096331
+    second: Letter box_178
+  - first:
+      213: 4942267304626388467
+    second: Letter box_179
+  - first:
+      213: -1924575252200759797
+    second: Letter box_180
+  - first:
+      213: 2824307636472435377
+    second: Letter box_181
+  - first:
+      213: 380022174710000869
+    second: Letter box_182
+  - first:
+      213: -4213081881224719859
+    second: Letter box_183
+  - first:
+      213: 2214043956354208367
+    second: Letter box_184
+  - first:
+      213: -5313673960547671447
+    second: Letter box_185
+  - first:
+      213: -3521296493918408374
+    second: Letter box_186
+  - first:
+      213: 1331236821445496488
+    second: Letter box_187
+  - first:
+      213: 7637117989745505275
+    second: Letter box_188
+  - first:
+      213: -3251887638933713279
+    second: Letter box_189
+  - first:
+      213: -1071245308565841347
+    second: Letter box_190
+  - first:
+      213: 230026381103230411
+    second: Letter box_191
+  - first:
+      213: -6529172347921303816
+    second: Letter box_192
+  - first:
+      213: 7821503632805057153
+    second: Letter box_193
+  - first:
+      213: 1858822876771364691
+    second: Letter box_194
+  - first:
+      213: 5382540239918886475
+    second: Letter box_195
+  - first:
+      213: -5609373055088303926
+    second: Letter box_196
+  - first:
+      213: 39767643314553620
+    second: Letter box_197
+  - first:
+      213: 8445504200130143522
+    second: Letter box_198
+  - first:
+      213: 2235045853139256202
+    second: Letter box_199
+  - first:
+      213: -5337137824427165638
+    second: Letter box_200
+  - first:
+      213: -4678975421590652849
+    second: Letter box_201
+  - first:
+      213: -7310931340003743718
+    second: Letter box_202
+  - first:
+      213: -7696696374065921528
+    second: Letter box_203
+  - first:
+      213: 3074840835660473115
+    second: Letter box_204
+  - first:
+      213: -5658462284470794820
+    second: Letter box_205
+  - first:
+      213: -3502780465551788530
+    second: Letter box_206
+  - first:
+      213: 8981041315693189286
+    second: Letter box_207
+  - first:
+      213: -7330235554095682187
+    second: Letter box_208
+  - first:
+      213: -946398495008059232
+    second: Letter box_209
+  - first:
+      213: -3855995799732627065
+    second: Letter box_210
+  - first:
+      213: 9053683134071092136
+    second: Letter box_211
+  - first:
+      213: -844421399034680026
+    second: Letter box_212
+  - first:
+      213: 1104626879986669225
+    second: Letter box_213
+  - first:
+      213: 4893165272314771857
+    second: Letter box_214
+  - first:
+      213: 3194777633281693835
+    second: Letter box_215
+  - first:
+      213: -2563549189435799895
+    second: Letter box_216
+  - first:
+      213: 6430434367280609450
+    second: Letter box_217
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Letter box_0
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1060
+        width: 168
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9585ba091bc8e3db0800000000000000
+      internalID: -4810252657720862631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1229
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef6c2fed4a131cc0800000000000000
+      internalID: -3741617943387279390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_2
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1084
+        width: 252
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22917911ee7c05010800000000000000
+      internalID: 1175659328054958370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1235
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69b641238e331c50800000000000000
+      internalID: 6634715408966793579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_4
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1239
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c924e737d215e6f10800000000000000
+      internalID: 2264836918266970780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_5
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 1246
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fed0f2edb72c7710800000000000000
+      internalID: 1692271256494202609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1205
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe8bfb32234f6520800000000000000
+      internalID: 2697448516132507383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1242
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da81c3a3af4bb1a0800000000000000
+      internalID: -6792748048712627500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_8
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1239
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa61b31ab2c96200800000000000000
+      internalID: 173884165080574716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_9
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1070
+        width: 119
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc0deabca0c2fe00800000000000000
+      internalID: 1077135108997975233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_10
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1154
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c44ab2b56fe4d90800000000000000
+      internalID: -7111475890136789861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_11
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1204
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a994effcb502396f0800000000000000
+      internalID: -679163540099151462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_12
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1229
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba17a8c8f97c2d80800000000000000
+      internalID: -8274104305961198913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_13
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1197
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3b4987c7cab5010800000000000000
+      internalID: 1178725378086450156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_14
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1229
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9b904797b5ab360800000000000000
+      internalID: 7186156732619012603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1219
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8a560febc460690800000000000000
+      internalID: -7636331735199405891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_16
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1136
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bb546a7026c8d30800000000000000
+      internalID: 4435027518046976862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_17
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 1156
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f057bc09604d54cd0800000000000000
+      internalID: -2574418487308225265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1138
+        width: 130
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2839bc8d60baa9be0800000000000000
+      internalID: -1469674282487671934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_19
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1207
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47907ae3778dbe10800000000000000
+      internalID: 2215075523660388173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_20
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1213
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7260470e47f2133c0800000000000000
+      internalID: -4381668783426370009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_21
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1169
+        width: 73
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39c28ca21a4ec010800000000000000
+      internalID: 1210986793873361211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_22
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1207
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0b8dd7357225a10800000000000000
+      internalID: 1896621632623522010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_23
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1215
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b8dceccb9d5a320800000000000000
+      internalID: 2568698567431392152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_24
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b364a8e401321c0800000000000000
+      internalID: -4529758870691235047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_25
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1151
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b921d5b9d1bb3c90800000000000000
+      internalID: -7188956831550461518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_26
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1123
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a51671040961cf0800000000000000
+      internalID: -281879321719514594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_27
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 1093
+        width: 105
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a57db9195e3cbf0800000000000000
+      internalID: -305147936183461231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_28
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1124
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51c249ad8a026a80800000000000000
+      internalID: -8475199945211461282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_29
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1138
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30a9da43250e0c70800000000000000
+      internalID: 8939087959514783807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_30
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1148
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7505585d72d186fb0800000000000000
+      internalID: -4654438157964193705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_31
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1146
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3989fc6196c6f1800800000000000000
+      internalID: 585305675191523475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_32
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1030
+        width: 158
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1021990a76adbdac0800000000000000
+      internalID: -3829226919537602047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_33
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1132
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207b2d57d04c251f0800000000000000
+      internalID: -1057567400388282622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_34
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1072
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716c74e1bf956e230800000000000000
+      internalID: 3667717881619531287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_35
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1122
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed21a0ba614a30b0800000000000000
+      internalID: -5748210047899324950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_36
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1138
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b86a461dc8162830800000000000000
+      internalID: 4045948584360306873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_37
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1090
+        width: 31
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68699517a1278af10800000000000000
+      internalID: 2281198669159569030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_38
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1126
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362f2b35b60586890800000000000000
+      internalID: -7464627960470637981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_39
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1118
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd7ed7df58580020800000000000000
+      internalID: 2308191977694199244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_40
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1028
+        width: 61
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d94b40a12c802c0800000000000000
+      internalID: -4465105613533962850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_41
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1120
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19160f93025330980800000000000000
+      internalID: -8573950853056011887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_42
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1098
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2b881e5f71d2030800000000000000
+      internalID: 3471457232590779051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_43
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1097
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fbc48b1e0d26960800000000000000
+      internalID: 7593861589578333990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_44
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1108
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aeb07aa69b2be7f0800000000000000
+      internalID: -582323800709742936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_45
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1097
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42acc2797c80481e0800000000000000
+      internalID: -2196621064922150364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_46
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1092
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f76228881bbc3a0800000000000000
+      internalID: -6644021625397805153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_47
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1108
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36af725f980968b0800000000000000
+      internalID: -5158582417799272902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_48
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1093
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a4cb44f7fbb15c0800000000000000
+      internalID: -4243587670531618146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_49
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1034
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4c42a6b1bd722e0800000000000000
+      internalID: -2150509386254728026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_50
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1039
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c595bcd3d3d70c0800000000000000
+      internalID: -4576434310724625303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_51
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1044
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4b8e7d0e8952630800000000000000
+      internalID: 3901692743648851126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_52
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1070
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f82e1f827a4d6b0800000000000000
+      internalID: -5272405469445320872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_53
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1082
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a2be94b4412b0f0800000000000000
+      internalID: -1102796645157098941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_54
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1021
+        width: 76
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddeeee68ba629c490800000000000000
+      internalID: -7725601167632306467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_55
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1060
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b2e20932887c570800000000000000
+      internalID: 8486901709127166780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_56
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 954
+        height: 1055
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab174581cf5efa50800000000000000
+      internalID: 6556783392267377581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_57
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1061
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cb7b0ca3a156d30800000000000000
+      internalID: 4423971048605072480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_58
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1050
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7768e9d7823c8c0800000000000000
+      internalID: -3980293125669750824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_59
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1050
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebe9d10ad92d7340800000000000000
+      internalID: 4863089188940671976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_60
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1043
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4b68f12b313c2c0800000000000000
+      internalID: -4412661554138925852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_61
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1054
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34066d62ae2a4a4b0800000000000000
+      internalID: -5430036124144345021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_62
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1060
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46de5cf0fdaae2f0800000000000000
+      internalID: -942749921442867638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_63
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1060
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc53d308bff936c60800000000000000
+      internalID: 7810262081327674827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_64
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1039
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61bbad53faafac60800000000000000
+      internalID: 7831666239245889903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_65
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1036
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0337b376bf044d7f0800000000000000
+      internalID: -588774202765774032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_66
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1053
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a22f7f3dddcb84f0800000000000000
+      internalID: -825339756555591006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_67
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1044
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5757ea296dec53210800000000000000
+      internalID: 1312182287427597685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_68
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 883
+        width: 109
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4863dc6a228a1460800000000000000
+      internalID: 7213220871913302091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_69
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1030
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c58d7ee3e480e90800000000000000
+      internalID: -7059306383818597234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_70
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 949
+        width: 99
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15f7741d7838dda0800000000000000
+      internalID: -5919919600313043681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_71
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1035
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2dff03b6883f900800000000000000
+      internalID: 717066759646991063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_72
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1034
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2f8fcb271523e50800000000000000
+      internalID: 6787577141639312100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_73
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1034
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468de5a47d856d880800000000000000
+      internalID: -8586577957846329244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_74
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1040
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18aaff33edcfd9a00800000000000000
+      internalID: 765045543008184961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_75
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1036
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9282da7e7db6cd0800000000000000
+      internalID: -2563718172814857765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_76
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 907
+        width: 96
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8f23158793174a0800000000000000
+      internalID: -6597428790199912260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_77
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1017
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219f493f52fdd9a20800000000000000
+      internalID: 3070855875029956882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 782
+        width: 124
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842ac6a453c523b40800000000000000
+      internalID: 5418494685631783496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_79
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 604
+        width: 110
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef23931e5bb349d0800000000000000
+      internalID: -2791181331309842457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_80
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 867
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73eefbcd1e24082d0800000000000000
+      internalID: -3278546990887080393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_81
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 921
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27953ac41a0bdeb0800000000000000
+      internalID: -4694147102195476693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_82
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 835
+        width: 39
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d3036b13fd69410800000000000000
+      internalID: 1483618531868163414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_83
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 921
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7451bd82ac1f8c90800000000000000
+      internalID: -7165476997635681157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_84
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 956
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cf25fb91dd45e40800000000000000
+      internalID: 5644379335655881850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_85
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 978
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada8a3b15c4469f00800000000000000
+      internalID: 1123160770431584986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_86
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 737
+        width: 45
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73b91a544bd3ac60800000000000000
+      internalID: 7828341663915946879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_87
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 851
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7cdc1f81c98a980800000000000000
+      internalID: -8527394263476090910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_88
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 835
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7aa2087de61c300800000000000000
+      internalID: 270619324466243583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_89
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 777
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d5e88a4bfc6d970800000000000000
+      internalID: 8779432898434325842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_90
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 787
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1090406d699f3c0800000000000000
+      internalID: -4325260121177783879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_91
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 825
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884daaa452e1c7eb0800000000000000
+      internalID: -4720865163875789688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_92
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 909
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6a3666cb3e580a0800000000000000
+      internalID: -6879842457427400972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_93
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 832
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e03ef25549a054f0800000000000000
+      internalID: -841987015108054807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_94
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 795
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1589b59cf7aaef300800000000000000
+      internalID: 287854892014082129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_95
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 875
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02159a9a364677890800000000000000
+      internalID: -7460383878504951520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_96
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 745
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717ee23f116579b60800000000000000
+      internalID: 7752759918635968279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_97
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 775
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8398d672d2ffc1130800000000000000
+      internalID: 3538983976606468408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_98
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 763
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52da9d8ce377b33f0800000000000000
+      internalID: -920010587325747931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_99
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 755
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b03a234bdf5d5320800000000000000
+      internalID: 2548298359490883765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_100
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 763
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35b0e13601c2e4c0800000000000000
+      internalID: -4259630065188293317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 681
+        width: 5
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c05aac411c13ad0800000000000000
+      internalID: -2724184004539118486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_102
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 714
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be11f3bb367898ac0800000000000000
+      internalID: -3852399143825763861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_103
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 666
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39fb5ee5834597b0800000000000000
+      internalID: -5218190350730135234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_104
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 746
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a1445c6479dc820800000000000000
+      internalID: 2940172461955881587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_105
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 738
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0874351d87d8670800000000000000
+      internalID: 8542616908632391893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_106
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 744
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b8660f538520640800000000000000
+      internalID: 5044691521298140015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_107
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 722
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98db5a25b68bc2720800000000000000
+      internalID: 2822833837542063497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_108
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 703
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a772e45ebc8f8840800000000000000
+      internalID: 5228552441496237988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_109
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 724
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c7d5cff84968730800000000000000
+      internalID: 4001048665100483726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 588
+        width: 51
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6051513ab45bff0800000000000000
+      internalID: -21027459447847252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_111
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 659
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf1f297922220520800000000000000
+      internalID: 2666731490878889911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_112
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 668
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b347497c171f13d0800000000000000
+      internalID: -3233840596367490119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_113
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 471
+        width: 102
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d44d7ad5cd80320800000000000000
+      internalID: 2524509885946940716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_114
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 586
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c8c6f99a5091730800000000000000
+      internalID: 3970210772586105981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_115
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 638
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b17fc89c3906ebe0800000000000000
+      internalID: -1448460074286616137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_116
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 550
+        width: 24
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fa2a82626eee190800000000000000
+      internalID: -7931148842187968701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_117
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 473
+        width: 26
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d427164a950432c0800000000000000
+      internalID: -4452927971403553582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_118
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 529
+        width: 70
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b8decb24d2c5830800000000000000
+      internalID: 4061170728642120573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_119
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 443
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c106947baf51cfa0800000000000000
+      internalID: -5782235256566971960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_120
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 483
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645bad2d9faeeaa50800000000000000
+      internalID: 6534418468066473286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_121
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 503
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b761a1b7434cf7f0800000000000000
+      internalID: -577512677008382024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_122
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 487
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9a5d028f5991520800000000000000
+      internalID: 2673332746756401647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_123
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 483
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c78c991902fcef0800000000000000
+      internalID: -85814058174350181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_124
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 473
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6654e41be48f0f20800000000000000
+      internalID: 3391075189635962477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_125
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 114
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e60bdcbfe2ae7b0800000000000000
+      internalID: -5194287561195885031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_126
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 55
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beae02d1b0306cf20800000000000000
+      internalID: 3442442311439543019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_127
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 262
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbb51d3ffa76c810800000000000000
+      internalID: 1785249538959064010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_128
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 182
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f7d5683ce611480800000000000000
+      internalID: -8930234800047030507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_129
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 313
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da37162bb25df2b50800000000000000
+      internalID: 6570704765009884077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_130
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 192
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce090e16941d01e20800000000000000
+      internalID: 3319383038476980460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_131
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 206
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a394833568c2965d0800000000000000
+      internalID: -3068872715642844870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_132
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 182
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a27715288856e40800000000000000
+      internalID: 5649071400900045420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_133
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 160
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cce30aa4f1380e60800000000000000
+      internalID: 7928642070879923397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_134
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 78
+        width: 88
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e593e7ea19f1b10800000000000000
+      internalID: 1954440941930110480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_135
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 144
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a71c96943d6657f0800000000000000
+      internalID: -624191425711695968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_136
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 47
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2aaa4a4c96b511b0800000000000000
+      internalID: -5686438172107822550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_137
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 113
+        width: 87
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10383976386d77030800000000000000
+      internalID: 3492495895915889409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_138
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 176
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee948b92ddf6190800000000000000
+      internalID: -7966906044539867527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_139
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 56
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0383b8608663660800000000000000
+      internalID: 7365188617925832874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_140
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 160
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66aef0edf50ed100800000000000000
+      internalID: 134551626827343469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_141
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 41
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46d6b6299b7ad4d0800000000000000
+      internalID: -3109036695036176822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_142
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 175
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dd13f692b5b7ab0800000000000000
+      internalID: -5009309927002219192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_143
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 111
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3fbd263b97fb060800000000000000
+      internalID: 6971424559557505977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_144
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b83f11173dcc0420800000000000000
+      internalID: 2597676721480087736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_145
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 191
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e1d9baa42a7a870800000000000000
+      internalID: 8694096047252512259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_146
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 158
+        width: 62
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d85cb78523fe1c0800000000000000
+      internalID: -4472300549340558070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_147
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 208
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c554b309ffa7f7930800000000000000
+      internalID: 4143165420259198300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_148
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 210
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5842a8de4540ed0800000000000000
+      internalID: -2448738918181075517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_149
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 47
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0422cc2affa564b0800000000000000
+      internalID: -5447754685207141365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_150
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 87
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14c8fb3d444094b0800000000000000
+      internalID: -5435769651726859234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_151
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 58
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e96280e3e0990c0800000000000000
+      internalID: -4568604687403147655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_152
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 21
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22a7d30b3cd05510800000000000000
+      internalID: 1535969618958983726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_153
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 99
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5ed8e5f8e29b5f0800000000000000
+      internalID: -740509470424177161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_154
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 214
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80aedb581f0923240800000000000000
+      internalID: 4770034322344110600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_155
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 38
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5f6655608a1a7d0800000000000000
+      internalID: -2908859139148548617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_156
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 37
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff6c6a239e227240800000000000000
+      internalID: 4787940563455078388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_157
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 93
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b584edec4a41f4f0800000000000000
+      internalID: -796773964798720585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_158
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 15
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbd0f32beb478770800000000000000
+      internalID: 8612936285661748176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_159
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 95
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca0d253bc7280e10800000000000000
+      internalID: 2164023374675512015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_160
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 70
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e830b2a1db79f0cf0800000000000000
+      internalID: -283841413057412210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_161
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2b6ae3c31544400800000000000000
+      internalID: 307459993759036115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_162
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 160
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b525a21314ac3200800000000000000
+      internalID: 161184088502642097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_163
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 62
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d077464e056c1c1c0800000000000000
+      internalID: -4485085703152830707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_164
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 82
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f35e259e1d61e60800000000000000
+      internalID: 7932758593708048187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_165
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 57
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dac8cdc2cd7d4e60800000000000000
+      internalID: 7948147193008409297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_166
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 119
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad581700e76c32500800000000000000
+      internalID: 370357838850131418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_167
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 111
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b0eec8870eaaa60800000000000000
+      internalID: 7686202522426280831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_168
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 59
+        width: 62
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440838496fb795490800000000000000
+      internalID: -7757032584185151420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_169
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 119
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab7e470b55ed3ca0800000000000000
+      internalID: -6035415746479227999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_170
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 152
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08c2781723a8fd60800000000000000
+      internalID: 7924262932667615243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_171
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 61
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6a65f25bededa20800000000000000
+      internalID: 3089151264187393763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_172
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 37
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f27d6de83bd69110800000000000000
+      internalID: 1267441382699397874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_173
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 139
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bddffa00a712e150800000000000000
+      internalID: 5900304437955517876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_174
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 111
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc0240a0979865f0800000000000000
+      internalID: -763193489419531077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_175
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25124d7451ace5080800000000000000
+      internalID: -9196691196295765678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_176
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 21
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a41a10514845db40800000000000000
+      internalID: 5464353168237925539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_177
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 63
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdcd46d7fc921a20800000000000000
+      internalID: 3031658087440043510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_178
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 21
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc87f086d693d1770800000000000000
+      internalID: 8583079606898096331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_179
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 111
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd7845ade5769440800000000000000
+      internalID: 4942267304626388467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_180
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 160
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ed01541098a45e0800000000000000
+      internalID: -1924575252200759797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_181
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 111
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2dc50e4d4f13720800000000000000
+      internalID: 2824307636472435377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_182
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 162
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec6c5a872c164500800000000000000
+      internalID: 380022174710000869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_183
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 83
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0257f3d9502885c0800000000000000
+      internalID: -4213081881224719859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_184
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 176
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62d79f6f3dd9be10800000000000000
+      internalID: 2214043956354208367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_185
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 71
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96220599fa90246b0800000000000000
+      internalID: -5313673960547671447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_186
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 150
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a413a23de77d12fc0800000000000000
+      internalID: -3521296493918408374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_187
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 55
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aecd2ef5d0897210800000000000000
+      internalID: 1331236821445496488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_188
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3b686395e7cf960800000000000000
+      internalID: 7637117989745505275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_189
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 148
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e4fdfeb69fed2d0800000000000000
+      internalID: -3251887638933713279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_190
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 150
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a11ab411c2221f0800000000000000
+      internalID: -1071245308565841347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_191
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd60ae56c7313300800000000000000
+      internalID: 230026381103230411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_192
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 132
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6f8d4b758b365a0800000000000000
+      internalID: -6529172347921303816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_193
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 101
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182d5ca2d109b8c60800000000000000
+      internalID: 7821503632805057153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_194
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 149
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fa356de8ddbc910800000000000000
+      internalID: 1858822876771364691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_195
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 155
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e6c9d84df92ba40800000000000000
+      internalID: 5382540239918886475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_196
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 138
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac060d61de08722b0800000000000000
+      internalID: -5609373055088303926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_197
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 210
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413815df5784d8000800000000000000
+      internalID: 39767643314553620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_198
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 23
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225a3d5e255743570800000000000000
+      internalID: 8445504200130143522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_199
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 110
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8343159c5a740f10800000000000000
+      internalID: 2235045853139256202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_200
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 116
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38b7b11d6daee5b0800000000000000
+      internalID: -5337137824427165638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_201
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 33
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f483e43f4a0f01fb0800000000000000
+      internalID: -4678975421590652849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_202
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 74
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a186ec56eaa5a8a90800000000000000
+      internalID: -7310931340003743718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_203
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 71
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80283c73d67df2590800000000000000
+      internalID: -7696696374065921528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_204
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 48
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b136866e2770caa20800000000000000
+      internalID: 3074840835660473115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_205
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 296
+        width: 96
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb54c27388a1971b0800000000000000
+      internalID: -5658462284470794820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_206
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 41
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06bb90a9bf936fc0800000000000000
+      internalID: -3502780465551788530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_207
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 31
+        width: 144
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8dff63e7113ac70800000000000000
+      internalID: 8981041315693189286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_208
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 0
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d203ec995c54a90800000000000000
+      internalID: -7330235554095682187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_209
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 34
+        width: 56
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a094114597bdd2f0800000000000000
+      internalID: -946398495008059232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_210
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 294
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789d9850040cc7ac0800000000000000
+      internalID: -3855995799732627065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_211
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 187
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3b04b87d425ad70800000000000000
+      internalID: 9053683134071092136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_212
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 71
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dacc526330844f0800000000000000
+      internalID: -844421399034680026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_213
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 185
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a614f67b4c645f00800000000000000
+      internalID: 1104626879986669225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_214
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 303
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199799bd3e308e340800000000000000
+      internalID: 4893165272314771857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_215
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 8
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b885e10b451265c20800000000000000
+      internalID: 3194777633281693835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_216
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 19
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6407f28917c6cd0800000000000000
+      internalID: -2563549189435799895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Letter box_217
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 16
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa87935bcfd7d3950800000000000000
+      internalID: 6430434367280609450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Letter box_0: -4810252657720862631
+      Letter box_1: -3741617943387279390
+      Letter box_10: -7111475890136789861
+      Letter box_100: -4259630065188293317
+      Letter box_101: -2724184004539118486
+      Letter box_102: -3852399143825763861
+      Letter box_103: -5218190350730135234
+      Letter box_104: 2940172461955881587
+      Letter box_105: 8542616908632391893
+      Letter box_106: 5044691521298140015
+      Letter box_107: 2822833837542063497
+      Letter box_108: 5228552441496237988
+      Letter box_109: 4001048665100483726
+      Letter box_11: -679163540099151462
+      Letter box_110: -21027459447847252
+      Letter box_111: 2666731490878889911
+      Letter box_112: -3233840596367490119
+      Letter box_113: 2524509885946940716
+      Letter box_114: 3970210772586105981
+      Letter box_115: -1448460074286616137
+      Letter box_116: -7931148842187968701
+      Letter box_117: -4452927971403553582
+      Letter box_118: 4061170728642120573
+      Letter box_119: -5782235256566971960
+      Letter box_12: -8274104305961198913
+      Letter box_120: 6534418468066473286
+      Letter box_121: -577512677008382024
+      Letter box_122: 2673332746756401647
+      Letter box_123: -85814058174350181
+      Letter box_124: 3391075189635962477
+      Letter box_125: -5194287561195885031
+      Letter box_126: 3442442311439543019
+      Letter box_127: 1785249538959064010
+      Letter box_128: -8930234800047030507
+      Letter box_129: 6570704765009884077
+      Letter box_13: 1178725378086450156
+      Letter box_130: 3319383038476980460
+      Letter box_131: -3068872715642844870
+      Letter box_132: 5649071400900045420
+      Letter box_133: 7928642070879923397
+      Letter box_134: 1954440941930110480
+      Letter box_135: -624191425711695968
+      Letter box_136: -5686438172107822550
+      Letter box_137: 3492495895915889409
+      Letter box_138: -7966906044539867527
+      Letter box_139: 7365188617925832874
+      Letter box_14: 7186156732619012603
+      Letter box_140: 134551626827343469
+      Letter box_141: -3109036695036176822
+      Letter box_142: -5009309927002219192
+      Letter box_143: 6971424559557505977
+      Letter box_144: 2597676721480087736
+      Letter box_145: 8694096047252512259
+      Letter box_146: -4472300549340558070
+      Letter box_147: 4143165420259198300
+      Letter box_148: -2448738918181075517
+      Letter box_149: -5447754685207141365
+      Letter box_15: -7636331735199405891
+      Letter box_150: -5435769651726859234
+      Letter box_151: -4568604687403147655
+      Letter box_152: 1535969618958983726
+      Letter box_153: -740509470424177161
+      Letter box_154: 4770034322344110600
+      Letter box_155: -2908859139148548617
+      Letter box_156: 4787940563455078388
+      Letter box_157: -796773964798720585
+      Letter box_158: 8612936285661748176
+      Letter box_159: 2164023374675512015
+      Letter box_16: 4435027518046976862
+      Letter box_160: -283841413057412210
+      Letter box_161: 307459993759036115
+      Letter box_162: 161184088502642097
+      Letter box_163: -4485085703152830707
+      Letter box_164: 7932758593708048187
+      Letter box_165: 7948147193008409297
+      Letter box_166: 370357838850131418
+      Letter box_167: 7686202522426280831
+      Letter box_168: -7757032584185151420
+      Letter box_169: -6035415746479227999
+      Letter box_17: -2574418487308225265
+      Letter box_170: 7924262932667615243
+      Letter box_171: 3089151264187393763
+      Letter box_172: 1267441382699397874
+      Letter box_173: 5900304437955517876
+      Letter box_174: -763193489419531077
+      Letter box_175: -9196691196295765678
+      Letter box_176: 5464353168237925539
+      Letter box_177: 3031658087440043510
+      Letter box_178: 8583079606898096331
+      Letter box_179: 4942267304626388467
+      Letter box_18: -1469674282487671934
+      Letter box_180: -1924575252200759797
+      Letter box_181: 2824307636472435377
+      Letter box_182: 380022174710000869
+      Letter box_183: -4213081881224719859
+      Letter box_184: 2214043956354208367
+      Letter box_185: -5313673960547671447
+      Letter box_186: -3521296493918408374
+      Letter box_187: 1331236821445496488
+      Letter box_188: 7637117989745505275
+      Letter box_189: -3251887638933713279
+      Letter box_19: 2215075523660388173
+      Letter box_190: -1071245308565841347
+      Letter box_191: 230026381103230411
+      Letter box_192: -6529172347921303816
+      Letter box_193: 7821503632805057153
+      Letter box_194: 1858822876771364691
+      Letter box_195: 5382540239918886475
+      Letter box_196: -5609373055088303926
+      Letter box_197: 39767643314553620
+      Letter box_198: 8445504200130143522
+      Letter box_199: 2235045853139256202
+      Letter box_2: 1175659328054958370
+      Letter box_20: -4381668783426370009
+      Letter box_200: -5337137824427165638
+      Letter box_201: -4678975421590652849
+      Letter box_202: -7310931340003743718
+      Letter box_203: -7696696374065921528
+      Letter box_204: 3074840835660473115
+      Letter box_205: -5658462284470794820
+      Letter box_206: -3502780465551788530
+      Letter box_207: 8981041315693189286
+      Letter box_208: -7330235554095682187
+      Letter box_209: -946398495008059232
+      Letter box_21: 1210986793873361211
+      Letter box_210: -3855995799732627065
+      Letter box_211: 9053683134071092136
+      Letter box_212: -844421399034680026
+      Letter box_213: 1104626879986669225
+      Letter box_214: 4893165272314771857
+      Letter box_215: 3194777633281693835
+      Letter box_216: -2563549189435799895
+      Letter box_217: 6430434367280609450
+      Letter box_22: 1896621632623522010
+      Letter box_23: 2568698567431392152
+      Letter box_24: -4529758870691235047
+      Letter box_25: -7188956831550461518
+      Letter box_26: -281879321719514594
+      Letter box_27: -305147936183461231
+      Letter box_28: -8475199945211461282
+      Letter box_29: 8939087959514783807
+      Letter box_3: 6634715408966793579
+      Letter box_30: -4654438157964193705
+      Letter box_31: 585305675191523475
+      Letter box_32: -3829226919537602047
+      Letter box_33: -1057567400388282622
+      Letter box_34: 3667717881619531287
+      Letter box_35: -5748210047899324950
+      Letter box_36: 4045948584360306873
+      Letter box_37: 2281198669159569030
+      Letter box_38: -7464627960470637981
+      Letter box_39: 2308191977694199244
+      Letter box_4: 2264836918266970780
+      Letter box_40: -4465105613533962850
+      Letter box_41: -8573950853056011887
+      Letter box_42: 3471457232590779051
+      Letter box_43: 7593861589578333990
+      Letter box_44: -582323800709742936
+      Letter box_45: -2196621064922150364
+      Letter box_46: -6644021625397805153
+      Letter box_47: -5158582417799272902
+      Letter box_48: -4243587670531618146
+      Letter box_49: -2150509386254728026
+      Letter box_5: 1692271256494202609
+      Letter box_50: -4576434310724625303
+      Letter box_51: 3901692743648851126
+      Letter box_52: -5272405469445320872
+      Letter box_53: -1102796645157098941
+      Letter box_54: -7725601167632306467
+      Letter box_55: 8486901709127166780
+      Letter box_56: 6556783392267377581
+      Letter box_57: 4423971048605072480
+      Letter box_58: -3980293125669750824
+      Letter box_59: 4863089188940671976
+      Letter box_6: 2697448516132507383
+      Letter box_60: -4412661554138925852
+      Letter box_61: -5430036124144345021
+      Letter box_62: -942749921442867638
+      Letter box_63: 7810262081327674827
+      Letter box_64: 7831666239245889903
+      Letter box_65: -588774202765774032
+      Letter box_66: -825339756555591006
+      Letter box_67: 1312182287427597685
+      Letter box_68: 7213220871913302091
+      Letter box_69: -7059306383818597234
+      Letter box_7: -6792748048712627500
+      Letter box_70: -5919919600313043681
+      Letter box_71: 717066759646991063
+      Letter box_72: 6787577141639312100
+      Letter box_73: -8586577957846329244
+      Letter box_74: 765045543008184961
+      Letter box_75: -2563718172814857765
+      Letter box_76: -6597428790199912260
+      Letter box_77: 3070855875029956882
+      Letter box_78: 5418494685631783496
+      Letter box_79: -2791181331309842457
+      Letter box_8: 173884165080574716
+      Letter box_80: -3278546990887080393
+      Letter box_81: -4694147102195476693
+      Letter box_82: 1483618531868163414
+      Letter box_83: -7165476997635681157
+      Letter box_84: 5644379335655881850
+      Letter box_85: 1123160770431584986
+      Letter box_86: 7828341663915946879
+      Letter box_87: -8527394263476090910
+      Letter box_88: 270619324466243583
+      Letter box_89: 8779432898434325842
+      Letter box_9: 1077135108997975233
+      Letter box_90: -4325260121177783879
+      Letter box_91: -4720865163875789688
+      Letter box_92: -6879842457427400972
+      Letter box_93: -841987015108054807
+      Letter box_94: 287854892014082129
+      Letter box_95: -7460383878504951520
+      Letter box_96: 7752759918635968279
+      Letter box_97: 3538983976606468408
+      Letter box_98: -920010587325747931
+      Letter box_99: 2548298359490883765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

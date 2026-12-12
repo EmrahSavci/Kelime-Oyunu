@@ -167,7 +167,7 @@ public class LevelProgressManager : MonoBehaviour
                 : savedLevel;
 
             civilization.SetCivilizationInfo(
-                displayLevel,
+                savedLevel,
                 isUnlocked
             );
         }

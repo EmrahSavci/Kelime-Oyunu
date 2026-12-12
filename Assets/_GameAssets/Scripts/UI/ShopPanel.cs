@@ -7,6 +7,18 @@ public class ShopPanel : MonoBehaviour,IPanelAnimation
 {
 
     [SerializeField] private Transform[] shopItemsPanel;
+    [SerializeField] private GameObject backButton;
+    [SerializeField] private GameObject settingsButton;
+    void OnEnable()
+    {
+        backButton.SetActive(true);
+        settingsButton.SetActive(false);
+    }
+    void OnDisable()
+    {
+        backButton.SetActive(false);
+        settingsButton.SetActive(true);
+    }
     public async void Animation()
     {
        for (int i = 0; i < shopItemsPanel.Length; i++)

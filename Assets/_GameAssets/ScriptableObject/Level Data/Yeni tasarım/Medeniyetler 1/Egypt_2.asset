@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Egypt_2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  LevelBackground: {fileID: 21300000, guid: 34282777bb9d05e46bd18d1636d29674, type: 3}
+  secretPhrase: sfenks
+  completionInfo: "<b>SFENKS</b>, Antik M\u0131s\u0131r\u2019da genellikle aslan
+    g\xF6vdeli ve insan ba\u015Fl\u0131 olarak tasvir edilen bir fig\xFCrd\xFCr.
+    En \xFCnl\xFC \xF6rne\u011Fi, Giza\u2019daki piramitlerin yak\u0131n\u0131nda
+    yer alan B\xFCy\xFCk Sfenks\u2019tir."
+  secretPhrasePicture: {fileID: 21300000, guid: e8a3634b70d7f13469ec001214a15b6f, type: 3}
+  littleDescription: Sfenks nedir?
+  questions:
+  - question: "Sazlar\u0131 \xF6rerek yap\u0131lan yer yayg\u0131s\u0131."
+    answer: HASIR
+    secretRevealIndices: 02000000
+  - question: "Gize\u2019deki ikinci b\xFCy\xFCk piramidi yapt\u0131ran, Keops\u2019un
+      o\u011Flu."
+    answer: KEFREN
+    secretRevealIndices: 02000000
+  - question: "Tepesi k\xFC\xE7\xFCk bir piramit bi\xE7imindeki dikilita\u015F."
+    answer: "OBEL\u0130SK"
+    secretRevealIndices: 02000000
+  - question: "Nil suyunu tarlalara ta\u015F\u0131yan yapay su yolu."
+    answer: KANAL
+    secretRevealIndices: 02000000
+  - question: "Firavun heykellerinde \xE7eneye tak\u0131lan \xF6rg\xFCl\xFC s\xFCs."
+    answer: SAKAL
+    secretRevealIndices: 02000000
+  - question: "Tutankamon\u2019un y\xFCz\xFCn\xFC \xF6rten \xFCnl\xFC alt\u0131n
+      eser."
+    answer: MASKE
+    secretRevealIndices: 02000000
+  goldReward: 10

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Medeniyetler
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: f14978aa5d843e14cb474fc7ff2c1056, type: 2}
+  - {fileID: 11400000, guid: 2c14593e3ff9723419a045a61ccc3212, type: 2}
+  - {fileID: 11400000, guid: 579dab50c0fdd0f479b6154cd37cf0b2, type: 2}
+  - {fileID: 11400000, guid: 88914755561d40a4c958207465288a7a, type: 2}
+  - {fileID: 11400000, guid: 4807f6dcd21dc8041bb7c1843fa3f92e, type: 2}
+  - {fileID: 11400000, guid: 49cfe04b6e9074943b8e648694a3b097, type: 2}
+  - {fileID: 11400000, guid: 8888518492d8b6a49803d45907cee0b6, type: 2}
+  - {fileID: 11400000, guid: e212e072213271144bd41888bac9af08, type: 2}
+  - {fileID: 11400000, guid: 01c60fe2ac9064e469227bcf4f97fba4, type: 2}
+  - {fileID: 11400000, guid: 869536cd55f955a4abf116429dc894b2, type: 2}
+  - {fileID: 11400000, guid: 45be3fd0f97d64e4984e8c70c0c29ca6, type: 2}
+  - {fileID: 11400000, guid: b59c6c341770c0740a8f9604034bf9d6, type: 2}
+  - {fileID: 11400000, guid: 7b8ed07b358f75a408932568b05af695, type: 2}
+  - {fileID: 11400000, guid: 782ee53ba034aae478469ce2d91e4935, type: 2}
+  - {fileID: 11400000, guid: 7ebe76f405db07d4591493dd960ee521, type: 2}
+  CivilizationName: Medeniyetler
+  civilization: 0
+  backgroundSprite: {fileID: 21300000, guid: 34282777bb9d05e46bd18d1636d29674, type: 3}
+  TreasureDiscoveryPicture: {fileID: 21300000, guid: 419a2549c148fd74ea0f83b47f07672a, type: 3}
+  treasureDiscoveryText: "M\u0131s\u0131r'\u0131 Ke\u015Ffet"
+  ambienceSound: {fileID: 8300000, guid: 1f8f57a7d4f85ad4eb04b3c39d92622c, type: 3}

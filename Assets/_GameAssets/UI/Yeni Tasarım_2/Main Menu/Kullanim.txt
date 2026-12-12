@@ -1,0 +1,30 @@
+WEP | Ana menü görselleri
+
+Referans çözünürlük 864 × 1536 pikseldir. PNG parçaları doğal çözünürlükte
+kırpılmıştır. Dekorlar, taşlar, butonlar, simgeler ve metinler alfa kanalı taşır.
+
+Menüyü kurma
+1. yerlesim.json içindeki layers listesini artan z sırasıyla çiz.
+   x ve y, boşluk ve gölgeler dâhil, her PNG'nin sol üst köşesidir.
+   Koordinatlar ekranın sol üstünden sağa ve aşağı doğru artar.
+2. Farklı ekranlarda öğeleri orantılı ölçekle. Üst köşe kontrollerini güvenli
+   alana, alt menüyü alt güvenli kenara, logo ve Oyna grubunu ortaya bağla.
+   anchor alanları gruplar için hizalama önerisidir.
+3. metin klasörü referanstaki yazıların görsel karşılıklarını içerir. Canlı
+   bakiyeyi ve yerelleştirilen yazıları, istenirse bu PNG'lerin yerine oyun
+   motorunun metin bileşeniyle çiz. Örnek bakiyenin sağ kenarı x=791
+   civarındadır. Sayı değişirken sağa hizala. Metin rengi koyu laciverttir.
+4. hit_areas_xywh dizileri sol, üst, genişlik ve yükseklik bildirir.
+   Alt çubuğun sol yarısı Mağaza, sağ yarısı Koleksiyon içindir.
+
+Kısa kurulum
+hazir klasöründe pusula ve dalga dâhil tam arka plan, birleşik WEP logosu,
+ayar düğmesi, yazısız altın sayacı, yazısız Oyna düğmesi ve yazısız alt menü
+bulunur. optional_groups her birleşik görselin yerini ve içerdiği parçaları
+listeler. Birleşik görseli kullanırken içerdiği katmanları ayrıca çizme.
+
+Kaynak ve önizleme
+kontrol/referans.png verilen ana menünün görünümüdür. kontrol/birlesim.png
+paketteki 22 katmandan oluşturuldu. Tek katmanlı kaynakta kapalı kalan
+arka plan, boş buton yüzeyleri ve W/P taşlarının örtüşen kenarları tamamlandı.
+Bitişik taşlar referanstaki sırayla, E önde olacak şekilde çizilir.

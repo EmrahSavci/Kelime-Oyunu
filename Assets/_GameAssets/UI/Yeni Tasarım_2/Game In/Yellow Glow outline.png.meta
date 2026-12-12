@@ -1,0 +1,818 @@
+fileFormatVersion: 2
+guid: 2cf5930c873314149a6efe51c70bfaa7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -429361079046530526
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_0"
+  - first:
+      213: 5461403768382759553
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_1"
+  - first:
+      213: -5284652539854682272
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_2"
+  - first:
+      213: 8306979404071012837
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_3"
+  - first:
+      213: -4582028834167450617
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_4"
+  - first:
+      213: -57456283629030859
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_5"
+  - first:
+      213: -4403025965011117756
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_6"
+  - first:
+      213: -1398924376017724930
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_7"
+  - first:
+      213: -171211627762154110
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_8"
+  - first:
+      213: 5399923550506714279
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_9"
+  - first:
+      213: 4597728962698229571
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_10"
+  - first:
+      213: 2775498018203179262
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_11"
+  - first:
+      213: -4561305875269576721
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_12"
+  - first:
+      213: 345310278403491217
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_13"
+  - first:
+      213: -3330579127844837534
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_14"
+  - first:
+      213: 2889555270770507763
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_15"
+  - first:
+      213: -405540290768324814
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_16"
+  - first:
+      213: -3859595837676927663
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_17"
+  - first:
+      213: -2783187953323183211
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_18"
+  - first:
+      213: -6791827575563757455
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_19"
+  - first:
+      213: -6678656155177409312
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_20"
+  - first:
+      213: 2085440571091011186
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_21"
+  - first:
+      213: -3655582204570543766
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_22"
+  - first:
+      213: -1393684015164715013
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_23"
+  - first:
+      213: 5196212073027987064
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_24"
+  - first:
+      213: 2589400113856091292
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_25"
+  - first:
+      213: 2979533876400082112
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_26"
+  - first:
+      213: 4488853818936331085
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_27"
+  - first:
+      213: 5324402766329546614
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_28"
+  - first:
+      213: -3622699416914806578
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_29"
+  - first:
+      213: 7813277138381147520
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_30"
+  - first:
+      213: 4853532484659699549
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_31"
+  - first:
+      213: -2927131077010840447
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_32"
+  - first:
+      213: -8383400955013241710
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_33"
+  - first:
+      213: -7280820316410884586
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_34"
+  - first:
+      213: -3270663556509314666
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_35"
+  - first:
+      213: 8841572302194748512
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_36"
+  - first:
+      213: 2306940115708318764
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_37"
+  - first:
+      213: 3614993548241770341
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_38"
+  - first:
+      213: 3358094462546272486
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_39"
+  - first:
+      213: -7001534640717966473
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_40"
+  - first:
+      213: 8128391005861270170
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_41"
+  - first:
+      213: -8228772416228172170
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_42"
+  - first:
+      213: -870605630577125699
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_43"
+  - first:
+      213: 8896344747039417068
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_44"
+  - first:
+      213: 3557564841976956050
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_45"
+  - first:
+      213: 671841927953538421
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_46"
+  - first:
+      213: 1581863018530136966
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_47"
+  - first:
+      213: -1610048548107485099
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_48"
+  - first:
+      213: 515550668432745177
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_49"
+  - first:
+      213: 7547704439920745438
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_50"
+  - first:
+      213: 6814631278800327401
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_51"
+  - first:
+      213: -6808163332595592624
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_52"
+  - first:
+      213: -4904929694155813762
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_53"
+  - first:
+      213: 6014231701536596271
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_54"
+  - first:
+      213: -6146504178513333365
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_55"
+  - first:
+      213: 9170110599145631672
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_56"
+  - first:
+      213: -4881111472935533343
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_57"
+  - first:
+      213: 948072555007925084
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_58"
+  - first:
+      213: -264336667039502968
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_59"
+  - first:
+      213: -8728697957831835013
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_60"
+  - first:
+      213: -464638749510971694
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_61"
+  - first:
+      213: 9070690263996778680
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_62"
+  - first:
+      213: -3562957375821873116
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_63"
+  - first:
+      213: -8326695234153772717
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_64"
+  - first:
+      213: 5879094391722865492
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_65"
+  - first:
+      213: -5225719503635736178
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_66"
+  - first:
+      213: 4084956174807702195
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_67"
+  - first:
+      213: -5857388798058230261
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_68"
+  - first:
+      213: 2573342246620337153
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_69"
+  - first:
+      213: -3796674383048110670
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_70"
+  - first:
+      213: -2353138938180816377
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_71"
+  - first:
+      213: -3629325878907716095
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_72"
+  - first:
+      213: 6633102545599159821
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_73"
+  - first:
+      213: -2522314509299873091
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_74"
+  - first:
+      213: -624070692482774381
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_75"
+  - first:
+      213: -4294904630779197072
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_76"
+  - first:
+      213: -5532660139017147351
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_77"
+  - first:
+      213: -265928053856572560
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_78"
+  - first:
+      213: 4199794306363699609
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_79"
+  - first:
+      213: 6854691997746093400
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_80"
+  - first:
+      213: 4547559202281993642
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_81"
+  - first:
+      213: 2788658809554837653
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_82"
+  - first:
+      213: 7251588221509593993
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_83"
+  - first:
+      213: 22474264979350412
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_84"
+  - first:
+      213: 3971176636377155703
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_85"
+  - first:
+      213: -2663716785153643809
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_86"
+  - first:
+      213: -5643513083682463948
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_87"
+  - first:
+      213: 4412307158815200271
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_88"
+  - first:
+      213: 1625575321243829692
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_89"
+  - first:
+      213: -5423886057021452357
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_90"
+  - first:
+      213: 4127266447676460349
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_91"
+  - first:
+      213: -3303937315565836440
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_92"
+  - first:
+      213: -1062811398084256817
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_93"
+  - first:
+      213: 600080400223022149
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_94"
+  - first:
+      213: -5968010588265818569
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_95"
+  - first:
+      213: 4999956013140863263
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_96"
+  - first:
+      213: 9057588751256623327
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_97"
+  - first:
+      213: 4483141959292788113
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_98"
+  - first:
+      213: 5249410548550363955
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_99"
+  - first:
+      213: -3399488498788571747
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_100"
+  - first:
+      213: -6412145895373121128
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_101"
+  - first:
+      213: 4193962217517556765
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_102"
+  - first:
+      213: -4687797724839854519
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_103"
+  - first:
+      213: 7352328640971771374
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_104"
+  - first:
+      213: -960296509320084128
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_105"
+  - first:
+      213: 4040609131504277382
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_106"
+  - first:
+      213: 1485612109823015697
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_107"
+  - first:
+      213: -6929588077021788407
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_108"
+  - first:
+      213: 3429682548585867722
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_109"
+  - first:
+      213: -3030885014696217531
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_110"
+  - first:
+      213: -3714272239002628143
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_111"
+  - first:
+      213: 2382435401665326904
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_112"
+  - first:
+      213: -6892795732118285084
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_113"
+  - first:
+      213: -7163836398466139498
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_114"
+  - first:
+      213: 688679056130328041
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_115"
+  - first:
+      213: 4228654862350117791
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_116"
+  - first:
+      213: 3984327188354378034
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_117"
+  - first:
+      213: 2047154582801281842
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_118"
+  - first:
+      213: -4157685469148803449
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_119"
+  - first:
+      213: -2862327628711275694
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_120"
+  - first:
+      213: -1120281045691520323
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_121"
+  - first:
+      213: -3342231179517151973
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_122"
+  - first:
+      213: 8057526625262570843
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_123"
+  - first:
+      213: 128243899821557327
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_124"
+  - first:
+      213: -8311663065023619875
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_125"
+  - first:
+      213: -9176223670928242024
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_126"
+  - first:
+      213: 963393581062157024
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_127"
+  - first:
+      213: -3323115555132489608
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_128"
+  - first:
+      213: 8894309912335522213
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_129"
+  - first:
+      213: 5147767955051937727
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_130"
+  - first:
+      213: -2144430278354656257
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_131"
+  - first:
+      213: 3031667177392112062
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_132"
+  - first:
+      213: -2920347121582872048
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_133"
+  - first:
+      213: 1354914812999765896
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_134"
+  - first:
+      213: 6648332937819174500
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_135"
+  - first:
+      213: -3136582388078054809
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_136"
+  - first:
+      213: 1338222510651843487
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_137"
+  - first:
+      213: 7543966770128060160
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_138"
+  - first:
+      213: 4235726005984192470
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_139"
+  - first:
+      213: -6600054296583621511
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_140"
+  - first:
+      213: -2175145656893633833
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_141"
+  - first:
+      213: 1441471342307669482
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_142"
+  - first:
+      213: 4297657446931112947
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_143"
+  - first:
+      213: 2060866340151830695
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_144"
+  - first:
+      213: 2909497227232715358
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_145"
+  - first:
+      213: -5866790059122209608
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_146"
+  - first:
+      213: 5856578190441174765
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_147"
+  - first:
+      213: -4721124187067886426
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_148"
+  - first:
+      213: -8581385876802574105
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_149"
+  - first:
+      213: -137647563360283579
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_150"
+  - first:
+      213: -8048575703168394389
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_151"
+  - first:
+      213: -150677561944197375
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_152"
+  - first:
+      213: -5591114687164900849
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_153"
+  - first:
+      213: -9193788827575557449
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_154"
+  - first:
+      213: -2065572947471085126
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_155"
+  - first:
+      213: -2741701675144053209
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_156"
+  - first:
+      213: 4743203267912798064
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_157"
+  - first:
+      213: -8270818207694853855
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_158"
+  - first:
+      213: 4110008350872954099
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_159"
+  - first:
+      213: 6000106590018126097
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_160"
+  - first:
+      213: 2611210730157600107
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_161"
+  - first:
+      213: -5078607242821556403
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_162"
+  - first:
+      213: 8331067012038244453
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_163"
+  - first:
+      213: -4570761549611891179
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_164"
+  - first:
+      213: 3082622922614207498
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_165"
+  - first:
+      213: -7460422477435764768
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_166"
+  - first:
+      213: 5792659701335127980
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_167"
+  - first:
+      213: 7658123913095520779
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_168"
+  - first:
+      213: -1423864487821996709
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_169"
+  - first:
+      213: 9221214515604304260
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_170"
+  - first:
+      213: 3962571518045348919
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_171"
+  - first:
+      213: -210450082997105427
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_172"
+  - first:
+      213: -505864360647774845
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_173"
+  - first:
+      213: 133855134173104458
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_174"
+  - first:
+      213: 131682416469093703
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_175"
+  - first:
+      213: -6077764048610862695
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_176"
+  - first:
+      213: -7082572143298499503
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_177"
+  - first:
+      213: 5056854319252720549
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_178"
+  - first:
+      213: 2706512230053052318
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_179"
+  - first:
+      213: 6534639694441672292
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_180"
+  - first:
+      213: 4819212367962703367
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_181"
+  - first:
+      213: 6589580296647011360
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_182"
+  - first:
+      213: 4999406321740182183
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_183"
+  - first:
+      213: 1087084402509087249
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_184"
+  - first:
+      213: 3059832634968202932
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_185"
+  - first:
+      213: -2615820331439979023
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_186"
+  - first:
+      213: 2475645900258302965
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_187"
+  - first:
+      213: 5357326711153702661
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_188"
+  - first:
+      213: -4682946935508547356
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_189"
+  - first:
+      213: 6036919367903750035
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_190"
+  - first:
+      213: -422803298271082478
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_191"
+  - first:
+      213: -3404551677907728402
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_192"
+  - first:
+      213: 3165954547003859634
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_193"
+  - first:
+      213: 7400929653386553036
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_194"
+  - first:
+      213: 8204546975280007234
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_195"
+  - first:
+      213: -2523918296815827911
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_196"
+  - first:
+      213: 5368255458662772911
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_197"
+  - first:
+      213: 8783127077135548871
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_198"
+  - first:
+      213: -7190067710187654186
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_199"
+  - first:
+      213: -8620587807793602794
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_200"
+  - first:
+      213: -1217976569611657411
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_201"
+  - first:
+      213: -6839598760511964585
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_202"
+  - first:
+      213: 530555286889718069
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_203"
+  - first:
+      213: -6173148019671868297
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_204"
+  - first:
+      213: -4039540687702742485
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_205"
+  - first:
+      213: 8123878622493959524
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_206"
+  - first:
+      213: 7593724367343850758
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_207"
+  - first:
+      213: -5017976115439200600
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_208"
+  - first:
+      213: 634452049784673679
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_209"
+  - first:
+      213: 3729221427253510586
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_210"
+  - first:
+      213: -245685649244263317
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_211"
+  - first:
+      213: 234357642389068401
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_212"
+  - first:
+      213: 5613035355633713274
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_213"
+  - first:
+      213: -6914691338053455504
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_214"
+  - first:
+      213: 9198696389534934594
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_215"
+  - first:
+      213: -367094855831140644
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_216"
+  - first:
+      213: -3324299686181859107
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_217"
+  - first:
+      213: -2174627233751382861
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_218"
+  - first:
+      213: -4928723241293891631
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_219"
+  - first:
+      213: 2635164113066399761
+    second: "ChatGPT G\xF6rseli 24 Kas 2026 16_57_17-4_220"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yellow Glow outline_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 280
+        width: 680
+        height: 680
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 1, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da1352aa3fd28744a955bd694bff9e52
+      internalID: 1443752828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1254.0,"y":1254.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Yellow Glow outline_0: 1443752828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -7,9 +7,8 @@ public class Civilizition : MonoBehaviour
 {
     public CivilizationType civilizationType;
     [Header("Referances")]
-    
-    [SerializeField] private Sprite openCivilization;
-    [SerializeField] private Sprite closeCivilization;
+
+    [SerializeField] private LevelDataPool UnityLevelData;
     [SerializeField] private TextMeshProUGUI civilizationNameText;
     [SerializeField] private GameObject lockIcon;
     [SerializeField] private GameObject completedIcon;
@@ -17,12 +16,16 @@ public class Civilizition : MonoBehaviour
     [Header("Civilization Info")]
     [SerializeField] private TextMeshProUGUI levelText;
     [SerializeField] private string civilizationName;
+    [SerializeField] private Slider proggresSlider;
     public int civilizationIndex=10;
     public int civilizationLevel=0;
+    public bool isCompleted = false;
     void Start()
     {
-        civilizationNameText.text = civilizationName.ToString();
+        //civilizationNameText.text = UnityLevelData.CivilizationName.ToString();
         button.onClick.AddListener(OnCivilizationClicked);
+        proggresSlider.maxValue = UnityLevelData.datas.Count;
+       
     }
 
     public void SetCivilizationInfo(
@@ -33,49 +36,57 @@ public class Civilizition : MonoBehaviour
         civilizationIndex =
             (int)civilizationType;
 
-        bool isCompleted =
-            level > 10;
+        bool _isCompleted =
+            level > UnityLevelData.datas.Count;
 
         // Level hiçbir zaman UI'da 10'u geçmesin.
         civilizationLevel =
             Mathf.Clamp(
                 level,
                 1,
-                10
+                UnityLevelData.datas.Count
             );
 
-        if (isCompleted)
+        proggresSlider.maxValue = UnityLevelData.datas.Count;
+        if (level<=1)
         {
-            levelText.text =
-                "Tamamlandı";
+            proggresSlider.value = level-1;
         }
         else
         {
+            proggresSlider.value = level;
+        }
+        if (_isCompleted)
+        {
             levelText.text =
-                "Seviye " +
-                civilizationLevel;
+                "Tamamlandı";
+            isCompleted = true;
+            proggresSlider.value = proggresSlider.maxValue; 
+        }
+        else
+        {
+            levelText.text = level + "/" + UnityLevelData.datas.Count + " Bölüm";
+               
         }
 
-        lockIcon.SetActive(
-            !isUnlocked
-        );
+        //lockIcon.SetActive(
+        //    !isUnlocked
+        //);
 
-        completedIcon.SetActive(
-            isCompleted
-        );
+        
 
         button.interactable =
             isUnlocked;
     }
     public void OnCivilizationClicked()
     {
-        if (lockIcon.activeSelf)
+        if (lockIcon.activeSelf || isCompleted)
         {
             Debug.Log("This civilization is locked.");
             return;
         }
         // GameManager.Instance.StartLevel(civilizationIndex,civilizationLevel-1);
         CivilizationLevelSelect.Instance.GetCivilizationData(civilizationName, civilizationLevel, civilizationIndex);
-        CivilizationLevelSelect.Instance.OpenPanel();
+        CivilizationLevelSelect.Instance.LoadLevel();
     }
 }
