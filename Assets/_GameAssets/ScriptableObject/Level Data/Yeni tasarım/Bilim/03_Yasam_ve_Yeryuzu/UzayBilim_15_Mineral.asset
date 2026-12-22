@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_15_Mineral
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 9
+  LevelBackground: {fileID: 0}
+  secretPhrase: "M\u0130NERAL"
+  completionInfo: "<b>M\u0130NERAL</b> Mineraller, do\u011fal olarak olu\u015fan ve belirli bir atom d\u00fczeni bulunan kat\u0131 maddelerdir. Kuvars ve feldispat, kaya\u00e7larda s\u0131k g\u00f6r\u00fclen \u00f6rneklerdir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Mineral nedir?"
+  questions:
+  - question: "F\u0131st\u0131k \u00e7e\u015fidinin kozalaklar\u0131ndan yenebilir tohum al\u0131nan, i\u011fne yaprakl\u0131 a\u011fac\u0131n genel ad\u0131."
+    answer: "\u00c7AM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "\u0130lkbaharda tarlada ye\u015ferip yaz\u0131n hasat edilecek tah\u0131l bitkilerine verilen genel ad."
+    answer: "EK\u0130N"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Anne ve babadan gelen DNA par\u00e7alar\u0131nda ta\u015f\u0131nan, \u00f6rne\u011fin kan grubunu etkileyebilen kal\u0131tsal bilgi birimi."
+    answer: "GEN"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Dana yavrusu do\u011furan yeti\u015fkin di\u015fi s\u0131\u011f\u0131r\u0131n g\u00fcnl\u00fck ad\u0131."
+    answer: "\u0130NEK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Canl\u0131lar bilimsel olarak iki s\u00f6zc\u00fckl\u00fc bir adla tan\u0131mlan\u0131r. Bu adla g\u00f6sterilen en temel s\u0131n\u0131fland\u0131rma basama\u011f\u0131 hangisidir?"
+    answer: "T\u00dcR"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Co\u011frafyada \u201cyayla\u201d anlam\u0131na yak\u0131n kullan\u0131lan, \u00e7evresine g\u00f6re y\u00fcksek ve geni\u015f d\u00fcz arazi."
+    answer: "PLATO"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Sahra ve Gobi\u2019nin ortak oldu\u011fu, y\u0131ll\u0131k ya\u011f\u0131\u015f\u0131n \u00e7ok az g\u00f6r\u00fcld\u00fc\u011f\u00fc do\u011fal ortam t\u00fcr\u00fc."
+    answer: "\u00c7\u00d6L"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - "\u00d6"
+  - "L"
+  - "P"
+  - "\u0130"
+  - "K"
+  - "\u00c7"
+  - "A"
+  - "M"
+  - "N"
+  - "E"
+  - "O"
+  - "T"
+  - "\u00dc"
+  - "R"
+  - "G"
+  goldReward: 10
+#                                                                                                                                                         .

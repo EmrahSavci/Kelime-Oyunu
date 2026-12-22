@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MogolAndTurk_3
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 12
-  LevelBackground: {fileID: 21300000, guid: f683c2e1d1d17eb4e904dcb942635d0c, type: 3}
+  LevelBackground: {fileID: 21300000, guid: e51405a2f13427f4da0f94d7a8893b69, type: 3}
   secretPhrase: "KUB\u0130LAY"
   completionInfo: "<b>KUB\u0130LAY</b>, Cengiz Han\u2019\u0131n torunu olan bir Mo\u011Fol
     h\xFCk\xFCmdar\u0131d\u0131r. 1271\u2019de \xC7in\u2019de Yuan Hanedan\u0131\u2019n\u0131
@@ -21,32 +21,54 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 1a9028594a36bb74d867ebf5ddeafec1, type: 3}
   littleDescription: Kubilay Kimdir?
   questions:
-  - question: "Eski T\xFCrklerde ka\u011Fanla e\u015F anlaml\u0131 h\xFCk\xFCmdar
-      unvan\u0131."
-    answer: HAKAN
+  - question: "Kat\u0131r\u0131n s\u0131rt\u0131nda ta\u015F\u0131d\u0131\u011F\u0131
+      e\u015Fyalar\u0131n b\xFCt\xFCn\xFC."
+    answer: "Y\xDCK"
     secretRevealIndices: 02000000
-  - question: "Kay\u0131 ve K\u0131n\u0131k boylar\u0131n\u0131 da i\xE7ine alan
-      T\xFCrk boylar toplulu\u011Fu."
-    answer: "O\u011EUZ"
+    keyboardPath: 
+  - question: "\u015Eeref s\xF6zc\xFC\u011F\xFCn\xFCn e\u015F anlaml\u0131s\u0131."
+    answer: ONUR
     secretRevealIndices: 02000000
-  - question: "G\xFCney Mo\u011Folistan\u2019dan \xC7in\u2019e uzanan b\xFCy\xFCk
-      \xE7\xF6l."
-    answer: "GOB\u0130"
+    keyboardPath: 
+  - question: "\xC7ad\u0131r\u0131n \xF6n\xFCnde s\u0131rayla tutulan koruma g\xF6revi."
+    answer: "N\xD6BET"
     secretRevealIndices: 02000000
-  - question: "Orhun\u2019daki dikili ta\u015Flar i\xE7in de kullan\u0131lan, an\u0131t
-      anlam\u0131ndaki s\xF6z."
-    answer: "AB\u0130DE"
+    keyboardPath: 
+  - question: "Emrinde \xE7al\u0131\u015Fanlara talimat verme yetkisi olan ki\u015Fi."
+    answer: "AM\u0130R"
     secretRevealIndices: 02000000
-  - question: "Orhun Yaz\u0131tlar\u0131nda ad\u0131 ge\xE7en, K\xFCl Tigin\u2019in
-      a\u011Fabeyi olan ka\u011Fan."
-    answer: "B\u0130LGE"
+    keyboardPath: 
+  - question: "G\xF6\xE7er \xE7ad\u0131rlar\u0131n\u0131n dokumas\u0131nda kullan\u0131lan
+      ke\xE7i t\xFCy\xFC."
+    answer: KIL
     secretRevealIndices: 02000000
-  - question: "Malazgirt Zaferi ile kap\u0131lar\u0131 T\xFCrklere a\xE7\u0131lan
-      yar\u0131mada.\r\n\r\n"
-    answer: ANADOLU
+    keyboardPath: 
+  - question: "Han\u0131n haberini at s\u0131rt\u0131nda obadan obaya ta\u015F\u0131yan
+      g\xF6revli."
+    answer: ULAK
     secretRevealIndices: 02000000
-  - question: "O\u011Fuzlarda Kay\u0131 veya K\u0131n\u0131k gibi topluluklar\u0131n
-      her biri."
-    answer: BOY
+    keyboardPath: 
+  - question: "Eski T\xFCrklerde bir boyun ba\u015F\u0131ndaki ki\u015Finin unvan\u0131."
+    answer: BEY
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - "\xDC"
+  - K
+  - A
+  - M
+  - Y
+  - I
+  - L
+  - "\u0130"
+  - E
+  - B
+  - U
+  - R
+  - T
+  - "\xD6"
+  - N
+  - O
   goldReward: 10

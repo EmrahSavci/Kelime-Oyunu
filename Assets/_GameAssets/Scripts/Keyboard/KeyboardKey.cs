@@ -25,6 +25,8 @@ public class KeyboardKey : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     public event System.Action<KeyboardKey> Depleted;
     private bool cached;
     private Color normalCountColor;
+    private Vector3 breakPosition, breakScale;
+    private bool breakDetached;
 
     private WordSwipeKeyboard keyboard;
     private Sprite normalSprite;
@@ -86,10 +88,27 @@ public class KeyboardKey : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         SetSelected(false);
         // Particle efektini daha sonra buradan veya Inspector eventinden tetikle.
         // Efekt kaybolan kutunun child'i olmamali.
-        breakAnimation.transform.SetParent(transform.parent, true);
+        if (breakAnimation && breakAnimation.transform.parent == transform)
+        {
+            breakPosition = breakAnimation.transform.localPosition;
+            breakScale = breakAnimation.transform.localScale;
+            breakAnimation.transform.SetParent(transform.parent, true);
+            breakDetached = true;
+        }
         Depleted?.Invoke(this);
         onDepleted?.Invoke();
         gameObject.SetActive(false);
+    }
+
+    // Yeni dizilimde efekt de kendi tuşuyla birlikte taşınmalı ve ölçeklenmeli.
+    internal void RestoreBreakEffect()
+    {
+        if (!breakDetached || !breakAnimation) return;
+        breakAnimation.SetActive(false);
+        breakAnimation.transform.SetParent(transform, false);
+        breakAnimation.transform.localPosition = breakPosition;
+        breakAnimation.transform.localScale = breakScale;
+        breakDetached = false;
     }
 
     public void SetSelected(bool value)

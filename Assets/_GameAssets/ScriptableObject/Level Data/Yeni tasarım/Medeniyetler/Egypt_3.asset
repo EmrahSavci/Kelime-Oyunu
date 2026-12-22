@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Egypt_3
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 3
-  LevelBackground: {fileID: 21300000, guid: 34282777bb9d05e46bd18d1636d29674, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 892a237ad6efc88448ee2438d47290fb, type: 3}
   secretPhrase: SAKKARA
   completionInfo: "<b>SAKKARA</b>, Antik M\u0131s\u0131r\u2019\u0131n Memfis kenti
     yak\u0131n\u0131ndaki geni\u015F bir mezarl\u0131k alan\u0131d\u0131r. Buradaki
@@ -22,36 +22,53 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 30b84377c39ee4149a6364186740141d, type: 3}
   littleDescription: Sakkara Nedir?
   questions:
-  - question: "Uzun s\xF6zc\xFC\u011F\xFCn\xFCn kar\u015F\u0131t anlaml\u0131s\u0131."
-    answer: KISA
+  - question: "Nefertiti\u2019nin ba\u015F\u0131n\u0131 ve omuzlar\u0131n\u0131 g\xF6steren
+      heykel t\xFCr\xFC."
+    answer: "B\xDCST"
     secretRevealIndices: 02000000
-  - question: "Bir metindeki s\xF6z veya ifade."
-    answer: "\u0130BARE"
+    keyboardPath: 
+  - question: "Masallarda ta\xE7 giyen erkek h\xFCk\xFCmdar."
+    answer: KRAL
     secretRevealIndices: 02000000
-  - question: "Kal\u0131c\u0131, yok olmayan anlam\u0131ndaki s\xF6zc\xFCk."
-    answer: "BAK\u0130"
+    keyboardPath: 
+  - question: "Nil\u2019den tarlaya su ta\u015F\u0131yan k\xFC\xE7\xFCk kanal."
+    answer: ARK
     secretRevealIndices: 02000000
-  - question: "Seyrek s\xF6zc\xFC\u011F\xFCn\xFCn kar\u015F\u0131t anlaml\u0131s\u0131."
-    answer: SIK
+    keyboardPath: 
+  - question: "Hik\xE2yenin d\xF6rt harfli e\u015F anlaml\u0131s\u0131."
+    answer: "\xD6YK\xDC"
     secretRevealIndices: 02000000
-  - question: "Ekin bi\xE7mek i\xE7in kullan\u0131lan kavisli el aleti."
-    answer: ORAK
+    keyboardPath: 
+  - question: "Herkesin g\xF6rmesi i\xE7in as\u0131lan yaz\u0131l\u0131 duyuru."
+    answer: "\u0130LAN"
     secretRevealIndices: 02000000
-  - question: "Bitkilerin kontroll\xFC ko\u015Fullarda yeti\u015Ftirildi\u011Fi caml\u0131
-      yap\u0131."
-    answer: SERA
+    keyboardPath: 
+  - question: "Eski M\u0131s\u0131r h\xFCk\xFCmdarlar\u0131n\u0131n unvan\u0131."
+    answer: "F\u0130RAVUN"
     secretRevealIndices: 02000000
-  - question: "G\xF6\xE7ebelerin bir arada kurdu\u011Fu \xE7ad\u0131r toplulu\u011Fu."
-    answer: OBA
+    keyboardPath: 
+  - question: "Bir yap\u0131n\u0131n ku\u015F bak\u0131\u015F\u0131 g\xF6r\xFCn\xFC\u015F\xFCn\xFC
+      g\xF6steren \xE7izim."
+    answer: PLAN
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
   keyboardLetters:
-  - O
-  - R
-  - E
-  - B
-  - A
-  - S
+  - F
   - "\u0130"
+  - L
+  - P
+  - "\xD6"
+  - R
+  - A
+  - V
+  - Y
   - K
-  - I
+  - N
+  - U
+  - B
+  - "\xDC"
+  - S
+  - T
   goldReward: 10

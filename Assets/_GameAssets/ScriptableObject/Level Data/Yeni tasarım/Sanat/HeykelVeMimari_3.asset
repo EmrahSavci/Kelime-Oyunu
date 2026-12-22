@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: HeykelVeMimari_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 12
+  LevelBackground: {fileID: 21300000, guid: d334176605e79334c843df4e6907eaf6, type: 3}
+  secretPhrase: "P\u0130RAM\u0130T"
+  completionInfo: "Piramit, bir taban\u0131 ve tek bir tepede birle\u015Fen \xFC\xE7gen
+    yan y\xFCzleri olan geometrik bi\xE7imdir. Eski M\u0131s\u0131r\u2019da baz\u0131
+    firavunlar i\xE7in kare tabanl\u0131 piramitler in\u015Fa edildi."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: Piramit Nedir?
+  questions:
+  - question: "Bir yap\u0131ya giri\u015F ve \xE7\u0131k\u0131\u015F sa\u011Flayan
+      a\xE7\u0131l\u0131r b\xF6l\xFCm."
+    answer: KAPI
+    secretRevealIndices: 02000000
+    keyboardPath: 0d000000090000000800000004000000
+  - question: "\xC7ift h\xE2linde tasarlanm\u0131\u015F birbirinin ayn\u0131 iki
+      yap\u0131y\u0131 niteleyen s\xF6zc\xFCk."
+    answer: "\u0130K\u0130Z"
+    secretRevealIndices: 02000000
+    keyboardPath: 0c0000000d0000000e0000000a000000
+  - question: "Yap\u0131da y\xFCk ta\u015F\u0131yan yatay eleman."
+    answer: "K\u0130R\u0130\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 0d0000000e0000000f0000000b00000007000000
+  - question: "\u0130ki s\xFCtun aras\u0131ndaki bo\u015Fluk veya mesafe."
+    answer: ARA
+    secretRevealIndices: 02000000
+    keyboardPath: 000000000100000002000000
+  - question: "Bir yap\u0131n\u0131n \xE7at\u0131 ya da d\xFCz \xFCst b\xF6l\xFCm\xFCne
+      verilen ad."
+    answer: DAM
+    secretRevealIndices: 02000000
+    keyboardPath: 030000000200000006000000
+  - question: "\xC7ift kap\u0131n\u0131n kanat say\u0131s\u0131."
+    answer: "\u0130K\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 0c0000000d0000000e000000
+  - question: "Bir binan\u0131n \xFCst \xFCste s\u0131ralanan seviyelerinden biri."
+    answer: KAT
+    secretRevealIndices: 02000000
+    keyboardPath: 0d0000000900000005000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - A
+  - R
+  - A
+  - D
+  - I
+  - T
+  - M
+  - "\u015E"
+  - P
+  - A
+  - Z
+  - "\u0130"
+  - "\u0130"
+  - K
+  - "\u0130"
+  - R
+  goldReward: 10

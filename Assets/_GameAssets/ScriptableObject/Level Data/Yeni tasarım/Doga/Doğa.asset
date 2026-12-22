@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: "Do\u011Fa"
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: d69285ff46e48b340813c60d73a8a62d, type: 2}
+  - {fileID: 11400000, guid: f27498c0c3b9a8142b44a9334d622472, type: 2}
+  - {fileID: 11400000, guid: 44ac4ff0537a97746b6c086ef4ff1d42, type: 2}
+  - {fileID: 11400000, guid: 3c34fd950769b8742b18daed5cfa9a98, type: 2}
+  - {fileID: 11400000, guid: 746963ece75a2ce49a33a58e8d5317fa, type: 2}
+  - {fileID: 11400000, guid: 412461203159f034383448e10aa69057, type: 2}
+  - {fileID: 11400000, guid: 62f4c64982676764c85d6315a4a1e02e, type: 2}
+  - {fileID: 11400000, guid: 84d3c02aaf07c3d4ab63930ebbcbecd6, type: 2}
+  - {fileID: 11400000, guid: def519d0fefaf3543a0ba0c524cc61af, type: 2}
+  - {fileID: 11400000, guid: 41dae37988393a74b8ef20bd3520d915, type: 2}
+  - {fileID: 11400000, guid: 8505ef7fa02147844bc5d7d6246903e0, type: 2}
+  - {fileID: 11400000, guid: 09ac0baa149990340906adb7cf2f09c3, type: 2}
+  - {fileID: 11400000, guid: 0572a29a7c317bb4793e4cf14c93c02a, type: 2}
+  - {fileID: 11400000, guid: 292f896d3b0ade04cbc8f7553de505dd, type: 2}
+  - {fileID: 11400000, guid: 3bcbe55a42e951647ac1551eb9a4db17, type: 2}
+  CivilizationName: "Do\u011Fa"
+  civilization: 0
+  backgroundSprite: {fileID: 0}
+  TreasureDiscoveryPicture: {fileID: 0}
+  treasureDiscoveryText: 
+  ambienceSound: {fileID: 0}

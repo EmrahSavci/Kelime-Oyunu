@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_02_Akinti
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  LevelBackground: {fileID: 0}
+  secretPhrase: AKINTI
+  completionInfo: "<b>AKINTI</b> Ak\u0131nt\u0131, bir su k\xFCtlesinin belirli bir
+    y\xF6nde hareket etmesidir. Denizlerde r\xFCzg\xE2r ve su yo\u011Funlu\u011Fundaki
+    farklar ak\u0131nt\u0131lar\u0131n olu\u015Fumuna kat\u0131labilir."
+  secretPhrasePicture: {fileID: 21300000, guid: 4c2d91e70bc5fc44cbf2013527a00f6d, type: 3}
+  littleDescription: "Ak\u0131nt\u0131 nedir?"
+  questions:
+  - question: "Bir akarsuyun iki yandan vadilerle ay\u0131rd\u0131\u011F\u0131, \xE7evresinden
+      y\xFCksek ve geni\u015F d\xFCz alan\u0131 hangi s\xF6zc\xFCkle adland\u0131r\u0131r\u0131z?"
+    answer: PLATO
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "K\u0131y\u0131da dinlenebilen, suya dald\u0131\u011F\u0131nda burun
+      deliklerini kapatabilen y\xFCzge\xE7li deniz memelisi."
+    answer: FOK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir borudan ge\xE7en suyun d\xFCzenli bi\xE7imde yol almas\u0131n\u0131
+      belirten s\xF6zc\xFCk."
+    answer: "AKI\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Okyanusla ba\u011Flant\u0131l\u0131 olabilen, tuzlu geni\u015F su
+      k\xFCtlesi."
+    answer: "DEN\u0130Z"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir deniz m\xFCzesinde giri\u015Ften merdivenle \xE7\u0131k\u0131lan
+      her bina seviyesinin ad\u0131."
+    answer: KAT
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Su kalitesi \xF6l\xE7er \xE7al\u0131\u015F\u0131rken devreden birim
+      zamanda ge\xE7en elektrik y\xFCk\xFC."
+    answer: AKIM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - L
+  - A
+  - T
+  - D
+  - E
+  - P
+  - K
+  - O
+  - F
+  - N
+  - "\u015E"
+  - I
+  - M
+  - Z
+  - "\u0130"
+  goldReward: 10

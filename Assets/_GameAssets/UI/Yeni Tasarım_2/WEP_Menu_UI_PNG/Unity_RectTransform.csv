@@ -1,0 +1,30 @@
+﻿Inspector_Field,PNG,Anchored_X,Anchored_Y,Width,Height,Image_Alpha,Parent,Notes
+background,01_Background/Background.png,0,0,1080,2340,1,Canvas,
+bottomWave,01_Background/BottomWave.png,0,-1061,1080,218,1,Canvas,
+compass,01_Background/Compass.png,0,293,1220,1220,0.253,Canvas,
+cloudTopLeft,01_Background/CloudTopLeft.png,-625,678,678,277,1,Canvas,Opacity baked into PNG
+cloudTopRight,01_Background/CloudTopRight.png,622,511,563,230,1,Canvas,Opacity baked into PNG
+cloudMiddleLeft,01_Background/CloudMiddleLeft.png,-725,-100,730,299,1,Canvas,Opacity baked into PNG
+cloudMiddleRight,01_Background/CloudMiddleRight.png,612,-165,651,266,1,Canvas,Opacity baked into PNG
+cloudBottomLeft,01_Background/CloudBottomLeft.png,-617,-716,906,371,1,Canvas,Opacity baked into PNG
+cloudBottomRight,01_Background/CloudBottomRight.png,512,-680,748,306,1,Canvas,Opacity baked into PNG
+cloudBottomCenter,01_Background/CloudBottomCenter.png,-11,-797,537,220,1,Canvas,Opacity baked into PNG
+settingsVisual,02_TopUI/SettingsVisual.png,-442,1024,218,216,1,Canvas,
+coinPanel,02_TopUI/CoinPanel.png,363,1025,420,206,1,Canvas,
+coinAmount,02_TopUI/CoinAmount_Example.png,380,1025,126,54,1,Canvas,Use TMP for live balance
+dailyRewardLabel,03_DailyReward/DailyRewardLabel.png,0,-7,290.88,169.68,1,DailyRewardRoot,"Root centered at x=932,y=493; root scale 1.15"
+giftIcon,03_DailyReward/GiftIcon.png,0,70,130,132,1,DailyRewardRoot,
+giftSparkle,07_Effects/GiftSparkle.png,448,788,82,82,1,Canvas,
+letterW,04_Logo/LetterW.png,-215,242,412,452,1,Canvas,
+letterWSparkle,07_Effects/LetterWSparkle.png,-267,353,50,50,1,Canvas,
+letterE,04_Logo/LetterE.png,2,254,360,400,1,Canvas,
+letterESparkle,07_Effects/LetterESparkle.png,-50,365,50,50,1,Canvas,
+letterP,04_Logo/LetterP.png,214,242,400,452,1,Canvas,
+letterPSparkle,07_Effects/LetterPSparkle.png,162,353,50,50,1,Canvas,
+subtitle,04_Logo/Subtitle.png,0,1,534.57,99.65,1,Canvas,
+playVisual,05_Play/PlayVisual.png,0,-436,842,370,1,Canvas,
+playGlow,05_Play/PlayGlow.png,0,-32,972,346,1,PlayVisual,
+playShine,05_Play/PlayShine.png,0,0,344,300,1,ShineMask,
+playSparkleTopLeft,07_Effects/PlaySparkleTopLeft.png,-285,105,98,98,1,PlayVisual,
+playSparkleBottomRight,07_Effects/PlaySparkleBottomRight.png,306,-81,68,68,1,PlayVisual,
+bottomMenu,06_BottomMenu/BottomMenu.png,0,-879,1112,297,1,Canvas,

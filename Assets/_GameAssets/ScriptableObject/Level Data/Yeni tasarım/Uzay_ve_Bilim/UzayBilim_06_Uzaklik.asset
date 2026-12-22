@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_06_Uzaklik
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  LevelBackground: {fileID: 0}
+  secretPhrase: "UZAKLIK"
+  completionInfo: "<b>UZAKLIK</b> Uzayda uzakl\u0131klar \u00e7ok b\u00fcy\u00fck olabilir. \u00d6rne\u011fin bir \u0131\u015f\u0131k y\u0131l\u0131, \u0131\u015f\u0131\u011f\u0131n bir y\u0131lda katetti\u011fi mesafedir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Uzayda uzakl\u0131k nas\u0131l \u00f6l\u00e7\u00fcl\u00fcr?"
+  questions:
+  - question: "Uzun pozlamada hareket eden bir nesne keskin s\u0131n\u0131rlar vermez. Bu g\u00f6r\u00fcnt\u00fc nas\u0131l nitelenir?"
+    answer: "FLU"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "G\u00f6zlem cihaz\u0131n\u0131n merce\u011finde birikince g\u00f6r\u00fcnt\u00fc kalitesini d\u00fc\u015f\u00fcren ufak kuru taneler."
+    answer: "TOZ"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Uydular\u0131n, kuyruklu y\u0131ld\u0131zlar\u0131n ve galaksilerin i\u00e7inde bulundu\u011fu geni\u015f alan\u0131 belirten s\u00f6zc\u00fck."
+    answer: "UZAY"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "K\u00f6m\u00fcr, benzin ve hidrojen, enerji elde etmek i\u00e7in kullan\u0131labilen hangi ortak madde grubuna \u00f6rnektir?"
+    answer: "YAKIT"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir robotun eklemli ve ucuna tutucu tak\u0131labilen par\u00e7alar\u0131ndan biri."
+    answer: "KOL"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir borudaki ak\u0131\u015fkan\u0131n bir kesitten \u00f6tekine do\u011fru s\u00fcrekli ilerlemesi."
+    answer: "AKI\u015e"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Kald\u0131rma kolunun ucuna ba\u011flanarak y\u00fckseltilen nesnenin genel ad\u0131."
+    answer: "Y\u00dcK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "U"
+  - "Z"
+  - "A"
+  - "Y"
+  - "L"
+  - "O"
+  - "K"
+  - "\u00dc"
+  - "F"
+  - "T"
+  - "I"
+  - "\u015e"
+  goldReward: 10
+#                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    

@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Uzay_08_Krater
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  LevelBackground: {fileID: 0}
+  secretPhrase: KRATER
+  completionInfo: "<b>KRATER</b> Ay y\xFCzeyindeki kraterlerin \xE7o\u011Fu, kayal\u0131k
+    g\xF6k cisimlerinin \xE7arpmas\u0131yla olu\u015Fmu\u015Ftur. Ay\u2019da ya\u011Fmur
+    ve r\xFCzg\xE2r olmad\u0131\u011F\u0131 i\xE7in bu izler uzun s\xFCre korunabilir."
+  secretPhrasePicture: {fileID: 21300000, guid: a9dcf34a849ebce478d234b91e3f7bb6, type: 3}
+  littleDescription: "Ay kraterleri nas\u0131l olu\u015Fur?"
+  questions:
+  - question: "Bir g\xF6k cismi Ay y\xFCzeyine 90 derecelik a\xE7\u0131yla \xE7arparsa
+      do\u011Frultusu y\xFCzeye g\xF6re nas\u0131l nitelenir?"
+    answer: "D\u0130K"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay\u2019\u0131n \xFC\xE7 boyutlu bi\xE7imi hangi geometrik cisme en
+      \xE7ok benzer?"
+    answer: "K\xDCRE"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay\u2019daki geni\u015F ve d\xFCz bir y\xFCksekli\u011Fi, \xE7evresinden
+      yukar\u0131da kalan hangi yer \u015Fekline benzetiriz?"
+    answer: PLATO
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay\u2019\u0131n batt\u0131\u011F\u0131 tarafta, do\u011Funun kar\u015F\u0131s\u0131nda
+      hangi ana y\xF6n bulunur?"
+    answer: BATI
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay\u2019a inecek ara\xE7 h\u0131z\u0131n\u0131 azalt\u0131r. Bir kara
+      ta\u015F\u0131t\u0131nda ayn\u0131 amaca yarayan d\xFCzenek nedir?"
+    answer: FREN
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay\u2019\u0131n \xE7evresinde doland\u0131\u011F\u0131 gezegenin \u201CD\xFCnya\u201D
+      d\u0131\u015F\u0131nda kullan\u0131lan \xFC\xE7 harfli ad\u0131 nedir?"
+    answer: YER
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - L
+  - A
+  - T
+  - O
+  - P
+  - B
+  - I
+  - N
+  - K
+  - "\xDC"
+  - R
+  - E
+  - "\u0130"
+  - D
+  - F
+  - Y
+  goldReward: 10

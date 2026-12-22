@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_05_Yagmur
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 5
+  LevelBackground: {fileID: 0}
+  secretPhrase: "YA\u011EMUR"
+  completionInfo: "<b>YA\u011EMUR</b> Bulutlardaki su damlac\u0131klar\u0131 birle\u015Ferek
+    b\xFCy\xFCyebilir. Havan\u0131n ta\u015F\u0131yamayaca\u011F\u0131 kadar a\u011F\u0131rla\u015Fan
+    s\u0131v\u0131 damlalar ya\u011Fmur olarak d\xFC\u015Fer."
+  secretPhrasePicture: {fileID: 21300000, guid: 6db9929473d5c984bbb7f18b5f90c9cb, type: 3}
+  littleDescription: "Ya\u011Fmur nas\u0131l olu\u015Fur?"
+  questions:
+  - question: "I\u015F\u0131k ya\u011Fmur damlalar\u0131ndan ge\xE7ince renklerine
+      ayr\u0131l\u0131yorsa olu\u015Fan renk dizisinin ad\u0131."
+    answer: TAYF
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ya\u011Fmur ve buzun a\u015F\u0131nd\u0131rabildi\u011Fi, kristalleri
+      \xE7\u0131plak g\xF6zle se\xE7ilebilen iri taneli kaya\xE7."
+    answer: "GRAN\u0130T"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir hava haritas\u0131nda bat\u0131n\u0131n kar\u015F\u0131s\u0131ndaki
+      ana y\xF6n."
+    answer: "DO\u011EU"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "So\u011Fuk bir cam\u0131n bu\u011Fulanmas\u0131na yol a\xE7abilen
+      havadaki su buhar\u0131 miktar\u0131."
+    answer: NEM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Yo\u011Fun sis y\xFCz\xFCnden kenarlar\u0131 se\xE7ilemeyen bir manzaran\u0131n
+      foto\u011Fraftaki durumu."
+    answer: FLU
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ya\u011F\u0131\u015F ve don tarihlerinin ekim kararlar\u0131n\u0131
+      etkiledi\u011Fi \xFCretim alan\u0131."
+    answer: TARIM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - G
+  - R
+  - I
+  - M
+  - Y
+  - A
+  - N
+  - E
+  - F
+  - T
+  - "\u0130"
+  - D
+  - L
+  - U
+  - "\u011E"
+  - O
+  goldReward: 10

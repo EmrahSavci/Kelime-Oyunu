@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_10_Metal
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  LevelBackground: {fileID: 0}
+  secretPhrase: "METAL"
+  completionInfo: "<b>METAL</b> Metallerin \u00e7o\u011fu \u0131s\u0131y\u0131 ve elektri\u011fi iyi iletir. Bak\u0131r, demir ve al\u00fcminyum yayg\u0131n metal \u00f6rnekleridir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Metal nedir?"
+  questions:
+  - question: "Bir metal ba\u015fka bir maddeyle b\u00fct\u00fcn\u00fcyle tepkimeye girerse, \u201ck\u0131smi d\u00f6n\u00fc\u015f\u00fcm\u201d yerine \u201c... d\u00f6n\u00fc\u015f\u00fcm\u201d ifadesindeki hangi s\u0131fat kullan\u0131l\u0131r?"
+    answer: "TAM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir losyona g\u00f6re daha yo\u011fun k\u0131vaml\u0131, cilt bak\u0131m\u0131nda kullan\u0131lan ve kavanozda sat\u0131labilen \u00fcr\u00fcn."
+    answer: "KREM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Batakl\u0131klar\u0131n oksijensiz \u00e7amurunda mikroorganizmalar\u0131n \u00fcretebildi\u011fi CH\u2084 form\u00fcll\u00fc gaz."
+    answer: "METAN"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir etil grubuna bir hidrojen atomu ba\u011fland\u0131\u011f\u0131nda hangi iki karbonlu alkan elde edilir?"
+    answer: "ETAN"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Odun sobas\u0131n\u0131n i\u00e7inde yanma bittikten sonra biriken ve s\u00fcp\u00fcr\u00fclerek \u00e7\u0131kar\u0131lan kal\u0131nt\u0131."
+    answer: "K\u00dcL"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 3
+  keyboardLetters:
+  - "T"
+  - "A"
+  - "N"
+  - "E"
+  - "M"
+  - "L"
+  - "R"
+  - "K"
+  - "\u00dc"
+  goldReward: 10
+#                                            

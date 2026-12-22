@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Uzay_14_Kozmik
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 14
+  LevelBackground: {fileID: 0}
+  secretPhrase: "KOZM\u0130K"
+  completionInfo: "<b>KOZM\u0130K</b> Kozmik, evrenle veya uzayda ger\xE7ekle\u015Fen
+    olaylarla ilgili anlam\u0131na gelir. \xD6rne\u011Fin uzaydan gelen y\xFCksek
+    enerjili par\xE7ac\u0131klar kozmik \u0131\u015F\u0131n olarak adland\u0131r\u0131l\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: c56345504b0825f46a372bdf78755809, type: 3}
+  littleDescription: "Kozmik s\xF6zc\xFC\u011F\xFC ne anlama gelir?"
+  questions:
+  - question: "Y\u0131ld\u0131zlar aras\u0131ndaki maddenin son derece seyrek oldu\u011Fu
+      ortama ne ad verilir?"
+    answer: VAKUM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir g\xF6zlemevi teleskobunun alt\u0131nda kullan\u0131lan iri, tek
+      par\xE7a ta\u015F k\xFCtlesine ne denir?"
+    answer: BLOK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir galaksinin bizden uzakla\u015Fmas\u0131, kilometre b\xF6l\xFC
+      saniye cinsinden hangi b\xFCy\xFCkl\xFCkle ifade edilir?"
+    answer: HIZ
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir g\xF6ky\xFCz\xFC g\xF6zlem alan\u0131nda teleskop aya\u011F\u0131n\u0131n
+      batabilece\u011Fi, \xE7ak\u0131ldan ince taneli malzeme nedir?"
+    answer: KUM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir alg\u0131lay\u0131c\u0131n\u0131n s\xF6n\xFCk bir y\u0131ld\u0131z\u0131
+      kaydedebilmesi i\xE7in a\u015F\u0131lmas\u0131 gereken en d\xFC\u015F\xFCk
+      sinyal d\xFCzeyine ne denir?"
+    answer: "E\u015E\u0130K"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir galaksi foto\u011Fraf\u0131ndaki yap\u0131n\u0131n p\xFCr\xFCzl\xFC,
+      benekli ya da d\xFCzg\xFCn g\xF6r\xFCn\xFCm\xFCn\xFC tarif ederken hangi \xF6zellikten
+      s\xF6z edilir?"
+    answer: DOKU
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - D
+  - O
+  - L
+  - B
+  - H
+  - U
+  - K
+  - "\u0130"
+  - "\u015E"
+  - I
+  - M
+  - A
+  - V
+  - E
+  - Z
+  goldReward: 10

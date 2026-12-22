@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_04_Roket
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 4
+  LevelBackground: {fileID: 0}
+  secretPhrase: "ROKET"
+  completionInfo: "<b>ROKET</b> Bir roket, arkas\u0131ndan y\u00fcksek h\u0131zla gaz p\u00fcsk\u00fcrterek ileri y\u00f6nl\u00fc itki kazan\u0131r. Roketler uzay ara\u00e7lar\u0131n\u0131 f\u0131rlatmak i\u00e7in kullan\u0131labilir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Roket nas\u0131l hareket eder?"
+  questions:
+  - question: "Bir Ay gezgini karanl\u0131kta ilerlerken zemini \u00f6n taraf\u0131ndan ayd\u0131nlatmak i\u00e7in hangi par\u00e7ay\u0131 a\u00e7abilir?"
+    answer: "FAR"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Kalk\u0131\u015f alan\u0131n\u0131 tepeden g\u00f6r\u00fcnt\u00fcleyen, \u00fcst\u00fcnde pilot ta\u015f\u0131mayan k\u00fc\u00e7\u00fck hava arac\u0131."
+    answer: "DRON"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "F\u0131rlatma arac\u0131n\u0131n teslim etmek \u00fczere ta\u015f\u0131d\u0131\u011f\u0131 uyduya, \u201cta\u015f\u0131nan e\u015fya\u201d anlam\u0131yla hangi ad verilir?"
+    answer: "Y\u00dcK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir sondan\u0131n hareketini anlatan \u201cMars\u2019\u0131n ...sine ge\u00e7ti\u201d ifadesinde eksik olan k\u00f6k nedir?"
+    answer: "\u00d6TE"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir devre kart\u0131n\u0131n \u00fcst\u00fcne yal\u0131t\u0131m uyguland\u0131\u011f\u0131nda eklenen her ince tabakaya hangi k\u0131sa ad verilebilir?"
+    answer: "KAT"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "D"
+  - "R"
+  - "O"
+  - "N"
+  - "F"
+  - "A"
+  - "K"
+  - "\u00dc"
+  - "\u00d6"
+  - "T"
+  - "E"
+  - "Y"
+  goldReward: 10
+#                                                                                                                                                                                   

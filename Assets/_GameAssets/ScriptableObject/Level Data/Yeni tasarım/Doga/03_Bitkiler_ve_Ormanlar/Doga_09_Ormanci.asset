@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_09_Ormanci
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 9
+  LevelBackground: {fileID: 0}
+  secretPhrase: ORMANCI
+  completionInfo: "<b>ORMANCI</b> Ormanc\u0131lar ormanlar\u0131 g\xF6zlemler ve
+    bak\u0131m \xE7al\u0131\u015Fmalar\u0131na kat\u0131l\u0131r. A\u011Fa\xE7lar\u0131n
+    sa\u011Fl\u0131\u011F\u0131 ile yeni fidanlar\u0131n geli\u015Fimi bu \xE7al\u0131\u015Fmalar\u0131n
+    par\xE7as\u0131d\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: a1b6c25f73e744349b41e721243ea29c, type: 3}
+  littleDescription: "Ormanc\u0131 ne yapar?"
+  questions:
+  - question: "Bir orman denemesinde yan yana yerle\u015Ftirilen benzer fidan parsellerinin
+      olu\u015Fturdu\u011Fu grup i\xE7in kullan\u0131lan s\xF6zc\xFCk."
+    answer: BLOK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir ormanda birikip dallar\u0131 ve topra\u011F\u0131 beyaz bir \xF6rt\xFCye
+      d\xF6n\xFC\u015Ft\xFCrebilen buz kristalli ya\u011F\u0131\u015F."
+    answer: KAR
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Fazla sulanan bir bah\xE7ede suyla topra\u011F\u0131n olu\u015Fturdu\u011Fu
+      yumu\u015Fak kar\u0131\u015F\u0131m."
+    answer: "\xC7AMUR"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir paket \xE7i\xE7ek tohumunun k\xFCtlesini belirtmek i\xE7in kullan\u0131labilen,
+      kilogram\u0131n binde biri olan birim."
+    answer: GRAM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "\xDCst\xFC sivri, taban\u0131 daire olan ve baz\u0131 kozalaklar\u0131n
+      bi\xE7imini and\u0131ran cisim."
+    answer: "KON\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Kal\u0131n bir g\xF6vdeye g\xF6re geni\u015Fli\u011Fi az olan dal\u0131n
+      niteli\u011Fi."
+    answer: "\u0130NCE"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir dal\u0131n g\xF6vdeden ayr\u0131ld\u0131\u011F\u0131 do\u011Frultuyla
+      g\xF6vde aras\u0131ndaki a\xE7\u0131kl\u0131\u011F\u0131n \xF6l\xE7\xFCs\xFC."
+    answer: "A\xC7I"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - U
+  - R
+  - G
+  - E
+  - C
+  - M
+  - A
+  - K
+  - O
+  - N
+  - I
+  - "\xC7"
+  - B
+  - L
+  - "\u0130"
+  goldReward: 10

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Edebiyat_1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 13
+  LevelBackground: {fileID: 21300000, guid: 8128e63bde62e2448b00107baa225364, type: 3}
+  secretPhrase: ROMAN
+  completionInfo: "Roman, ki\u015Filerin ya\u015Fad\u0131klar\u0131n\u0131 ve i\xE7
+    d\xFCnyalar\u0131n\u0131 ayr\u0131nt\u0131l\u0131 bi\xE7imde i\u015Fleyebilen
+    uzun bir anlat\u0131 t\xFCr\xFCd\xFCr. Bir romanda olaylar\u0131 kahraman\u0131n
+    g\xF6z\xFCnden ya da ba\u015Fka bir anlat\u0131c\u0131n\u0131n a\u011Fz\u0131ndan
+    takip edebilirsin."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: Roman Nedir?
+  questions:
+  - question: "K\u0131rm\u0131z\u0131yla mavinin kar\u0131\u015F\u0131m\u0131ndan
+      elde edilen, bir romanda gece g\xF6\u011F\xFCn\xFC betimlerken kullan\u0131labilecek
+      renk."
+    answer: MOR
+    secretRevealIndices: 02000000
+    keyboardPath: 0c0000000d0000000e000000
+  - question: "Bir metnin sesli sunumundan \xF6nce yap\u0131lan haz\u0131rl\u0131k
+      \xE7al\u0131\u015Fmas\u0131."
+    answer: PROVA
+    secretRevealIndices: 02000000
+    keyboardPath: 090000000e0000000d0000000800000003000000
+  - question: "Bir \xF6yk\xFCde olaylar\u0131n ne zaman ge\xE7ti\u011Fini belirleyen
+      unsur."
+    answer: ZAMAN
+    secretRevealIndices: 02000000
+    keyboardPath: 0400000003000000020000000100000006000000
+  - question: "Bir d\xFC\u015F\xFCnceyi a\xE7\u0131k\xE7a s\xF6ylemeden sezdirme."
+    answer: "\u0130MA"
+    secretRevealIndices: 02000000
+    keyboardPath: 070000000200000001000000
+  - question: "Bir eserde ele al\u0131nan olay, sorun veya d\xFC\u015F\xFCnce."
+    answer: KONU
+    secretRevealIndices: 02000000
+    keyboardPath: 0b0000000a0000000500000000000000
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - U
+  - A
+  - M
+  - A
+  - Z
+  - N
+  - N
+  - "\u0130"
+  - V
+  - P
+  - O
+  - K
+  - M
+  - O
+  - R
+  goldReward: 10

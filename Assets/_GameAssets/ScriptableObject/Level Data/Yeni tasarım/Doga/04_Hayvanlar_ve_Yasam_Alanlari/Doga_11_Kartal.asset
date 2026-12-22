@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_11_Kartal
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 11
+  LevelBackground: {fileID: 0}
+  secretPhrase: KARTAL
+  completionInfo: "<b>KARTAL</b> Kartallar g\xFC\xE7l\xFC pen\xE7eleri, kancal\u0131
+    gagalar\u0131 ve keskin g\xF6r\xFC\u015Fleriyle bilinen y\u0131rt\u0131c\u0131
+    ku\u015Flard\u0131r. T\xFCrlerine g\xF6re bal\u0131k, ku\u015F ya da k\xFC\xE7\xFCk
+    memelilerle beslenebilirler."
+  secretPhrasePicture: {fileID: 21300000, guid: ebdc9c65dd6868e4a835774d01a95b5f, type: 3}
+  littleDescription: "Kartallar\u0131n hangi \xF6zellikleri vard\u0131r?"
+  questions:
+  - question: "Kas h\xFCcrelerinin ayn\u0131 g\xF6rev i\xE7in birle\u015Fmesiyle
+      olu\u015Fan biyolojik \xF6rg\xFCtlenme d\xFCzeyi."
+    answer: DOKU
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir bal ar\u0131s\u0131 kolonisinde yumurtlaman\u0131n ba\u015Fl\u0131ca
+      sorumlusu olan di\u015Fi birey."
+    answer: "KRAL\u0130\xC7E"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "S\u0131n\u0131fland\u0131rmada cins ile alt t\xFCr aras\u0131nda bulunan
+      basamak."
+    answer: "T\xDCR"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir kedinin minderli tabana ve t\u0131rnaklara sahip aya\u011F\u0131."
+    answer: "PAT\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "\u201COrman\u0131n ...\u0131\u201D s\xF6z\xFCnde aslana yak\u0131\u015Ft\u0131r\u0131lan
+      h\xFCk\xFCmdarl\u0131k s\xF6zc\xFC\u011F\xFC."
+    answer: KRAL
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Su ku\u015Flar\u0131n\u0131n \xFCzerinde y\xFCzebildi\u011Fi, karayla
+      \xE7evrili su k\xFCtlesi."
+    answer: "G\xD6L"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - "\xC7"
+  - "\u0130"
+  - T
+  - "\xDC"
+  - U
+  - E
+  - L
+  - A
+  - R
+  - K
+  - G
+  - "\xD6"
+  - P
+  - D
+  - O
+  goldReward: 10

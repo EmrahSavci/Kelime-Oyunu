@@ -14,11 +14,16 @@ public class HintManager : MonoBehaviour
     [SerializeField] private Button hintLetterButton;
     [SerializeField] private Button showAnswerButton;
     int currentCoinAmount;
+    public Button LetterButton => hintLetterButton;
+    public bool HasFreeLetter { get; private set; }
 
     private void OnEnable()
     {
         if (CoinManager.Instance != null)
+        {
             CoinManager.Instance.OnChangeCoin += ControllButtonSpendValue;
+            ControllButtonSpendValue();
+        }
     }
     private void OnDisable()
     {
@@ -27,17 +32,23 @@ public class HintManager : MonoBehaviour
     }
     private void Start()
     {
-        revealLetterCostText.text = revealLetterCost.ToString();
         showAnswerCostText.text =showAnswerCost.ToString();
         ControllButtonSpendValue();
     }
+
+    public void SetFreeLetter(bool available)
+    {
+        HasFreeLetter = available;
+        if (isActiveAndEnabled) ControllButtonSpendValue();
+    }
+
     public void RevealOneLetter()
     {
         if (gameManager.inputLocked) return;
 
-        QuestionData question = gameManager.GetCurrentQuestion();
-
-        if (!CoinManager.Instance.SpendGold(revealLetterCost))
+        if (HasFreeLetter)
+            SetFreeLetter(false);
+        else if (!CoinManager.Instance.SpendGold(revealLetterCost))
         {
             Debug.Log("Yeterli altın yok.");
             return;
@@ -70,7 +81,8 @@ public class HintManager : MonoBehaviour
     void ControllButtonSpendValue()
     {
         currentCoinAmount = CoinManager.Instance.GetGold();
-        hintLetterButton.interactable = currentCoinAmount >= revealLetterCost ? true : false;
+        revealLetterCostText.text = HasFreeLetter ? "0" : revealLetterCost.ToString();
+        hintLetterButton.interactable = HasFreeLetter || currentCoinAmount >= revealLetterCost;
         showAnswerButton.interactable = currentCoinAmount >= showAnswerCost ? true : false;
     }
 }

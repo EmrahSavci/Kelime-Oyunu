@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_04_Soguk
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 4
+  LevelBackground: {fileID: 0}
+  secretPhrase: "SO\u011EUK"
+  completionInfo: "<b>SO\u011EUK</b> Hava s\u0131cakl\u0131\u011F\u0131 yeterince
+    d\xFC\u015Ft\xFC\u011F\xFCnde su donabilir. Kar\u0131n erime h\u0131z\u0131 da
+    s\u0131cakl\u0131kla birlikte de\u011Fi\u015Fir."
+  secretPhrasePicture: {fileID: 21300000, guid: 50be45fe83999d64183f611f58c12f7c, type: 3}
+  littleDescription: "So\u011Fuk havada neler de\u011Fi\u015Fir?"
+  questions:
+  - question: "Sabah uzaktaki tepeleri bulan\u0131k g\xF6steren hafif sis."
+    answer: PUS
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir b\xF6lgenin ya\u011F\u0131\u015F ve s\u0131cakl\u0131\u011F\u0131na
+      uyum sa\u011Flayan bitki \xF6rt\xFCs\xFCn\xFC olu\u015Fturan t\xFCrlerin tamam\u0131."
+    answer: FLORA
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir da\u011F yamac\u0131ndan h\u0131zla kayan b\xFCy\xFCk kar k\xFCtlesi."
+    answer: "\xC7I\u011E"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Kar tanelerinin tutulabilece\u011Fi, bilekle parmak k\xF6kleri aras\u0131ndaki
+      i\xE7 b\xF6l\xFCm."
+    answer: "AVU\xC7"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "G\xFCne\u015F \u0131\u015F\u0131nlar\u0131n\u0131n karla kapl\u0131
+      d\xFCz zemine 90 derece a\xE7\u0131yla d\xFC\u015Ft\xFC\u011F\xFCn\xFC d\xFC\u015F\xFCn.
+      I\u015F\u0131nlar zemine nas\u0131l gelir?"
+    answer: "D\u0130K"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - R
+  - A
+  - V
+  - I
+  - "\u011E"
+  - O
+  - P
+  - U
+  - "\xC7"
+  - D
+  - L
+  - F
+  - S
+  - K
+  - "\u0130"
+  goldReward: 10

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MogolAndTurk_1
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 10
-  LevelBackground: {fileID: 21300000, guid: f683c2e1d1d17eb4e904dcb942635d0c, type: 3}
+  LevelBackground: {fileID: 21300000, guid: e51405a2f13427f4da0f94d7a8893b69, type: 3}
   secretPhrase: "KA\u011EAN"
   completionInfo: "<b>KA\u011EAN</b>, eski T\xFCrk ve Mo\u011Fol devletlerinde en
     y\xFCksek h\xFCk\xFCmdarl\u0131k unvanlar\u0131ndan biridir. Eski T\xFCrk devletlerinde
@@ -21,21 +21,40 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 6d0e8acc15cf8784eafd9f116e09410e, type: 3}
   littleDescription: Kaan Kimdir?
   questions:
-  - question: "Orhun Yaz\u0131tlar\u0131n\u0131 diken eski T\xFCrk devleti."
-    answer: "G\xD6KT\xDCRK"
+  - question: "Bir at\u0131n ya da devenin s\u0131rt\u0131nda ta\u015F\u0131nan e\u015Fya."
+    answer: "Y\xDCK"
     secretRevealIndices: 02000000
-  - question: "T\xFCrk h\xFCk\xFCmdar\u0131n\u0131n b\xFCy\xFCk ve s\xFCsl\xFC \xE7ad\u0131r\u0131."
+    keyboardPath: 
+  - question: "H\xFCk\xFCmdarlar\u0131n kulland\u0131\u011F\u0131 b\xFCy\xFCk ve
+      g\xF6steri\u015Fli \xE7ad\u0131r."
     answer: "OTA\u011E"
     secretRevealIndices: 02000000
-  - question: "\xD6k\xFCzlerin \xE7ekti\u011Fi iki tekerlekli y\xFCk arabas\u0131."
-    answer: "KA\u011ENI"
+    keyboardPath: 
+  - question: "S\u0131\u011F\u0131r\u0131n yeti\u015Fkin erke\u011Fi."
+    answer: "BO\u011EA"
     secretRevealIndices: 02000000
-  - question: "Bozk\u0131rda bir arada kurulan g\xF6\xE7ebe \xE7ad\u0131rlar\u0131n\u0131n
-      b\xFCt\xFCn\xFC."
-    answer: OBA
+    keyboardPath: 
+  - question: "Ortak bir atadan geldiklerini kabul eden akraba toplulu\u011Fu."
+    answer: KLAN
     secretRevealIndices: 02000000
-  - question: "Temu\xE7in, Mo\u011Fol \u0130mparatorlu\u011Fu\u2019nu kurarken \u2026
-      Han ad\u0131n\u0131 ald\u0131."
-    answer: "CENG\u0130Z"
+    keyboardPath: 
+  - question: "Bak\u0131r ile kalay\u0131n birle\u015Fmesiyle elde edilen ala\u015F\u0131m."
+    answer: "TUN\xC7"
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 3
+  keyboardLetters:
+  - U
+  - N
+  - "\xC7"
+  - T
+  - A
+  - L
+  - O
+  - "\u011E"
+  - K
+  - B
+  - Y
+  - "\xDC"
   goldReward: 10

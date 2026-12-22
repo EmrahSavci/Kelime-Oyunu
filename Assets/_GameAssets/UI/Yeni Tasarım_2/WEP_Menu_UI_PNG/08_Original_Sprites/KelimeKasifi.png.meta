@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: f19f841ec8148104c89ef15e26c6419c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4951062353830030991
+    second: KelimeKasifi_0
+  - first:
+      213: -4908271022929961094
+    second: KelimeKasifi_1
+  - first:
+      213: -1343906051362130936
+    second: KelimeKasifi_2
+  - first:
+      213: 6981113678998271804
+    second: KelimeKasifi_3
+  - first:
+      213: -5814313893046832687
+    second: KelimeKasifi_4
+  - first:
+      213: 7080609277102197179
+    second: KelimeKasifi_5
+  - first:
+      213: -3064137845186627346
+    second: KelimeKasifi_6
+  - first:
+      213: 7849032042486029110
+    second: KelimeKasifi_7
+  - first:
+      213: -514172322785695354
+    second: KelimeKasifi_8
+  - first:
+      213: -2801465651254111929
+    second: KelimeKasifi_9
+  - first:
+      213: 365669524290004353
+    second: KelimeKasifi_10
+  - first:
+      213: -84741021787105387
+    second: KelimeKasifi_11
+  - first:
+      213: 5376931678106717654
+    second: KelimeKasifi_12
+  - first:
+      213: -3156550541631065368
+    second: KelimeKasifi_13
+  - first:
+      213: -4160229318825934789
+    second: KelimeKasifi_14
+  - first:
+      213: 2484553216073577482
+    second: KelimeKasifi_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KelimeKasifi_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 22
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e29dc9af4b5b440800000000000000
+      internalID: 4951062353830030991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 22
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f9ae0828152ebb0800000000000000
+      internalID: -4908271022929961094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_2
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 22
+        width: 17
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804ff0d019c795de0800000000000000
+      internalID: -1343906051362130936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 77
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37ff4d47e5e1e060800000000000000
+      internalID: 6981113678998271804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 22
+        width: 17
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d13350e1586f4fa0800000000000000
+      internalID: -5814313893046832687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_5
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 22
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb903037f90634260800000000000000
+      internalID: 7080609277102197179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_6
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 22
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8f1d24ddef975d0800000000000000
+      internalID: -3064137845186627346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_7
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 22
+        width: 50
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bd9038e0d5dec60800000000000000
+      internalID: 7849032042486029110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_8
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 22
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68965032ffa4dd8f0800000000000000
+      internalID: -514172322785695354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_9
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 77
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7415a8e35d13f19d0800000000000000
+      internalID: -2801465651254111929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_10
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1
+        width: 40
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185ed74be7e131500800000000000000
+      internalID: 365669524290004353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_11
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 77
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597d97a5d70f2def0800000000000000
+      internalID: -84741021787105387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_12
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 23
+        width: 17
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd881f7fd2be9a40800000000000000
+      internalID: 5376931678106717654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_13
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 23
+        width: 34
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2738aa10ea134d0800000000000000
+      internalID: -3156550541631065368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_14
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 77
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b300733f975e346c0800000000000000
+      internalID: -4160229318825934789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KelimeKasifi_15
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 22
+        width: 16
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04be9d7cf7ea7220800000000000000
+      internalID: 2484553216073577482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KelimeKasifi_0: 4951062353830030991
+      KelimeKasifi_1: -4908271022929961094
+      KelimeKasifi_10: 365669524290004353
+      KelimeKasifi_11: -84741021787105387
+      KelimeKasifi_12: 5376931678106717654
+      KelimeKasifi_13: -3156550541631065368
+      KelimeKasifi_14: -4160229318825934789
+      KelimeKasifi_15: 2484553216073577482
+      KelimeKasifi_2: -1343906051362130936
+      KelimeKasifi_3: 6981113678998271804
+      KelimeKasifi_4: -5814313893046832687
+      KelimeKasifi_5: 7080609277102197179
+      KelimeKasifi_6: -3064137845186627346
+      KelimeKasifi_7: 7849032042486029110
+      KelimeKasifi_8: -514172322785695354
+      KelimeKasifi_9: -2801465651254111929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

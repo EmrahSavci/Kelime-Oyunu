@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_10_Balik
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  LevelBackground: {fileID: 0}
+  secretPhrase: BALIK
+  completionInfo: "<b>BALIK</b> Bal\u0131klar\u0131n \xE7o\u011Fu sudaki \xE7\xF6z\xFCnm\xFC\u015F
+    oksijeni solunga\xE7lar\u0131yla al\u0131r. Y\xFCzge\xE7leri hareket etmelerine
+    ve dengelerini korumalar\u0131na yard\u0131mc\u0131 olur."
+  secretPhrasePicture: {fileID: 21300000, guid: 0d2f5d2be2568d14598ab19692607a0c, type: 3}
+  littleDescription: "Bal\u0131klar nas\u0131l solunum yapar?"
+  questions:
+  - question: "Do\u011Fal bitki besini olarak topra\u011Fa kat\u0131labilen i\u015Flenmi\u015F
+      hayvan d\u0131\u015Fk\u0131s\u0131."
+    answer: "G\xDCBRE"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Geni\u015F s\xFCr\xFClerin yay\u0131labildi\u011Fi d\xFCz ve al\xE7ak
+      arazi."
+    answer: OVA
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: Uzun hortumuyla su emebilen iri memeli.
+    answer: "F\u0130L"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir ya\u015Fam alan\u0131ndan toplan\u0131p uzakla\u015Ft\u0131r\u0131lan,
+      kullan\u0131lmayacak malzeme."
+    answer: ATIK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Tibet ve \xE7evresindeki y\xFCksek otlaklarda yeti\u015Ftirilen, kal\u0131n
+      ve uzun t\xFCyl\xFC s\u0131\u011F\u0131r."
+    answer: YAK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - I
+  - T
+  - G
+  - "\xDC"
+  - B
+  - K
+  - A
+  - Y
+  - E
+  - R
+  - O
+  - V
+  - F
+  - "\u0130"
+  - L
+  goldReward: 10

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Egypt_2
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 2
-  LevelBackground: {fileID: 21300000, guid: 34282777bb9d05e46bd18d1636d29674, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 892a237ad6efc88448ee2438d47290fb, type: 3}
   secretPhrase: sfenks
   completionInfo: "<b>SFENKS</b>, Antik M\u0131s\u0131r\u2019da genellikle aslan
     g\xF6vdeli ve insan ba\u015Fl\u0131 olarak tasvir edilen bir fig\xFCrd\xFCr.
@@ -22,32 +22,46 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: e8a3634b70d7f13469ec001214a15b6f, type: 3}
   littleDescription: Sfenks nedir?
   questions:
-  - question: "Bir kay\u0131p nedeniyle duyulan derin \xFCz\xFCnt\xFC."
-    answer: YAS
+  - question: "\u0130ki dikilita\u015Ftan y\xFCksekli\u011Fi daha az olan\u0131n\u0131
+      niteleyen, \u201Cuzun\u201Dun kar\u015F\u0131t\u0131."
+    answer: KISA
     secretRevealIndices: 02000000
-  - question: "Nemli ortamda y\xFCzeylerde olu\u015Fan mantar tabakas\u0131."
-    answer: "K\xDCF"
+    keyboardPath: 
+  - question: "Keten ipli\u011Fi yapmak i\xE7in bitkinin sap\u0131ndan ayr\u0131lan
+      ince telcik."
+    answer: "L\u0130F"
     secretRevealIndices: 02000000
-  - question: "S\xFCt\xFCnden yararlan\u0131lan di\u015Fi s\u0131\u011F\u0131r."
-    answer: "\u0130NEK"
+    keyboardPath: 
+  - question: "Ta\u015F yontma gibi bir i\u015Fi yapmak i\xE7in kullan\u0131lan ara\xE7."
+    answer: ALET
     secretRevealIndices: 02000000
-  - question: "\u0130ki kanad\u0131yla u\xE7an, k\xFC\xE7\xFCk b\xF6cek."
-    answer: "S\u0130NEK"
+    keyboardPath: 
+  - question: "Kuzey, g\xFCney, do\u011Fu ve bat\u0131dan her birinin ortak ad\u0131."
+    answer: "Y\xD6N"
     secretRevealIndices: 02000000
-  - question: "Ta\u015F\u0131nmas\u0131 gereken e\u015Fya veya a\u011F\u0131rl\u0131k."
-    answer: "Y\xDCK"
+    keyboardPath: 
+  - question: "\u0130kiye tam b\xF6l\xFCnemeyen tam say\u0131 t\xFCr\xFC."
+    answer: TEK
     secretRevealIndices: 02000000
-  - question: "V\xFCcudun hareket etmesini sa\u011Flayan doku."
+    keyboardPath: 
+  - question: "Kas\u0131l\u0131p gev\u015Feyerek v\xFCcutta hareketi sa\u011Flayan
+      doku."
     answer: KAS
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 4
   keyboardLetters:
-  - F
-  - "\xDC"
-  - Y
-  - E
+  - I
   - K
-  - A
-  - N
-  - "\u0130"
+  - E
+  - T
   - S
+  - A
+  - L
+  - "\u0130"
+  - Y
+  - "\xD6"
+  - N
+  - F
   goldReward: 10

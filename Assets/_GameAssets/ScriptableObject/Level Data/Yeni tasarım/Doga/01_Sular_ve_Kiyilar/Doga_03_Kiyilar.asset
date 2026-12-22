@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_03_Kiyilar
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 3
+  LevelBackground: {fileID: 0}
+  secretPhrase: KIYILAR
+  completionInfo: "<b>KIYILAR</b> K\u0131y\u0131, kara ile bir su k\xFCtlesinin birle\u015Fti\u011Fi
+    b\xF6lgedir. Dalgalar k\u0131y\u0131n\u0131n baz\u0131 k\u0131s\u0131mlar\u0131n\u0131
+    a\u015F\u0131nd\u0131r\u0131r ve ta\u015F\u0131d\u0131\u011F\u0131 malzemeyi
+    ba\u015Fka yerlere b\u0131rak\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: 63eb2ef1dc933c94597908b6f7e32d48, type: 3}
+  littleDescription: "K\u0131y\u0131lar nas\u0131l \u015Fekillenir?"
+  questions:
+  - question: "K\u0131y\u0131da do\u011Furdu\u011Fu yavrusunu s\xFCtle besleyen,
+      y\xFCzge\xE7leriyle y\xFCzen deniz hayvan\u0131."
+    answer: FOK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir deniz fenerini \xE7al\u0131\u015Ft\u0131ran kablolarda elektrik
+      y\xFCklerinin d\xFCzenli hareketi."
+    answer: AKIM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Yer kabu\u011Funda yer de\u011Fi\u015Ftirme g\xF6r\xFClen ve baz\u0131
+      vadilerin y\xF6n\xFCn\xFC etkileyebilen k\u0131r\u0131k."
+    answer: FAY
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "\xC7ok say\u0131da bal\u0131\u011F\u0131n belli bir d\xF6nemde k\u0131y\u0131ya
+      y\xF6nelmesini anlatan \u201Cbal\u0131k ...\u0131\u201D ifadesindeki eksik
+      s\xF6zc\xFCk."
+    answer: AKIN
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Kara ile \xE7evrili do\u011Fal durgun su k\xFCtlesi."
+    answer: "G\xD6L"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "K\u0131y\u0131dan bak\u0131ld\u0131\u011F\u0131nda ufka yak\u0131n
+      g\xF6r\xFCnen bir adan\u0131n k\u0131y\u0131ya g\xF6re konumu."
+    answer: UZAK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir su kayna\u011F\u0131n\u0131n haritada i\u015Faretlenen konumunu
+      belirten s\xF6zc\xFCk."
+    answer: YER
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - M
+  - O
+  - F
+  - E
+  - R
+  - I
+  - K
+  - A
+  - Y
+  - G
+  - N
+  - U
+  - Z
+  - L
+  - "\xD6"
+  goldReward: 10

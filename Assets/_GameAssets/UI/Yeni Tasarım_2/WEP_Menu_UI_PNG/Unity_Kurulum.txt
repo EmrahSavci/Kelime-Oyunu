@@ -1,0 +1,89 @@
+WEP — ANA MENÜ UI SPRITE PAKETİ
+==============================
+MainMenuAnimation.cs ile kullanmak için hazırlanmıştır.
+01–07 klasörlerindeki görseller HTML / menu.js kaynaklarından çıkartılmış,
+ayrı animasyon katmanları halinde render edilmiştir. Orijinal gömülü PNG'ler
+08_Original_Sprites içindedir. 09_Separate_Components içindeki parçalar
+bileşik butonların ayrı ayrı oluşturulması için alternatif parçalardır.
+
+UNITY IMPORT AYARLARI
+--------------------
+Texture Type: Sprite (2D and UI)
+Sprite Mode: Single
+Alpha Is Transparency: Açık
+Mesh Type: Full Rect (özellikle şeffaf gölge boşlukları için)
+Filter Mode: Bilinear
+Max Size: Background için 4096; diğerleri için en az PNG'nin büyük kenarı
+Compression: None (görsel kalite öncelikliyse); mobilde uygun sıkıştırma seçilebilir.
+Generate Mip Maps: Kapalı (Canvas UI için).
+Canvas Scaler: Scale With Screen Size, Reference Resolution 1080 x 2340.
+Tüm boyutlar tasarım pikseli cinsindendir.
+
+ÖNEMLİ
+-------
+01_Background/Background.png ekranı kaplayan gökyüzü arka planıdır; bu yüzden
+tam opaktır. Diğer sprite'ların görsel dışındaki bölgeleri gerçek alfa
+kanalıyla şeffaftır. PNG içindeki gölge ve şeffaf boşlukları koruyun.
+Bulutların opaklığı kaynak önizlemeye göre PNG'ye önceden işlendiğinden
+Unity Image renginin Alpha değerini 1 tutun.
+
+Unity_RectTransform.csv sütunları merkez anchor/pivot ve 1080 x 2340
+Canvas için kaynak animasyondaki başlangıç (nötr) değerleridir.
+Tüm satırları otomatik içe aktarmak zorunda değilsiniz, kendi sahnenizde
+UI grupları kullanabilirsiniz. CanvasScaler ekran oranınızı yönetir.
+Pusula için Image alpha 0.253; script bu değerin etrafında hareket eder.
+Ön plandaki dekorasyonların Image > Raycast Target seçeneğini kapatın.
+
+ÖNERİLEN BAĞLANTILAR
+--------------------
+01_Background: Background, BottomWave, Compass ve 7 Cloud alanları.
+02_TopUI: SettingsVisual, CoinPanel, CoinAmount.
+CoinAmount_Example.png yalnızca görsel örnektir; canlı bakiyeyi TMP ile yazın.
+CoinPanel.png, altın ikonunu ve + işaretini içerir. AddCoinButton için
++ üzerinde şeffaf Image taşıyan bir Button kullanabilirsiniz.
+03_DailyReward: GiftIcon ve DailyRewardLabel, DailyRewardRoot altında.
+04_Logo: LetterW, LetterE, LetterP, Subtitle.
+05_Play: PlayVisual, PlayGlow, PlayShine.
+07_Effects: Sparkle, Dot, PlayDot ve isimlendirilmiş diğer yıldızlar.
+06_BottomMenu: BottomMenu. ShopButton ve CollectionButton için görünmez
+iki Button alanını BottomMenu'nun iki tarafına yerleştirin. Butonun
+görünmez Image'ında Raycast Target açık kalmalı.
+
+PlayShine:
+PlayVisual altında, Oyna butonu önünde 712 x 237 yuvarlatılmış bir maske
+oluşturun. Unity Mask bileşeni ve uygun alfa maskesi sprite'ı kullanın.
+PlayShine.png'yi bu maskenin altına yerleştirin. Image rengi tamamen opak
+olsun; script kendi alfa değerini animasyon sırasında ayarlar.
+PlayGlow'u PlayVisual objesinin arkasında, çocuk olarak konumlandırın.
+Yıldızlar için ilgili Sprite Image nesnelerini scriptteki ilgili alanlara
+bağlayın. Başlangıç rengi alfa 1 olmalı; script görünürlüğü yönetir.
+Oyna çevresindeki ve gökyüzündeki hareketli parçacıklar için ayrı,
+tam ekran stretch RectTransform katmanları oluşturun ve Sparkle/Dot/
+PlayDot sprite'larını kullanan Image prefablari hazırlayın.
+Efekt prefablarının Image Raycast Target özelliği kapalı olmalıdır.
+
+ALTERNATİF
+----------
+09_Separate_Components klasöründe bağımsız alt parçalar varsa, birleştirilmiş
+görseller yerine boş sprite + ikon ve metin şeklinde kullanabilirsiniz.
+Bu alternatifler HTML'nin birebir piksel kopyası değildir.
+Orijinal birleştirilmiş butonlar HTML'deki görüntüye en yakın seçenektir.
+
+Ayrı parça seçeneğinde BlankCapsule.png'yi CoinPanel, PlayVisual,
+DailyRewardLabel ve BottomMenu tabanı olarak yeniden kullanabilirsiniz.
+Genişlik değişimlerinde görüntüye uygun Sprite Editor border değerleri
+tanımlayıp Image Type = Sliced kullanın. BlankSettingsButton.png için
+ayrı SettingsIcon.png'yi üzerine yerleştirin. Altın, Oyna, Mağaza,
+Koleksiyon ve ödül yazıları için bağımsız ilgili PNG'leri kullanın.
+05_Play/ShineMask.png gerçek yuvarlatılmış beyaz alfa maskesidir.
+Mask > Show Mask Graphic kapalı olmalıdır.
+
+HTML HİT ALANLARI (merkez anchor, tasarım boyutu)
+----------------------------------------------
+SettingsButton    : (-440, 1020.5), 140 x 139
+CoinButton        : (366.5, 1022.5), 335 x 145
+DailyRewardButton : (395, 732),      232 x 236
+PlayButton        : (0, -439),       732 x 266
+ShopButton        : (-254.5,-880.5), 507 x 201
+CollectionButton  : (252.5,-880.5),  505 x 201
+İnteraktif alanları gerektiğinde UI gruplarınıza göre uyarlayın.

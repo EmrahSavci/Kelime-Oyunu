@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Bilim_10_Birim
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  LevelBackground: {fileID: 0}
+  secretPhrase: "B\u0130R\u0130M"
+  completionInfo: "<b>B\u0130R\u0130M</b> Birim, bir b\u00fcy\u00fckl\u00fc\u011f\u00fcn hangi standartla kar\u015f\u0131la\u015ft\u0131r\u0131ld\u0131\u011f\u0131n\u0131 g\u00f6sterir. \u00d6rne\u011fin uzunluk metreyle, zaman saniyeyle ifade edilebilir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "\u00d6l\u00e7\u00fc birimi ne i\u015fe yarar?"
+  questions:
+  - question: "\u00d6l\u00e7\u00fcm cihaz\u0131n\u0131 bilgisayara ba\u011flayan, i\u00e7inde yal\u0131t\u0131lm\u0131\u015f elektrik telleri bulunan par\u00e7a nedir?"
+    answer: "KABLO"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir deneyde tohumun topra\u011fa yerle\u015ftirilmesi i\u015flemine ne denir?"
+    answer: "EK\u0130M"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Uygulanan bir kuvvetin bir kolu d\u00f6nd\u00fcrme etkisini \u00f6l\u00e7en, birimi newton metre olan b\u00fcy\u00fckl\u00fck nedir?"
+    answer: "TORK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir deneyde \u00f6l\u00e7en, kaydeden ve g\u00f6zlem yapan ki\u015filerin olu\u015fturdu\u011fu \u00e7al\u0131\u015fma grubuna ne denir?"
+    answer: "EK\u0130P"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir \u00f6rne\u011fi kurutmadan \u00f6nce ve sonra tartarak belirlenen su i\u00e7eri\u011fi hangi k\u0131sa s\u00f6zc\u00fckle ifade edilir?"
+    answer: "NEM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "M"
+  - "E"
+  - "N"
+  - "T"
+  - "\u0130"
+  - "K"
+  - "R"
+  - "O"
+  - "P"
+  - "A"
+  - "B"
+  - "L"
+  goldReward: 10
+#                                                                                                                                                                                                                                                    .

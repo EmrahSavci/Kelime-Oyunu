@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Uzay_11_Carpma
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 11
+  LevelBackground: {fileID: 0}
+  secretPhrase: "\xC7ARPMA"
+  completionInfo: "<b>\xC7ARPMA</b> H\u0131zla gelen bir g\xF6k cismi y\xFCzeye \xE7arpt\u0131\u011F\u0131nda
+    enerjisi kayalar\u0131 s\u0131k\u0131\u015Ft\u0131r\u0131p yerinden oynatabilir.
+    Y\xFCzeyde krater denen bir \xE7ukur olu\u015Fabilir."
+  secretPhrasePicture: {fileID: 21300000, guid: 2c8e8a6d5c14f634bb0a764b4c012a37, type: 3}
+  littleDescription: "G\xF6k cisimleri \xE7arpt\u0131\u011F\u0131nda ne olur?"
+  questions:
+  - question: "Bir asteroidin y\xF6r\xFCngesini de\u011Fi\u015Ftirmek i\xE7in \xE7al\u0131\u015Fan
+      motorun birim zamanda aktard\u0131\u011F\u0131 enerji hangi fiziksel b\xFCy\xFCkl\xFCkt\xFCr?"
+    answer: "G\xDC\xC7"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir asteroit yery\xFCz\xFCndeki g\xF6zlemciden gittik\xE7e daha b\xFCy\xFCk
+      mesafeye giderse konumu nas\u0131l nitelenir?"
+    answer: UZAK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Taban\u0131, \xE7evresindeki y\xFCzeyden \xE7ok a\u015Fa\u011F\u0131da
+      kalan bir \xE7arpma krateri nas\u0131l nitelenir?"
+    answer: "DER\u0130N"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "\xC7arpma sonras\u0131 toplanan par\xE7alar\u0131n sakland\u0131\u011F\u0131,
+      i\xE7ine madde konan nesnenin genel ad\u0131 nedir?"
+    answer: KAP
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir \xE7arp\u0131\u015Fmada ufalan\u0131p \xE7ak\u0131ldan daha ince
+      tanelere d\xF6n\xFC\u015Fen kaya malzemesine ne denir?"
+    answer: KUM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "\xC7arpma izlerini uydudan inceleyen bir ara\xE7, atmosferin d\u0131\u015F\u0131nda
+      hangi ortamda dolan\u0131r?"
+    answer: UZAY
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - M
+  - U
+  - K
+  - D
+  - E
+  - G
+  - Z
+  - A
+  - P
+  - R
+  - "\xDC"
+  - "\xC7"
+  - Y
+  - N
+  - "\u0130"
+  goldReward: 10

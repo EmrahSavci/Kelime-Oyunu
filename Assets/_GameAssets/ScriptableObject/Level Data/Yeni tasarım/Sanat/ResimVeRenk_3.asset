@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: ResimVeRenk_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 3
+  LevelBackground: {fileID: 21300000, guid: 3e6c941c76b6e9a49815bf6e0e7294bb, type: 3}
+  secretPhrase: KOLAJCI
+  completionInfo: "Kolajc\u0131, k\xE2\u011F\u0131t, kuma\u015F ve foto\u011Fraf
+    gibi farkl\u0131 malzemeleri bir araya getirerek resim olu\u015Fturan sanat\xE7\u0131d\u0131r.
+    Bir gazete kup\xFCr\xFC, kolajda bir binan\u0131n duvar\u0131na ya da bir ku\u015Fun
+    kanad\u0131na d\xF6n\xFC\u015Febilir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Kolajc\u0131 Kimdir?"
+  questions:
+  - question: "Bir portre \xE7izerken modelden g\xF6z\xFCn\xFC bir noktaya \xE7evirmesini
+      istemek i\xE7in kullan\u0131lan emir."
+    answer: BAK
+    secretRevealIndices: 02000000
+    keyboardPath: 090000000d0000000c000000
+  - question: "Bir yerin kabaca \xE7izilmi\u015F plan\u0131."
+    answer: "KROK\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 0f0000000e0000000a0000000b00000007000000
+  - question: "Su kat\u0131ld\u0131\u011F\u0131nda elle bi\xE7imlendirilebilen toprak."
+    answer: "K\u0130L"
+    secretRevealIndices: 02000000
+    keyboardPath: 0b0000000700000006000000
+  - question: "Bir bozk\u0131r manzaras\u0131nda bir arada resmedilebilen g\xF6\xE7ebe
+      \xE7ad\u0131rlar\u0131 toplulu\u011Fu."
+    answer: OBA
+    secretRevealIndices: 02000000
+    keyboardPath: 0a000000090000000d000000
+  - question: "Bir resmi s\xFCslemek i\xE7in se\xE7ilen nesnenin di\u011Fer ad\u0131."
+    answer: OBJE
+    secretRevealIndices: 02000000
+    keyboardPath: 0a000000090000000500000001000000
+  - question: "Kal\u0131n bir f\u0131r\xE7a izinin kar\u015F\u0131t\u0131 olan \xE7izgiyi
+      niteleyen s\xF6zc\xFCk."
+    answer: "\u0130NCE"
+    secretRevealIndices: 02000000
+    keyboardPath: 07000000030000000200000001000000
+  - question: "Resimde g\xF6lgelerin y\xF6n\xFCn\xFC belirleyen ayd\u0131nl\u0131k
+      kayna\u011F\u0131."
+    answer: "I\u015EIK"
+    secretRevealIndices: 02000000
+    keyboardPath: 0000000004000000080000000c000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - I
+  - E
+  - C
+  - N
+  - "\u015E"
+  - J
+  - L
+  - "\u0130"
+  - I
+  - B
+  - O
+  - K
+  - K
+  - A
+  - R
+  - K
+  goldReward: 10

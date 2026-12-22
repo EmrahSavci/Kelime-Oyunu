@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_05_Kapsul
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 5
+  LevelBackground: {fileID: 0}
+  secretPhrase: "KAPS\u00dcL"
+  completionInfo: "<b>KAPS\u00dcL</b> Uzay kaps\u00fcl\u00fc, m\u00fcrettebat\u0131 veya y\u00fck\u00fc ta\u015f\u0131yan kapal\u0131 bir ara\u00e7 b\u00f6l\u00fcm\u00fcd\u00fcr. D\u00fcnya\u2019ya d\u00f6nen kaps\u00fcllerde atmosfer giri\u015fine kar\u015f\u0131 \u0131s\u0131 kalkan\u0131 bulunur."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Uzay kaps\u00fcl\u00fc nedir?"
+  questions:
+  - question: "Be\u015f yedek sens\u00f6r\u00fc, artan olmadan iki\u015ferli gruplara ay\u0131ramay\u0131z. Be\u015f say\u0131s\u0131 bu \u00f6zelli\u011fiyle nas\u0131l nitelenir?"
+    answer: "TEK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "D\u00fcnya \u00e7evresindeki y\u00f6r\u00fcngeler ve gezegenler aras\u0131ndaki b\u00f6lgeyi kapsayan d\u00f6rt harfli s\u00f6zc\u00fck."
+    answer: "UZAY"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Astronotun giysisinde gaz\u0131n bir u\u00e7tan \u00f6b\u00fcr uca iletilebildi\u011fi silindir bi\u00e7imli par\u00e7a."
+    answer: "T\u00dcP"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir gezginin tekerle\u011fi ile ta\u015f\u0131y\u0131c\u0131 g\u00f6vdesi aras\u0131nda bulunan ve d\u00f6nme merkezinden ge\u00e7en mil."
+    answer: "AKS"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir gezginin G\u00fcne\u015f paneli g\u00fcnd\u00fcz elektrik \u00fcretirken karanl\u0131kta kullanmak i\u00e7in bu enerjiyi saklayan \u015farjl\u0131 ayg\u0131t."
+    answer: "AK\u00dc"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir saat i\u00e7inde d\u00fc\u011fme bi\u00e7iminde bulunabilen, kutuplar\u0131 aras\u0131nda gerilim \u00fcreten k\u00fc\u00e7\u00fck enerji kayna\u011f\u0131."
+    answer: "P\u0130L"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "Y"
+  - "A"
+  - "Z"
+  - "U"
+  - "E"
+  - "K"
+  - "S"
+  - "L"
+  - "T"
+  - "\u00dc"
+  - "P"
+  - "\u0130"
+  goldReward: 10
+#                                                                                                                                                                                                                                                                                                                 

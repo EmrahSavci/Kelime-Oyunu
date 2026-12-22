@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: TiyatroVeSinema_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 9
+  LevelBackground: {fileID: 21300000, guid: 2c62e8ab83bdb154e81810a421675fa5, type: 3}
+  secretPhrase: "T\u0130YATRO"
+  completionInfo: "Tiyatro, bir olay\u0131n seyirci \xF6n\xFCnde oyuncular taraf\u0131ndan
+    canland\u0131r\u0131ld\u0131\u011F\u0131 g\xF6steri sanat\u0131d\u0131r. Ayn\u0131
+    oyun farkl\u0131 gecelerde sahnelendi\u011Finde oyuncular\u0131n yorumu ve seyircinin
+    tepkileri de\u011Fi\u015Febilir."
+  secretPhrasePicture: {fileID: 21300000, guid: faaa9f5c38a1947438f04705106e75f0, type: 3}
+  littleDescription: Tiyatro Nedir?
+  questions:
+  - question: "Bir yol filmindeki karakterin izleyece\u011Fi g\xFCzerg\xE2h."
+    answer: ROTA
+    secretRevealIndices: 02000000
+    keyboardPath: 06000000050000000400000000000000
+  - question: "Bir filmin yap\u0131m\u0131nda birlikte \xE7al\u0131\u015Fan ki\u015Filer."
+    answer: "EK\u0130P"
+    secretRevealIndices: 02000000
+    keyboardPath: 0d0000000e0000000f0000000b000000
+  - question: "Patenci rol\xFCnde zeminde ayaklar\u0131 kald\u0131rmadan ilerlemek
+      i\xE7in verilen komut."
+    answer: KAY
+    secretRevealIndices: 02000000
+    keyboardPath: 09000000080000000c000000
+  - question: "Sinemada kesintisiz bi\xE7imde \xE7ekilen g\xF6r\xFCnt\xFC par\xE7as\u0131."
+    answer: PLAN
+    secretRevealIndices: 02000000
+    keyboardPath: 0b000000070000000300000002000000
+  - question: "Bir apartmanda aksiyonun ge\xE7ti\u011Fi her seviye."
+    answer: KAT
+    secretRevealIndices: 02000000
+    keyboardPath: 010000000000000004000000
+  - question: "Birlikte \u015Fark\u0131 s\xF6yleyen sahne toplulu\u011Fu."
+    answer: KORO
+    secretRevealIndices: 02000000
+    keyboardPath: 0e0000000a0000000600000005000000
+  - question: "Bo\u015F tiyatro salonunda duyulan yank\u0131n\u0131n di\u011Fer ad\u0131."
+    answer: EKO
+    secretRevealIndices: 02000000
+    keyboardPath: 0d000000090000000a000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - A
+  - K
+  - N
+  - A
+  - T
+  - O
+  - R
+  - L
+  - A
+  - K
+  - O
+  - P
+  - Y
+  - E
+  - K
+  - "\u0130"
+  goldReward: 10

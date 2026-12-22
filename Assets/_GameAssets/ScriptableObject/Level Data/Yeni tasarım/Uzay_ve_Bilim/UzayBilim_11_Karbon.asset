@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_11_Karbon
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 11
+  LevelBackground: {fileID: 0}
+  secretPhrase: "KARBON"
+  completionInfo: "<b>KARBON</b> Karbon, C simgesiyle g\u00f6sterilen kimyasal elementtir. Canl\u0131lar\u0131n yap\u0131s\u0131ndaki bir\u00e7ok molek\u00fcl karbon i\u00e7erir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Karbon nedir?"
+  questions:
+  - question: "Baz\u0131 madeni para ala\u015f\u0131mlar\u0131nda bulunan, atom numaras\u0131 28 olan metal nedir?"
+    answer: "N\u0130KEL"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Gaz tanecikleri genle\u015fme s\u0131ras\u0131nda birbirinden nas\u0131l bir konuma ge\u00e7er? [Yak\u0131n\u0131n kar\u015f\u0131t\u0131]"
+    answer: "UZAK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir filtre y\u0131kand\u0131\u011f\u0131nda sudan ayr\u0131lan istenmeyen tozlu birikintinin g\u00fcnl\u00fck ad\u0131."
+    answer: "K\u0130R"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Toprakta azot gibi besinler eksikse bitkinin geli\u015fimini desteklemek i\u00e7in topra\u011fa eklenen \u00fcr\u00fcn."
+    answer: "G\u00dcBRE"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir sodyum atomu bir elektron kaybettikten sonra elektriksel olarak y\u00fckl\u00fcd\u00fcr. Bu yeni yap\u0131n\u0131n genel ad\u0131 nedir?"
+    answer: "\u0130YON"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir deneyde ilk \u00f6l\u00e7\u00fcme ba\u015flang\u0131\u00e7, t\u00fcm ad\u0131mlar tamamlan\u0131nca yap\u0131lan \u00f6l\u00e7\u00fcme \u201c... \u00f6l\u00e7\u00fcm\u201d denir."
+    answer: "SON"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - "L"
+  - "E"
+  - "K"
+  - "A"
+  - "Z"
+  - "B"
+  - "R"
+  - "\u0130"
+  - "N"
+  - "U"
+  - "\u00dc"
+  - "G"
+  - "Y"
+  - "O"
+  - "S"
+  goldReward: 10
+#                        

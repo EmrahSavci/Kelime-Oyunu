@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: HeykelVeMimari_1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 10
+  LevelBackground: {fileID: 21300000, guid: d334176605e79334c843df4e6907eaf6, type: 3}
+  secretPhrase: KEMER
+  completionInfo: "Kemer, kap\u0131 ya da pencere gibi bir a\xE7\u0131kl\u0131\u011F\u0131n
+    \xFCst\xFCn\xFC \xF6rten e\u011Fri bi\xE7imli yap\u0131 \xF6\u011Fesidir. \xDCzerine
+    binen y\xFCk\xFC iki yan\u0131ndaki desteklere aktar\u0131r."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: Kemer Nedir?
+  questions:
+  - question: "Bir s\xFCtunun ya da kiri\u015Fin ta\u015F\u0131d\u0131\u011F\u0131
+      a\u011F\u0131rl\u0131k."
+    answer: "Y\xDCK"
+    secretRevealIndices: 02000000
+    keyboardPath: 03000000070000000b000000
+  - question: "A\xE7\u0131k bej tonuna yak\u0131n duvar rengi."
+    answer: KREM
+    secretRevealIndices: 02000000
+    keyboardPath: 0b0000000a0000000600000005000000
+  - question: "Yap\u0131n\u0131n y\xFCk\xFCn\xFC zemine aktaran alt b\xF6l\xFCm."
+    answer: TEMEL
+    secretRevealIndices: 02000000
+    keyboardPath: 0200000006000000050000000100000000000000
+  - question: "Bir m\xFC\u015Fteri i\xE7in ki\u015Fiye \xF6zg\xFC tasarlanan yap\u0131y\u0131
+      niteleyen s\u0131fat."
+    answer: "\xD6ZEL"
+    secretRevealIndices: 02000000
+    keyboardPath: 0c0000000d0000000e0000000f000000
+  - question: "Heykel yap\u0131m\u0131nda kullan\u0131lan, cilalanabilen do\u011Fal
+      ta\u015F."
+    answer: MERMER
+    secretRevealIndices: 02000000
+    keyboardPath: 05000000060000000a000000090000000800000004000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - L
+  - E
+  - T
+  - Y
+  - R
+  - M
+  - E
+  - "\xDC"
+  - E
+  - M
+  - R
+  - K
+  - "\xD6"
+  - Z
+  - E
+  - L
+  goldReward: 10

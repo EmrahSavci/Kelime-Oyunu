@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Muzik_2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 5
+  LevelBackground: {fileID: 21300000, guid: d16e604e5b999b44784aad634bab0ee5, type: 3}
+  secretPhrase: "MELOD\u0130"
+  completionInfo: "Melodi, belirli bir ritimle art arda duydu\u011Fumuz seslerin
+    olu\u015Fturdu\u011Fu ezgidir. Bir \u015Fark\u0131n\u0131n s\xF6zlerini unutsan
+    da onu m\u0131r\u0131ldanarak melodisini hat\u0131rlayabilirsin."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: Melodi Nedir?
+  questions:
+  - question: "Yayla \xE7al\u0131nan d\xF6rt telli \xE7alg\u0131."
+    answer: KEMAN
+    secretRevealIndices: 02000000
+    keyboardPath: 0500000004000000000000000100000002000000
+  - question: "Ses titre\u015Fiminin saniyedeki tekrar say\u0131s\u0131."
+    answer: FREKANS
+    secretRevealIndices: 02000000
+    keyboardPath: 0c000000080000000400000005000000010000000200000006000000
+  - question: "Birbirine vurularak \xE7al\u0131nabilen metal disklerden olu\u015Fan
+      \xE7alg\u0131."
+    answer: "Z\u0130L"
+    secretRevealIndices: 02000000
+    keyboardPath: 0f0000000b0000000a000000
+  - question: "Birden \xE7ok notan\u0131n birlikte t\u0131nlamas\u0131."
+    answer: AKOR
+    secretRevealIndices: 02000000
+    keyboardPath: 01000000050000000900000008000000
+  - question: "Bir m\xFCzik eserinin sonuna eklenen kapan\u0131\u015F b\xF6l\xFCm\xFC."
+    answer: KODA
+    secretRevealIndices: 02000000
+    keyboardPath: 05000000090000000d0000000e000000
+  - question: "Bir notayla kom\u015Fu notan\u0131n h\u0131zla art arda \xE7al\u0131nd\u0131\u011F\u0131
+      s\xFCsleme."
+    answer: "TR\u0130L"
+    secretRevealIndices: 02000000
+    keyboardPath: 03000000070000000b0000000a000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - M
+  - A
+  - N
+  - T
+  - E
+  - K
+  - S
+  - R
+  - R
+  - O
+  - L
+  - "\u0130"
+  - F
+  - D
+  - A
+  - Z
+  goldReward: 10

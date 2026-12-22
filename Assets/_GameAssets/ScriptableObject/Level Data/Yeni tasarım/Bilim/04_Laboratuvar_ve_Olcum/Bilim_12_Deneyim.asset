@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Bilim_12_Deneyim
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 12
+  LevelBackground: {fileID: 0}
+  secretPhrase: "DENEY\u0130M"
+  completionInfo: "<b>DENEY\u0130M</b> Bir \u00f6l\u00e7\u00fcm\u00fc tekrarlamak, kullan\u0131lan arac\u0131n ve y\u00f6ntemin s\u0131n\u0131rlar\u0131n\u0131 tan\u0131maya yard\u0131mc\u0131 olur. \u00d6l\u00e7\u00fcm ko\u015fullar\u0131n\u0131 kaydetmek sonu\u00e7lar\u0131n daha sonra kar\u015f\u0131la\u015ft\u0131r\u0131lmas\u0131n\u0131 sa\u011flar."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Deneyim \u00f6l\u00e7\u00fcm\u00fc nas\u0131l geli\u015ftirir?"
+  questions:
+  - question: "Laboratuvarda her \u00f6rne\u011fe verilen ve kay\u0131tlarla e\u015fle\u015ftirmek i\u00e7in kullan\u0131lan harf veya say\u0131 dizisine ne denir?"
+    answer: "KOD"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir malzemeyi iki y\u00fczey aras\u0131nda s\u0131k\u0131\u015ft\u0131r\u0131p dayan\u0131kl\u0131l\u0131\u011f\u0131n\u0131 s\u0131nayan alete ne denir?"
+    answer: "PRES"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Dairesel taban\u0131 ve sivri ucu olan laboratuvar hunisinin g\u00f6vdesi hangi geometrik cisme benzer?"
+    answer: "KON\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Karaci\u011ferde olu\u015fup idrarla at\u0131lan ve kan tahlilinde de \u00f6l\u00e7\u00fclebilen azotlu bile\u015fi\u011fin ad\u0131 nedir?"
+    answer: "\u00dcRE"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Mikroskop g\u00f6r\u00fcnt\u00fcs\u00fcnde g\u00f6r\u00fclen h\u00fccrelerin toplam adedini belirleme i\u015flemi nedir?"
+    answer: "SAYIM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir deney rampas\u0131n\u0131n ne \u00f6l\u00e7\u00fcde dikle\u015fti\u011fini g\u00f6steren geometrik oran nedir?"
+    answer: "E\u011e\u0130M"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir elek deneyinde \u00e7ak\u0131la g\u00f6re daha ince g\u00f6zlerden ge\u00e7en taneli yap\u0131 malzemesi nedir?"
+    answer: "KUM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - "I"
+  - "M"
+  - "U"
+  - "K"
+  - "Y"
+  - "\u0130"
+  - "N"
+  - "O"
+  - "A"
+  - "\u011e"
+  - "P"
+  - "D"
+  - "S"
+  - "E"
+  - "R"
+  - "\u00dc"
+  goldReward: 10
+#                                                                                                                                                  .

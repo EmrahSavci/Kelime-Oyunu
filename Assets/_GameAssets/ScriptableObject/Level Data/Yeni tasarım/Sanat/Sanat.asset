@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Sanat
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: 0ed73e3cf0c7a384ab5dc2cd9218fe52, type: 2}
+  - {fileID: 11400000, guid: 2f3dc7b2808edf94990a8c098dae7a6f, type: 2}
+  - {fileID: 11400000, guid: 98ba9dbe310a30642af80860789bb79f, type: 2}
+  - {fileID: 11400000, guid: f8eaee5828fbeb54fab403ff83a99e9a, type: 2}
+  - {fileID: 11400000, guid: a207b53052807064bae374565b173bdb, type: 2}
+  - {fileID: 11400000, guid: b7c029204a8cc6e4b9e23464942ddb38, type: 2}
+  - {fileID: 11400000, guid: fa840ea3d04109e448f167f02eb31fb0, type: 2}
+  - {fileID: 11400000, guid: d33afd5a6767ac64b9284888e3acc272, type: 2}
+  - {fileID: 11400000, guid: b9be28a67d356844e9c3138fbfb3fa16, type: 2}
+  - {fileID: 11400000, guid: 88ed6c398cdeb1c4b97ccf12afb21a47, type: 2}
+  - {fileID: 11400000, guid: e3d3f49fc0cea9f45bfa32f136635ee5, type: 2}
+  - {fileID: 11400000, guid: 42425f86b5bc7974e814f7e1176b6751, type: 2}
+  - {fileID: 11400000, guid: 38835aa9c074b244ba723d04fcbe4d5d, type: 2}
+  - {fileID: 11400000, guid: c91ef762ea550e9408b32a16b3a40337, type: 2}
+  - {fileID: 11400000, guid: b0ed649157eff3d4d9ad45f27104cbd4, type: 2}
+  CivilizationName: Sanat
+  civilization: 2
+  backgroundSprite: {fileID: 9200372156364823857, guid: 8394a73f37312df468f05f714ea53492, type: 3}
+  TreasureDiscoveryPicture: {fileID: 0}
+  treasureDiscoveryText: "Sanat\u0131 Ke\u015Ffet"
+  ambienceSound: {fileID: 8300000, guid: 1f8f57a7d4f85ad4eb04b3c39d92622c, type: 3}

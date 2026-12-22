@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Edebiyat_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 15
+  LevelBackground: {fileID: 21300000, guid: 8128e63bde62e2448b00107baa225364, type: 3}
+  secretPhrase: "\u015EA\u0130RL\u0130K"
+  completionInfo: "\u015Eairlik, duygu ve d\xFC\u015F\xFCnceleri \u015Fiirle anlatma
+    sanat\u0131d\u0131r. \u015Eair, s\xF6zc\xFCklerin anlam\u0131 kadar sesinden
+    ve dizelerin ritminden de yararlan\u0131r."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "\u015Eairlik Nedir?"
+  questions:
+  - question: "Ta\u015F kalpli benzetmesinde kat\u0131l\u0131\u011F\u0131 simgeleyen
+      do\u011Fal madde."
+    answer: "TA\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 040000000500000006000000
+  - question: "Bir dile\u011Fi ya da yakar\u0131\u015F\u0131 dile getiren s\xF6z."
+    answer: DUA
+    secretRevealIndices: 02000000
+    keyboardPath: 000000000100000005000000
+  - question: "Dizelerle kurulabilen, imgeli ve ritimli edeb\xEE t\xFCr."
+    answer: "\u015E\u0130\u0130R"
+    secretRevealIndices: 02000000
+    keyboardPath: 060000000a0000000b00000007000000
+  - question: "K\u0131zg\u0131n ate\u015F par\xE7as\u0131, \u015Fiirde tutku imgesi
+      olarak kullan\u0131labilir."
+    answer: KOR
+    secretRevealIndices: 02000000
+    keyboardPath: 020000000300000007000000
+  - question: "S\xF6zc\xFCk kelimesinin e\u015F anlaml\u0131s\u0131."
+    answer: "KEL\u0130ME"
+    secretRevealIndices: 02000000
+    keyboardPath: 09000000080000000c0000000d0000000e0000000f000000
+  - question: "Bir beyitte bulunan dize say\u0131s\u0131."
+    answer: "\u0130K\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 0d000000090000000a000000
+  - question: "\u0130kiyle b\xF6l\xFCnd\xFC\u011F\xFCnde bir kalan\u0131n\u0131 veren
+      say\u0131lar\u0131 niteleyen s\xF6zc\xFCk."
+    answer: TEK
+    secretRevealIndices: 02000000
+    keyboardPath: 040000000800000009000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - D
+  - U
+  - K
+  - O
+  - T
+  - A
+  - "\u015E"
+  - R
+  - E
+  - K
+  - "\u0130"
+  - "\u0130"
+  - L
+  - "\u0130"
+  - M
+  - E
+  goldReward: 10

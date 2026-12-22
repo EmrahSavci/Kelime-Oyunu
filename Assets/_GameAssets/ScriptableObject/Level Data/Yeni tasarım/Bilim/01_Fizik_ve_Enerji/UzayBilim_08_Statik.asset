@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_08_Statik
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  LevelBackground: {fileID: 0}
+  secretPhrase: "STAT\u0130K"
+  completionInfo: "<b>STAT\u0130K</b> Statik, kuvvetlerin etkisi alt\u0131nda dengede kalan cisimleri inceler. Bir cisim dengedeyken \u00fczerine etki eden kuvvetlerin ve torklar\u0131n bile\u015fkesi s\u0131f\u0131rd\u0131r."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Statik neyi inceler?"
+  questions:
+  - question: "K\u00fc\u00e7\u00fck bir el arabas\u0131nda tekerlekleri ayn\u0131 do\u011frultuda tutup d\u00f6n\u00fc\u015flerine izin veren mil nedir?"
+    answer: "AKS"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir kuvvet ikinci bir kuvvetin 3 ile \u00e7arp\u0131m\u0131na e\u015fitse aralar\u0131nda \u00fc\u00e7 ... fark vard\u0131r. Eksik s\u00f6zc\u00fck nedir?"
+    answer: "KAT"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir makette 1 santimetrenin ger\u00e7ekte 10 metreyi temsil etmesi, iki uzunluk aras\u0131ndaki hangi t\u00fcr ba\u011f\u0131nt\u0131y\u0131 belirtir?"
+    answer: "ORAN"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "\u00dczerine uygulanan hafif kuvvetle \u015feklini koruyan buz par\u00e7as\u0131n\u0131n madde h\u00e2li."
+    answer: "KATI"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Deneyin bir \u00fcyesi s\u00fcreyi tutarken di\u011ferleri s\u0131cakl\u0131\u011f\u0131 okuyup kaydediyor. Birlikte \u00e7al\u0131\u015fan bu grubun ad\u0131."
+    answer: "EK\u0130P"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "D\u00fcz bir masaya do\u011fru sarkan bir ip, masa y\u00fczeyiyle 90 derecelik a\u00e7\u0131 yap\u0131yorsa masaya g\u00f6re nas\u0131l durur?"
+    answer: "D\u0130K"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "O"
+  - "R"
+  - "S"
+  - "P"
+  - "T"
+  - "A"
+  - "K"
+  - "\u0130"
+  - "I"
+  - "N"
+  - "E"
+  - "D"
+  goldReward: 10
+#            .

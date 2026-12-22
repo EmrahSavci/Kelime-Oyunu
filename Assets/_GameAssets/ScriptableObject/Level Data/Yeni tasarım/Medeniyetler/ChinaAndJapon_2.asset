@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ChinaAndJapon_2
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 8
-  LevelBackground: {fileID: 21300000, guid: 1bc85fe1098529f4197736753aa803ba, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 239ad214d5b4c4c409b88d881ee7d3b8, type: 3}
   secretPhrase: MATBAA
   completionInfo: "<b>MATBAA</b>, yaz\u0131 ve g\xF6rsellerin bask\u0131 yoluyla
     \xE7o\u011Falt\u0131lmas\u0131n\u0131 sa\u011Flar. \xC7in\u2019de \xF6nce oyulmu\u015F
@@ -22,27 +22,46 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 50c8e5c1bc547a34ea9da6dc95232919, type: 3}
   littleDescription: Matbaa Nedir?
   questions:
-  - question: "\xC7in\u2019de sepet ve fl\xFCt yap\u0131m\u0131nda kullan\u0131lan
-      bo\u011Fumlu bitki."
-    answer: BAMBU
+  - question: "\u201CB\xFCt\xFCn\u201D s\xF6zc\xFC\u011F\xFCn\xFCn \xFC\xE7 harfli
+      e\u015F anlaml\u0131s\u0131."
+    answer: "T\xDCM"
     secretRevealIndices: 02000000
-  - question: "Pirin\xE7 saplar\u0131n\u0131 bi\xE7mekte kullan\u0131lan kavisli
-      el aleti."
-    answer: ORAK
+    keyboardPath: 
+  - question: "Yeni bir ara\xE7 veya y\xF6ntem ortaya \xE7\u0131karma, bulu\u015F."
+    answer: "\u0130CAT"
     secretRevealIndices: 02000000
-  - question: "Geleneksel Japon evinin geni\u015F sa\xE7akl\u0131 \xFCst \xF6rt\xFCs\xFC."
-    answer: "\xC7ATI"
+    keyboardPath: 
+  - question: "\xC7\u0131ra\u011Fa bask\u0131 i\u015Finin inceliklerini \xF6\u011Freten
+      ki\u015Fi."
+    answer: USTA
     secretRevealIndices: 02000000
-  - question: "\xC7in sofras\u0131nda \xE7ift h\xE2linde kullan\u0131lan ince yemek
-      arac\u0131.\r\n\r\n"
-    answer: "\xC7UBUK"
+    keyboardPath: 
+  - question: "\u201CKurallara ___ olmak\u201D s\xF6z\xFCnde \u201Cba\u011Fl\u0131\u201D
+      anlam\u0131ndaki kelime."
+    answer: "TAB\u0130"
     secretRevealIndices: 02000000
-  - question: "Eski \xC7in\u2019de suyun ak\u0131\u015F\u0131yla da \xE7al\u0131\u015Fabilen
-      zaman \xF6l\xE7er."
-    answer: SAAT
+    keyboardPath: 
+  - question: "Bir kitab\u0131n en ve boy \xF6l\xE7\xFCleri."
+    answer: EBAT
     secretRevealIndices: 02000000
-  - question: "\xC7in\u2019i gezen Marco Polo\u2019nun \u015Fehri Venedik bug\xFCn
-      hangi \xFClkede?"
-    answer: "\u0130TALYA"
+    keyboardPath: 
+  - question: "Takvimde y\u0131l\u0131n ilk ay\u0131."
+    answer: OCAK
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 3
+  keyboardLetters:
+  - U
+  - "\xDC"
+  - M
+  - S
+  - T
+  - O
+  - K
+  - A
+  - C
+  - E
+  - B
+  - "\u0130"
   goldReward: 10

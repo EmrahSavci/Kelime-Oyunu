@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: ResimVeRenk_1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  LevelBackground: {fileID: 21300000, guid: 3e6c941c76b6e9a49815bf6e0e7294bb, type: 3}
+  secretPhrase: TUVAL
+  completionInfo: "Tuval, ressamlar\u0131n \xFCzerine resim yapt\u0131\u011F\u0131,
+    \xE7o\u011Funlukla ah\u015Fap bir \xE7er\xE7eveye gerilmi\u015F kuma\u015Ft\u0131r.
+    Boyan\u0131n kuma\u015Fa fazla i\u015Flemesini \xF6nlemek i\xE7in y\xFCzeyine
+    astar s\xFCr\xFCl\xFCr."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: Tuval Nedir?
+  questions:
+  - question: "Parlamayan boya y\xFCzeyi."
+    answer: MAT
+    secretRevealIndices: 02000000
+    keyboardPath: 0a0000000b0000000c000000
+  - question: "Netli\u011Fi d\xFC\u015F\xFCk g\xF6r\xFCnen g\xF6r\xFCnt\xFC."
+    answer: FLU
+    secretRevealIndices: 02000000
+    keyboardPath: 0d0000000800000007000000
+  - question: "A\xE7\u0131k havada g\xF6\u011F\xFCn bask\u0131n rengi."
+    answer: "MAV\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 0a0000000b0000000600000005000000
+  - question: "Resmin kompozisyonunu \xF6nceden g\xF6steren taslak d\xFCzen."
+    answer: PLAN
+    secretRevealIndices: 02000000
+    keyboardPath: 03000000020000000100000000000000
+  - question: "Su kat\u0131ld\u0131\u011F\u0131nda elle bi\xE7imlendirilebilen toprak."
+    answer: "K\u0130L"
+    secretRevealIndices: 02000000
+    keyboardPath: 0e0000000900000004000000
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - N
+  - A
+  - L
+  - P
+  - L
+  - "\u0130"
+  - V
+  - U
+  - L
+  - "\u0130"
+  - M
+  - A
+  - T
+  - F
+  - K
+  goldReward: 10

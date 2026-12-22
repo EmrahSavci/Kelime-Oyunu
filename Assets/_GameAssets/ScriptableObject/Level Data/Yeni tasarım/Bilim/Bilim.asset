@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Bilim
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: 37d8ada06aae5504f8d9d113991a46cb, type: 2}
+  - {fileID: 11400000, guid: b5dba9e3f8a094848870e88216bd5dd7, type: 2}
+  - {fileID: 11400000, guid: 575fe7ded1fffa340b39552b2a14fdb3, type: 2}
+  - {fileID: 11400000, guid: 444b862790cbb9e41a70e662591ab768, type: 2}
+  - {fileID: 11400000, guid: e6a3652c257abaf4a9b55859c59c8d4d, type: 2}
+  - {fileID: 11400000, guid: cfa460365050a4248be46c548a5026c9, type: 2}
+  - {fileID: 11400000, guid: 65e8f6b0ba322614096ab753562618c9, type: 2}
+  - {fileID: 11400000, guid: 79f22d48a73cb934591a424812de69c0, type: 2}
+  - {fileID: 11400000, guid: bb83009524ddb8746a4032e277f3b531, type: 2}
+  - {fileID: 11400000, guid: d65098602ac977b469ff80233031af57, type: 2}
+  - {fileID: 11400000, guid: 2ae544e6549f67646aa1af2be06c586f, type: 2}
+  - {fileID: 11400000, guid: 453bbeb71173b6e47b194783185c1858, type: 2}
+  - {fileID: 11400000, guid: 4e9ea5a61f9858b40be34142c034edfc, type: 2}
+  - {fileID: 11400000, guid: 2a1d60aa78738a34ba3d33a4abb62068, type: 2}
+  - {fileID: 11400000, guid: 262fbd4b3c887cf44941d582c995a4ea, type: 2}
+  CivilizationName: Bilim
+  civilization: 0
+  backgroundSprite: {fileID: 0}
+  TreasureDiscoveryPicture: {fileID: 0}
+  treasureDiscoveryText: 
+  ambienceSound: {fileID: 0}

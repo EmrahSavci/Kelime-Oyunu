@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_02_Yildiz
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 2
+  LevelBackground: {fileID: 0}
+  secretPhrase: "YILDIZ"
+  completionInfo: "<b>YILDIZ</b> Y\u0131ld\u0131zlar kendi \u0131\u015f\u0131klar\u0131n\u0131 yayabilen s\u0131cak g\u00f6k cisimleridir. G\u00fcne\u015f de D\u00fcnya\u2019ya en yak\u0131n y\u0131ld\u0131zd\u0131r."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Y\u0131ld\u0131z nedir?"
+  questions:
+  - question: "G\u00f6kku\u015fa\u011f\u0131 renklerinin bir arada olu\u015fturdu\u011fu d\u00fczene hangi fizik terimi verilir?"
+    answer: "TAYF"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Birbirinden farkl\u0131 y\u00f6nlerde yay\u0131lan \u0131\u015f\u0131nlar aras\u0131ndaki a\u00e7\u0131kl\u0131\u011f\u0131 iletkiyle \u00f6l\u00e7ersek hangi b\u00fcy\u00fckl\u00fc\u011f\u00fc buluruz?"
+    answer: "A\u00c7I"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Kuzey \u00fcstte, do\u011fu sa\u011fda \u00e7izilmi\u015f bir haritada bat\u0131 hangi tarafta g\u00f6r\u00fcn\u00fcr?"
+    answer: "SOL"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Beyaz \u0131\u015f\u0131k prizmadan ge\u00e7ince olu\u015fan ku\u015fakta geleneksel olarak ka\u00e7 renk say\u0131l\u0131r?"
+    answer: "YED\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Radyo teleskobunun bir atarcadan ald\u0131\u011f\u0131, birka\u00e7 milisaniye s\u00fcrebilen tek bir sinyal par\u00e7as\u0131na ne denir?"
+    answer: "ATIM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Karanl\u0131\u011fa girince bebe\u011fi geni\u015fleyen duyu organ\u0131 hangisidir?"
+    answer: "G\u00d6Z"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - "E"
+  - "Y"
+  - "A"
+  - "T"
+  - "D"
+  - "F"
+  - "\u00c7"
+  - "I"
+  - "\u0130"
+  - "S"
+  - "G"
+  - "M"
+  - "L"
+  - "O"
+  - "\u00d6"
+  - "Z"
+  goldReward: 10
+#                      

@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Edebiyat_2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 14
+  LevelBackground: {fileID: 21300000, guid: 8128e63bde62e2448b00107baa225364, type: 3}
+  secretPhrase: DESTAN
+  completionInfo: "Destan, bir toplulu\u011Fun belle\u011Finde yer eden \xF6nemli
+    olaylar\u0131 ve kahramanl\u0131klar\u0131 anlatan uzun bir eserdir. S\xF6zl\xFC
+    gelenekte ku\u015Faktan ku\u015Fa\u011Fa aktar\u0131lan destanlarda ger\xE7ek
+    olaylarla ola\u011Fan\xFCst\xFC \xF6geler i\xE7 i\xE7e ge\xE7ebilir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: Destan Nedir?
+  questions:
+  - question: "Bir s\xF6zl\xFCkte ba\u015Fl\u0131k s\xF6zc\xFC\u011F\xFC ve a\xE7\u0131klamas\u0131ndan
+      olu\u015Fan birim."
+    answer: MADDE
+    secretRevealIndices: 02000000
+    keyboardPath: 0d0000000c00000008000000090000000a000000
+  - question: "Bir eserin ana noktalar\u0131n\u0131 k\u0131saca aktaran metin."
+    answer: "\xD6ZET"
+    secretRevealIndices: 02000000
+    keyboardPath: 0f0000000e0000000a0000000b000000
+  - question: "Ola\u011Fan\xFCst\xFC olay ve ki\u015Fileri konu alabilen geleneksel
+      anlat\u0131."
+    answer: MASAL
+    secretRevealIndices: 02000000
+    keyboardPath: 0600000005000000010000000000000004000000
+  - question: "Yaz\u0131l\u0131 bir eserin s\xF6zc\xFCklerden olu\u015Fan b\xFCt\xFCn\xFC."
+    answer: "MET\u0130N"
+    secretRevealIndices: 02000000
+    keyboardPath: 060000000a0000000b0000000700000003000000
+  - question: "Bir d\xFC\u015F\xFCnceyi a\xE7\u0131k\xE7a s\xF6ylemeden sezdirme."
+    answer: "\u0130MA"
+    secretRevealIndices: 02000000
+    keyboardPath: 070000000600000005000000
+  - question: "Bir anlat\u0131n\u0131n bitti\u011Fi k\u0131s\u0131m."
+    answer: SON
+    secretRevealIndices: 02000000
+    keyboardPath: 010000000200000003000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - A
+  - S
+  - O
+  - N
+  - L
+  - A
+  - M
+  - "\u0130"
+  - D
+  - D
+  - E
+  - T
+  - A
+  - M
+  - Z
+  - "\xD6"
+  goldReward: 10

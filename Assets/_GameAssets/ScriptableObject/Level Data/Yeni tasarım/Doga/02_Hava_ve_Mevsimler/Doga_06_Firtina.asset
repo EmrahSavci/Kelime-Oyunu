@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_06_Firtina
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  LevelBackground: {fileID: 0}
+  secretPhrase: FIRTINA
+  completionInfo: "<b>FIRTINA</b> F\u0131rt\u0131nalar g\xFC\xE7l\xFC r\xFCzg\xE2rlar\u0131n
+    e\u015Flik etti\u011Fi hava olaylar\u0131d\u0131r. Baz\u0131 f\u0131rt\u0131nalarda
+    \u015Fiddetli ya\u011F\u0131\u015F, \u015Fim\u015Fek ve g\xF6k g\xFCr\xFClt\xFCs\xFC
+    de g\xF6r\xFClebilir."
+  secretPhrasePicture: {fileID: 21300000, guid: a34834d45a6a78f44b89ce663f013e4b, type: 3}
+  littleDescription: "F\u0131rt\u0131na nedir?"
+  questions:
+  - question: "K\u0131\u015Fl\u0131k giysinin ipli\u011Fini olu\u015Fturan ince telcik."
+    answer: "L\u0130F"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Is\u0131nan havan\u0131n y\xFCkselip serin havan\u0131n al\xE7almas\u0131yla
+      olu\u015Fan hareket i\xE7in kullan\u0131lan \u201Chava ...\u0131\u201D ifadesindeki
+      eksik s\xF6zc\xFCk."
+    answer: AKIM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "K\u0131\u015F\u0131n bulutlardan buz kristalleri h\xE2linde d\xFC\u015Fen
+      ya\u011F\u0131\u015F."
+    answer: KAR
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Al\xE7ak, orta ve y\xFCksek bulutlar\u0131n bulundu\u011Fu atmosfer
+      seviyelerinden biri i\xE7in kullan\u0131labilen k\u0131sa s\xF6zc\xFCk."
+    answer: KAT
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir r\xFCzg\xE2r t\xFCnelinde havan\u0131n test nesnesinin iki yan\u0131ndan
+      ilerlemesini belirten s\xF6zc\xFCk."
+    answer: "AKI\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "R\xFCzg\xE2r oku kuzeyi g\xF6sterdi\u011Finde \xE7izimin ifade etti\u011Fi
+      pusula bilgisi."
+    answer: "Y\xD6N"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "D\xFCz bi\xE7imli y\xFCzeyi \xE7evresindeki al\xE7ak araziden daha
+      y\xFCksekte oldu\u011Fu i\xE7in r\xFCzg\xE2ra a\xE7\u0131k olabilen geni\u015F
+      yer \u015Fekli."
+    answer: PLATO
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - F
+  - "\u0130"
+  - L
+  - P
+  - M
+  - Y
+  - R
+  - A
+  - K
+  - I
+  - "\xD6"
+  - N
+  - T
+  - O
+  - "\u015E"
+  goldReward: 10

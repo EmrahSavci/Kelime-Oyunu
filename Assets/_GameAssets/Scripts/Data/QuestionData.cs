@@ -11,4 +11,7 @@ public class QuestionData
     
     [Header("Gizli cümlede açılacak indexler")]
     public int[] secretRevealIndices;
+
+    [Tooltip("Aynı harf birden fazla tuştaysa cevabın tuş sırası. Sol üst 0, soldan sağa ve yukarıdan aşağıya. Benzersiz harflerde boş bırakılabilir.")]
+    public int[] keyboardPath;
 }

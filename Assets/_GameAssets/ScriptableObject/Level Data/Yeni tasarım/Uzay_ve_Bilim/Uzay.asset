@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f414e8d850c27f44b9a5e729ef79f883, type: 3}
+  m_Name: Uzay
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
+  datas:
+  - {fileID: 11400000, guid: f25ab8ad42bacb54a882d7ab644d0bc6, type: 2}
+  - {fileID: 11400000, guid: 1b85592ce856303429b56aadff7ab583, type: 2}
+  - {fileID: 11400000, guid: 29a0b54a014934243b1140471e0d7b94, type: 2}
+  - {fileID: 11400000, guid: 30f18a5eae4121f40bac4c723b9a8fd3, type: 2}
+  - {fileID: 11400000, guid: 2bf7a59749566f041a20820dfd5cb68e, type: 2}
+  - {fileID: 11400000, guid: eaa9697ee6061374c9d089e037719442, type: 2}
+  - {fileID: 11400000, guid: 48972d65ea472054ea0645bd5dc49d87, type: 2}
+  - {fileID: 11400000, guid: 363ba0d463d1ce44c8d5f9ec533db094, type: 2}
+  - {fileID: 11400000, guid: 164e233931ad73949b6bf6a110a38558, type: 2}
+  - {fileID: 11400000, guid: 25d1042594d215c46acab5c4c66bc0e0, type: 2}
+  - {fileID: 11400000, guid: d8987bcb21844bd45a6426f0009809bf, type: 2}
+  - {fileID: 11400000, guid: 5676984a573a3f64296846281c902a0e, type: 2}
+  - {fileID: 11400000, guid: 450b3e8872f40b54c85bc8091d8cc513, type: 2}
+  - {fileID: 11400000, guid: 95b683ce11c852146ac7771e1af55450, type: 2}
+  - {fileID: 11400000, guid: 23bd5ff4bdf395647971e5813deda4bb, type: 2}
+  CivilizationName: Uzay ve Bilim
+  civilization: 0
+  backgroundSprite: {fileID: 0}
+  TreasureDiscoveryPicture: {fileID: 0}
+  treasureDiscoveryText: 
+  ambienceSound: {fileID: 0}

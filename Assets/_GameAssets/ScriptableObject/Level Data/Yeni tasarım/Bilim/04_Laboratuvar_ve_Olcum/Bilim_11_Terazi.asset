@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Bilim_11_Terazi
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 11
+  LevelBackground: {fileID: 0}
+  secretPhrase: "TERAZ\u0130"
+  completionInfo: "<b>TERAZ\u0130</b> Laboratuvar terazisi bir numunenin k\u00fctlesini belirlemek i\u00e7in kullan\u0131l\u0131r. Bo\u015f kab\u0131n k\u00fctlesi dara al\u0131narak \u00f6l\u00e7\u00fcmden \u00e7\u0131kar\u0131labilir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Terazi neyi \u00f6l\u00e7er?"
+  questions:
+  - question: "Bir numuneyi y\u00fcksek s\u0131cakl\u0131kta \u0131s\u0131tmak i\u00e7in kullan\u0131lan k\u00fc\u00e7\u00fck ve \u0131s\u0131ya dayan\u0131kl\u0131 laboratuvar kab\u0131n\u0131n ad\u0131 nedir?"
+    answer: "POTA"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "CO(NH\u2082)\u2082 form\u00fcl\u00fcyle g\u00f6sterilen azotlu bile\u015fi\u011fin ad\u0131 nedir?"
+    answer: "\u00dcRE"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bilye bi\u00e7imli bir numune hangi \u00fc\u00e7 boyutlu geometrik cisme \u00f6rnektir?"
+    answer: "K\u00dcRE"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "\u0130ki karbon ve alt\u0131 hidrojen atomundan olu\u015fan C\u2082H\u2086 gaz\u0131n\u0131n ad\u0131 nedir?"
+    answer: "ETAN"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Suyun erime deneyinden \u00f6nceki kat\u0131 bi\u00e7imine ne denir?"
+    answer: "BUZ"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir grafi\u011fin iki noktas\u0131 aras\u0131nda d\u00fc\u015fey de\u011fi\u015fimin yatay de\u011fi\u015fime oran\u0131 nedir?"
+    answer: "E\u011e\u0130M"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - "\u011e"
+  - "E"
+  - "T"
+  - "A"
+  - "N"
+  - "\u0130"
+  - "R"
+  - "O"
+  - "P"
+  - "B"
+  - "M"
+  - "\u00dc"
+  - "K"
+  - "Z"
+  - "U"
+  goldReward: 10
+#                       .

@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_12_Element
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  LevelBackground: {fileID: 0}
+  secretPhrase: "ELEMENT"
+  completionInfo: "<b>ELEMENT</b> Bir elementteki atomlar\u0131n proton say\u0131s\u0131 ayn\u0131d\u0131r. Periyodik tablo elementleri bu say\u0131ya g\u00f6re s\u0131ralar."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Element nedir?"
+  questions:
+  - question: "Suya maruz kalan bir mekanizmay\u0131 ya\u011flamak i\u00e7in kullan\u0131lan, s\u0131v\u0131 makine ya\u011f\u0131ndan daha koyu k\u0131vaml\u0131 malzeme."
+    answer: "GRES"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir kimya kitab\u0131 Avogadro say\u0131s\u0131 kadar par\u00e7ac\u0131k i\u00e7eren madde miktar\u0131n\u0131 hangi SI birimiyle ifade eder?"
+    answer: "MOL"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "CO(NH\u2082)\u2082 form\u00fcll\u00fc azotlu g\u00fcbre bile\u015fi\u011fi hangisidir?"
+    answer: "\u00dcRE"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir kamp ate\u015finden y\u00fckselen, hava i\u00e7inde as\u0131l\u0131 ince par\u00e7ac\u0131k ve gazlar\u0131n g\u00f6r\u00fcnen kar\u0131\u015f\u0131m\u0131."
+    answer: "DUMAN"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "\u201cMor\u00f6tesi\u201d s\u00f6zc\u00fc\u011f\u00fcnde, g\u00f6r\u00fclen en k\u0131sa dalga boylu rengin daha ilerisini anlatan \u00fc\u00e7 harfli k\u00f6k."
+    answer: "\u00d6TE"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir fabrikada ya\u011f gibi ak\u0131\u015fkanlar\u0131n \u00e7ok miktarda sakland\u0131\u011f\u0131 b\u00fcy\u00fck kapal\u0131 hazne."
+    answer: "TANK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "\u00dc\u00e7 karbonlu propandan bir karbon atomu fazla i\u00e7eren C\u2084H\u2081\u2080 form\u00fcll\u00fc alkan."
+    answer: "B\u00dcTAN"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - "S"
+  - "E"
+  - "R"
+  - "G"
+  - "\u00d6"
+  - "T"
+  - "\u00dc"
+  - "B"
+  - "N"
+  - "A"
+  - "M"
+  - "O"
+  - "K"
+  - "D"
+  - "U"
+  - "L"
+  goldReward: 10
+#                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          .

@@ -13,8 +13,19 @@ public class WordSwipeKeyboard : MonoBehaviour
     [Header("Grid")]
     [SerializeField] private RectTransform keyRoot;
     [SerializeField] private GridLayoutGroup grid;
-    private const int rows = 3;
-    private const int KeyCount = 9;
+    [SerializeField] private RectTransform keyboardBackground;
+    [SerializeField] private KeyboardKey keyPrefab;
+    [Tooltip("Dilimli arka planın her kenarındaki şeffaf alan ve çerçeve payı (X, Y).")]
+    [SerializeField] private Vector2 framePadding = new Vector2(86f, 101f);
+    [SerializeField] private RectTransform questionPanel;
+
+    private Vector2 designPanelSize;
+    private Vector2 designKeyboardPosition;
+    private float questionLift;
+    private float cellScale = 1f;
+    private int rows = 3, columns = 3;
+    public int Rows => rows;
+    public int Columns => columns;
     [Header("Selected word")]
     [SerializeField] private RectTransform wordBackground;
     [SerializeField] private TMP_Text wordText;
@@ -61,15 +72,15 @@ public class WordSwipeKeyboard : MonoBehaviour
         if (!normalWordSprite && wordBackgroundImage) normalWordSprite = wordBackgroundImage.sprite;
         var bg = wordBackground.GetComponent<Graphic>();
         if (bg) bg.raycastTarget = false;
-        if (!grid) grid = keyRoot.GetComponent<GridLayoutGroup>();
-        if (lineLayer.parent == keyRoot)
+        if (!grid && keyRoot) grid = keyRoot.GetComponent<GridLayoutGroup>();
+        if (lineLayer && lineLayer.parent == keyRoot)
         {
             var layout = lineLayer.GetComponent<LayoutElement>();
             if (!layout) layout = lineLayer.gameObject.AddComponent<LayoutElement>();
             layout.ignoreLayout = true;
             lineLayer.SetAsFirstSibling();
         }
-        if (lineLayer.parent == keyRoot.parent)
+        if (lineLayer && keyRoot && lineLayer.parent == keyRoot.parent)
             lineLayer.SetAsFirstSibling();
         MakeNonBlocking(lineLayer);
         MakeNonBlocking(flightLayer);
@@ -78,63 +89,182 @@ public class WordSwipeKeyboard : MonoBehaviour
 
     private static void MakeNonBlocking(RectTransform layer)
     {
+        if (!layer) return;
         var group = layer.GetComponent<CanvasGroup>();
         if (!group) group = layer.gameObject.AddComponent<CanvasGroup>();
         group.blocksRaycasts = false;
         group.interactable = false;
     }
 
-    // Bir level boyunca ayni dokuz kutu. Sadece level basinda dizilim ve sayaclar yenilenir.
+    // Her level kendi satir/sutun sayisini kullanir. Mevcut kutular havuz olarak
+    // korunur. Grid runtime'da sadece tasarim ayarlarini saglar; pozisyonlar sabittir.
     public bool PrepareLevel(LevelData level)
     {
         EnsureInitialized();
         CancelSelection();
         IsReady = false;
         keys.Clear();
-        if (!keyRoot || !grid || !level)
-        { Debug.LogError("WordSwipeKeyboard: Level, Key Root ve Grid atanmali.", this); return false; }
+        if (!keyboardBackground && keyRoot)
+            keyboardBackground = keyRoot.parent as RectTransform;
+        if (!keyRoot || !grid || !level || !keyboardBackground ||
+            keyRoot.parent != keyboardBackground || grid.transform != keyRoot)
+        { Debug.LogError("WordSwipeKeyboard: LetterBoxes (Grid) dogrudan KeyboardBackground altinda olmali.", this); return false; }
         if (!level.TryGetKeyboardCounts(out int[] counts, out string error))
         { Debug.LogError($"{level.name}: {error}", level); return false; }
 
-        // Onceden tukenen INAKTIF kutular da toplanir; indisler degismez.
+        int nextRows = level.keyboardRows, nextColumns = level.keyboardColumns;
+        int keyCount = counts.Length;
+        RectOffset padding = grid.padding;
+        // Grid cellSize ve spacing degistirilmez: buyuk levelden sonra 3x3'e
+        // donuldugunde orijinal boyutlar tekrar kullanilir.
+        Vector2 baseCell = grid.cellSize;
+        Vector2 baseSpacing = grid.spacing;
+        float contentWidth = nextColumns * baseCell.x + (nextColumns - 1) * baseSpacing.x;
+        float contentHeight = nextRows * baseCell.y + (nextRows - 1) * baseSpacing.y;
+        if (baseCell.x <= 0f || baseCell.y <= 0f || baseSpacing.x < 0f || baseSpacing.y < 0f ||
+            padding.left < 0 || padding.right < 0 || padding.top < 0 || padding.bottom < 0)
+        { Debug.LogError("Grid: Cell Size pozitif, Spacing ve Padding negatif olmamali.", this); return false; }
+        var pool = new List<KeyboardKey>();
+        // Inaktif/tukenmis kutular da dahil. Sibling sirasi sabit tutulur.
         foreach (Transform child in keyRoot)
-            if (child.TryGetComponent<KeyboardKey>(out var key)) keys.Add(key);
-        if (keys.Count != KeyCount)
-        { Debug.LogError($"LetterBoxes altinda tam 9 KeyboardKey gerekli: {keys.Count}", this); keys.Clear(); return false; }
+            if (child.TryGetComponent<KeyboardKey>(out var key)) pool.Add(key);
+        if (pool.Count < keyCount && !keyPrefab)
+        { Debug.LogError($"{keyCount} kutu gerekli, sahnede {pool.Count} var. Key Prefab atanmali.", this); return false; }
 
-        grid.enabled = true;
+        // Once layout'u kapat. Kutu kapaninca veya acilinca reflow olmasin.
+        grid.enabled = false;
+        while (pool.Count < keyCount)
+        {
+            KeyboardKey key = Instantiate(keyPrefab, keyRoot, false);
+            key.name = $"Letter ({pool.Count})";
+            pool.Add(key);
+        }
+        rows = nextRows;
+        columns = nextColumns;
         grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
-        grid.constraintCount = 3;
+        grid.constraintCount = columns;
         grid.startAxis = GridLayoutGroup.Axis.Horizontal;
         grid.startCorner = GridLayoutGroup.Corner.UpperLeft;
-        for (int i = 0; i < KeyCount; i++)
+        grid.childAlignment = TextAnchor.MiddleCenter;
+
+        // İlk ölçü sahnedeki üst sınırdır. Önceki bölümün daralmış panelini kullanma.
+        if (designPanelSize == Vector2.zero)
         {
-            keys[i].gameObject.SetActive(true);
-            keys[i].Initialize(this, LevelData.NormalizeKeyboardText(level.keyboardLetters[i]), counts[i]);
+            designPanelSize = keyboardBackground.rect.size;
+            designKeyboardPosition = keyboardBackground.anchoredPosition;
+            if (!questionPanel && keyboardBackground.parent && keyboardBackground.parent.parent)
+                questionPanel = keyboardBackground.parent.parent.Find("Question_Panel") as RectTransform;
+        }
+
+        // Sliced görselin şeffaf kenarları, tuşlarla birlikte küçülmez.
+        Vector2 frame = Vector2.Max(framePadding, Vector2.zero);
+        Vector2 insets = frame * 2f + new Vector2(padding.horizontal, padding.vertical);
+        Vector2 available = designPanelSize - insets;
+        if (keyboardBackground.parent is RectTransform area && area.rect.width > 0 && area.rect.height > 0)
+            available = Vector2.Min(available, area.rect.size);
+
+        bool fullSize = (rows == 2 && columns == 5) || (rows == 5 && columns == 2);
+        cellScale = fullSize ? 1f : Mathf.Min(1f, available.x / contentWidth, available.y / contentHeight);
+        if (cellScale <= 0f)
+        {
+            Debug.LogError("KeyboardBackground boyutu çerçeve ve Grid boşluklarından büyük olmalı.", this);
+            return false;
+        }
+        Vector2 cell = baseCell * cellScale;
+        Vector2 spacing = baseSpacing * cellScale;
+        Vector2 panelSize = new Vector2(contentWidth, contentHeight) * cellScale + insets;
+        keyboardBackground.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, panelSize.x);
+        keyboardBackground.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, panelSize.y);
+        PositionKeyboard(fullSize, panelSize, frame.y + padding.bottom);
+        StretchToParent(keyRoot);
+        if (lineLayer && (lineLayer.parent == keyboardBackground || lineLayer.parent == keyRoot))
+        {
+            StretchToParent(lineLayer);
+            lineLayer.SetAsFirstSibling();
+        }
+
+        for (int i = 0; i < pool.Count; i++)
+        {
+            KeyboardKey key = pool[i];
+            if (i >= keyCount)
+            {
+                key.gameObject.SetActive(false);
+                continue;
+            }
+            // GridLayoutGroup ile ayni satir-oncelikli koordinatlar. Pivot farkli
+            // olsa bile kutu sol ust konumu degismez. Driven layout gerekmez.
+            RectTransform rect = key.Rect;
+            rect.anchorMin = rect.anchorMax = new Vector2(0f, 1f);
+            // Harf ve sayacı kutuyla aynı oranda ölçekle, prefab ölçülerini koru.
+            rect.localScale = Vector3.one * cellScale;
+            rect.sizeDelta = baseCell;
+            int row = i / columns, column = i % columns;
+            rect.anchoredPosition = new Vector2(
+                frame.x + padding.left + column * (cell.x + spacing.x) + cell.x * rect.pivot.x,
+                -frame.y - padding.top - row * (cell.y + spacing.y) - cell.y * (1f - rect.pivot.y));
+            keys.Add(key);
+            key.gameObject.SetActive(true);
+            key.Initialize(this, LevelData.NormalizeKeyboardText(level.keyboardLetters[i]), counts[i]);
         }
         Canvas.ForceUpdateCanvases();
-        LayoutRebuilder.ForceRebuildLayoutImmediate(keyRoot);
-        // Grid kapaninca kutularin yerleri sabit kalir. Silinen kutu bosluk birakir.
-        var positions = new Vector2[KeyCount];
-        var sizes = new Vector2[KeyCount];
-        for (int i = 0; i < KeyCount; i++)
-        { positions[i] = keys[i].Rect.anchoredPosition; sizes[i] = keys[i].Rect.sizeDelta; }
-        grid.enabled = false;
-        for (int i = 0; i < KeyCount; i++)
-        { keys[i].Rect.anchoredPosition = positions[i]; keys[i].Rect.sizeDelta = sizes[i]; }
         IsReady = true;
         return true;
     }
 
+    private void PositionKeyboard(bool fullSize, Vector2 panelSize, float bottomInset)
+    {
+        Vector2 position = designKeyboardPosition;
+        if (fullSize && keyboardBackground.parent is RectTransform area)
+        {
+            // LetterBoxArea merkezden kayık olsa da geniş klavyeyi soruyla ortala.
+            if (questionPanel)
+            {
+                Vector3 center = area.InverseTransformPoint(questionPanel.TransformPoint(questionPanel.rect.center));
+                position.x = center.x - area.rect.xMin - area.rect.width * keyboardBackground.anchorMin.x;
+            }
+            // Alt sırayı LetterBoxArea'nın alt kenarına hizala.
+            position.y = panelSize.y * keyboardBackground.pivot.y - bottomInset
+                         - area.rect.height * keyboardBackground.anchorMin.y;
+        }
+        keyboardBackground.anchoredPosition = position;
+
+        // Uzun klavyeye yer açarken kaydırma alanının üst kenarını sabit tut.
+        float lift = fullSize ? Mathf.Max(0f, position.y - designKeyboardPosition.y
+            + (panelSize.y - designPanelSize.y) * (1f - keyboardBackground.pivot.y)) : 0f;
+        if (Mathf.Approximately(lift, questionLift)) return;
+        Vector2 change = Vector2.up * (lift - questionLift);
+        if (questionPanel) questionPanel.offsetMin += change;
+        if (wordBackground) wordBackground.anchoredPosition += change;
+        questionLift = lift;
+    }
+
+    private static void StretchToParent(RectTransform rect)
+    {
+        rect.anchorMin = Vector2.zero;
+        rect.anchorMax = Vector2.one;
+        rect.offsetMin = Vector2.zero;
+        rect.offsetMax = Vector2.zero;
+        rect.localScale = Vector3.one;
+    }
+
     // Tekil klavye harfleri sayesinde cevap->kutu eslemesi kesin.
     // Swipe, tum cevabi goster ve son harf ipucu ayni metodu kullanir.
-    public bool ConsumeAnswer(string answer)
+    public bool ConsumeAnswer(string answer) => ConsumeAnswer(answer, null);
+
+    public bool ConsumeAnswer(string answer, int[] keyboardPath)
     {
         if (!IsReady) return false;
         var used = new List<KeyboardKey>();
-        foreach (char c in LevelData.NormalizeKeyboardText(answer))
+        string word = LevelData.NormalizeKeyboardText(answer);
+        bool usePath = keyboardPath != null && keyboardPath.Length > 0;
+        if (usePath && keyboardPath.Length != word.Length) return false;
+        for (int i = 0; i < word.Length; i++)
         {
-            var key = keys.Find(k => k.Letter == c.ToString());
+            // Charge the authored route even when a hint or another valid swipe spelled the word.
+            string letter = word[i].ToString();
+            if (usePath && (keyboardPath[i] < 0 || keyboardPath[i] >= keys.Count)) return false;
+            var key = usePath ? keys[keyboardPath[i]] : keys.Find(k => k.Letter == letter);
+            if (usePath && (!key || key.Letter != letter)) return false;
             if (!key || !key.IsAvailable || used.Contains(key)) return false;
             if (used.Count > 0 && !AreAdjacent(used[used.Count - 1], key)) return false;
             used.Add(key);
@@ -208,8 +338,9 @@ public class WordSwipeKeyboard : MonoBehaviour
     private bool AreAdjacent(KeyboardKey a, KeyboardKey b)
     {
         int i = keys.IndexOf(a), j = keys.IndexOf(b);
-        int dx = Mathf.Abs(i / rows - j / rows);
-        int dy = Mathf.Abs(i % rows - j % rows);
+        if (i < 0 || j < 0) return false;
+        int dx = Mathf.Abs(i / columns - j / columns);
+        int dy = Mathf.Abs(i % columns - j % columns);
         return dx + dy == 1; // Belgedeki yatay/dikey yol kurali.
     }
 
@@ -346,7 +477,7 @@ public class WordSwipeKeyboard : MonoBehaviour
         rect.pivot = new Vector2(.5f, .5f);
         rect.anchoredPosition = (a + b) * .5f;
         Vector2 delta = b - a;
-        rect.sizeDelta = new Vector2(delta.magnitude, lineWidth);
+        rect.sizeDelta = new Vector2(delta.magnitude, lineWidth * cellScale);
         rect.localRotation = Quaternion.Euler(0, 0, Mathf.Atan2(delta.y, delta.x) * Mathf.Rad2Deg);
     }
 

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: RomaAndYunan_2
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 14
-  LevelBackground: {fileID: 21300000, guid: d738c595f90c47b4e91979eee58cbd7c, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 63656e3acc554a641a7cc2bc539ba9b1, type: 3}
   secretPhrase: SENATO
   completionInfo: "<b>SENATO</b>, Antik Roma\u2019n\u0131n y\xF6netiminde etkili
     bir meclisti. Cumhuriyet d\xF6neminde devlet g\xF6revlilerine dan\u0131\u015Fmanl\u0131k
@@ -21,25 +21,44 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: fcc1ae42b80fea940af901cbc3c4978e, type: 3}
   littleDescription: Senato Nedir?
   questions:
-  - question: "Antik evlerde su ta\u015F\u0131maya yarayan dar boyunlu toprak kap."
-    answer: "TEST\u0130"
+  - question: "Bir kayb\u0131n ard\u0131ndan tutulan matem."
+    answer: YAS
     secretRevealIndices: 02000000
-  - question: "Kolezyum\u2019da gladyat\xF6rlerin d\xF6v\xFC\u015Ft\xFC\u011F\xFC
-      kum kapl\u0131 alan."
-    answer: ARENA
+    keyboardPath: 
+  - question: "Roma\u2019dan ba\u015Fka bir kente raylar \xFCzerinde giden ta\u015F\u0131t."
+    answer: TREN
     secretRevealIndices: 02000000
-  - question: "Roma Cumhuriyeti\u2019nde bir y\u0131ll\u0131\u011F\u0131na se\xE7ilen
-      iki y\xF6neticiden her biri."
-    answer: "KONS\xDCL"
+    keyboardPath: 
+  - question: "Bir gezegene de ad\u0131n\u0131 veren Roma a\u015Fk tanr\u0131\xE7as\u0131."
+    answer: "VEN\xDCS"
     secretRevealIndices: 02000000
-  - question: "Atina\u2019da Akademia\u2019y\u0131 kuran, Aristoteles\u2019in hocas\u0131."
-    answer: PLATON
+    keyboardPath: 
+  - question: "Yemeni kenar\u0131na i\u011Fneyle yap\u0131lan ince s\xFCs."
+    answer: OYA
     secretRevealIndices: 02000000
-  - question: "Roma Forumu\u2019nda toplulu\u011Fa seslenen usta konu\u015Fmac\u0131."
-    answer: "HAT\u0130P"
+    keyboardPath: 
+  - question: "S\xFCt ve zeytinya\u011F\u0131 gibi s\u0131v\u0131lar\u0131 \xF6l\xE7mekte
+      kullan\u0131lan birim."
+    answer: "L\u0130TRE"
     secretRevealIndices: 02000000
-  - question: "Antik Yunan meydan\u0131n\u0131n kenar\u0131ndaki \xFCst\xFC \xF6rt\xFCl\xFC,
-      s\xFCtunlu ge\xE7it."
-    answer: STOA
+    keyboardPath: 
+  - question: "Tahta at\u0131yla \xFCnl\xFC, \xC7anakkale\u2019deki antik kent."
+    answer: TROYA
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 3
+  keyboardLetters:
+  - T
+  - "\u0130"
+  - L
+  - R
+  - E
+  - N
+  - O
+  - V
+  - "\xDC"
+  - Y
+  - A
+  - S
   goldReward: 10

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_01_Irmak
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  LevelBackground: {fileID: 0}
+  secretPhrase: IRMAK
+  completionInfo: "<b>IRMAK</b> Irmak, yata\u011F\u0131 boyunca akan b\xFCy\xFCk
+    bir akarsudur. Akarsular ta\u015F\u0131d\u0131klar\u0131 kum ve di\u011Fer par\xE7alarla
+    \xE7evrelerindeki yery\xFCz\xFC \u015Fekillerini de\u011Fi\u015Ftirir."
+  secretPhrasePicture: {fileID: 21300000, guid: 48a2e58c039343346afc621dea1a8bca, type: 3}
+  littleDescription: Irmak nedir?
+  questions:
+  - question: "Bir akarsuyun yata\u011F\u0131nda ilerleyen suyun hareketine ne ad
+      verilir?"
+    answer: "AKI\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "S\u0131\u011F bir g\xF6le g\xF6re taban\u0131 y\xFCzeyden daha uzakta
+      olan g\xF6l\xFC nas\u0131l niteleriz?"
+    answer: "DER\u0130N"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "\u0130nce tanecikleriyle ayak izlerinin belirginle\u015Febildi\u011Fi
+      sahil malzemesi."
+    answer: KUM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir akarsuyun derin vadiler a\xE7abildi\u011Fi, \xE7evresinden y\xFCksek
+      ve geni\u015F d\xFCzl\xFCk."
+    answer: PLATO
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Akarsu yata\u011F\u0131nda yuvarlanarak kenarlar\u0131 a\u015F\u0131nabilen
+      k\xFC\xE7\xFCk ta\u015F par\xE7as\u0131."
+    answer: "\xC7AKIL"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - P
+  - L
+  - I
+  - "\u015E"
+  - "\xC7"
+  - A
+  - K
+  - U
+  - D
+  - T
+  - O
+  - M
+  - E
+  - R
+  - "\u0130"
+  - N
+  goldReward: 10

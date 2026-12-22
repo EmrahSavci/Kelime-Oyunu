@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MogolAndTurk_2
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 11
-  LevelBackground: {fileID: 21300000, guid: f683c2e1d1d17eb4e904dcb942635d0c, type: 3}
+  LevelBackground: {fileID: 21300000, guid: e51405a2f13427f4da0f94d7a8893b69, type: 3}
   secretPhrase: KERVAN
   completionInfo: "<b>KERVAN</b>, uzun mesafeleri birlikte kat eden yolcu veya t\xFCccar
     toplulu\u011Fudur. \u0130pek Yolu\u2019nda kervanlar, mallar\u0131n\u0131 deve
@@ -21,27 +21,47 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: 1d1aed636cc3b06418592b90512e6d1a, type: 3}
   littleDescription: Kervan Nedir?
   questions:
-  - question: "Ate\u015F yakmak i\xE7in \xE7eli\u011Fe vurulan ta\u015F, \u2026...
-      ta\u015F\u0131."
-    answer: "\xC7AKMAK"
+  - question: "\u201C___ uzak\u201D s\xF6z\xFCnde \u201C\xE7ok\u201D anlam\u0131na
+      gelen kelime."
+    answer: PEK
     secretRevealIndices: 02000000
-  - question: "At \xFCst\xFCndeyken binicinin aya\u011F\u0131n\u0131 dayad\u0131\u011F\u0131
-      halka."
-    answer: "\xDCZENG\u0130"
+    keyboardPath: 
+  - question: "\xC7in\u2019den bat\u0131ya uzanan ticaret yoluna ad\u0131n\u0131
+      veren kuma\u015F."
+    answer: "\u0130PEK"
     secretRevealIndices: 02000000
-  - question: "Mo\u011Follar\u0131n \u201Cger\u201D dedi\u011Fi yuvarlak ke\xE7e
-      \xE7ad\u0131r\u0131n T\xFCrk\xE7e ad\u0131."
-    answer: YURT
+    keyboardPath: 
+  - question: "O\u011Fuzlar\u0131n ve Uygurlar\u0131n mensup oldu\u011Fu millet."
+    answer: "T\xDCRK"
     secretRevealIndices: 02000000
-  - question: "Bozk\u0131r ordusunda at \xFCzerinde sava\u015Fan asker."
-    answer: "S\xDCVAR\u0130"
+    keyboardPath: 
+  - question: "Ar\u0131lar\u0131n bal yapt\u0131\u011F\u0131 yuva."
+    answer: KOVAN
     secretRevealIndices: 02000000
-  - question: "Han\u0131n haberini at s\u0131rt\u0131nda bir sonraki dura\u011Fa
-      g\xF6t\xFCren g\xF6revli."
-    answer: ULAK
+    keyboardPath: 
+  - question: "Da\u011Flar\u0131 a\u015Fan t\xFCccarlar\u0131n ula\u015Ft\u0131\u011F\u0131
+      geni\u015F, d\xFCz arazi."
+    answer: OVA
     secretRevealIndices: 02000000
-  - question: "Bozk\u0131r sava\u015F\xE7\u0131s\u0131n\u0131n k\u0131l\u0131c\u0131n\u0131
-      belinde ta\u015F\u0131rken i\xE7ine soktu\u011Fu koruyucu k\u0131l\u0131f."
-    answer: KIN
+    keyboardPath: 
+  - question: "Yolcular\u0131n ve hayvanlar\u0131n\u0131n konaklad\u0131\u011F\u0131
+      yol \xFCst\xFC yap\u0131s\u0131."
+    answer: HAN
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "\u0130"
+  - "\xDC"
+  - T
+  - H
+  - P
+  - R
+  - V
+  - A
+  - E
+  - K
+  - O
+  - N
   goldReward: 10

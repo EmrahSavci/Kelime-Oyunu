@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_15_Erozyon
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 15
+  LevelBackground: {fileID: 0}
+  secretPhrase: EROZYON
+  completionInfo: "<b>EROZYON</b> Erozyon, su veya r\xFCzg\xE2r gibi etkenlerin toprak
+    ve kaya par\xE7alar\u0131n\u0131 bulundu\u011Fu yerden ta\u015F\u0131mas\u0131d\u0131r.
+    Bitkilerin k\xF6kleri topra\u011F\u0131 tutarak bu ta\u015F\u0131nmay\u0131 azaltabilir."
+  secretPhrasePicture: {fileID: 21300000, guid: 9b0dafb2591110244bb9a7275b81cf6b, type: 3}
+  littleDescription: Erozyon nedir?
+  questions:
+  - question: "Bir kaya \xF6rne\u011Finin \xE7evresindeki tabakalar bozulmadan al\u0131n\u0131rken
+      g\xF6sterilen dikkat."
+    answer: "\xD6ZEN"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir ma\u011Faran\u0131n giri\u015Ften olduk\xE7a a\u015Fa\u011F\u0131da
+      bulunan b\xF6l\xFCm\xFCn\xFCn niteli\u011Fi."
+    answer: "DER\u0130N"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Floritle ad benzerli\u011Fi bulunan ve periyodik tabloda F simgesiyle
+      g\xF6sterilen element."
+    answer: FLOR
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "E\u011Frisi ya da \xE7\u0131k\u0131nt\u0131s\u0131 olmayan bir y\xFCzeyi
+      niteleyen s\xF6zc\xFCk."
+    answer: "D\xDCZ"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir vadinin taban\u0131nda akabilen, dereden b\xFCy\xFCk ve \u0131rmaktan
+      k\xFC\xE7\xFCk akarsu."
+    answer: "\xC7AY"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Simgesi Cr olan ve kromit adl\u0131 mineralden elde edilebilen metal."
+    answer: KROM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Kuzey oku \xE7izilmi\u015F bir jeoloji haritas\u0131nda okun bildirdi\u011Fi
+      pusula bilgisi."
+    answer: "Y\xD6N"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - "\xDC"
+  - D
+  - K
+  - M
+  - Z
+  - E
+  - R
+  - O
+  - "\xD6"
+  - N
+  - "\u0130"
+  - L
+  - Y
+  - A
+  - "\xC7"
+  - F
+  goldReward: 10

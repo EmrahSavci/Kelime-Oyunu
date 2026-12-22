@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_04_Roket
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 4
+  LevelBackground: {fileID: 0}
+  secretPhrase: ROKET
+  completionInfo: "<b>ROKET</b> Bir roket, arkas\u0131ndan y\xFCksek h\u0131zla gaz
+    p\xFCsk\xFCrterek ileri y\xF6nl\xFC itki kazan\u0131r. Roketler uzay ara\xE7lar\u0131n\u0131
+    f\u0131rlatmak i\xE7in kullan\u0131labilir."
+  secretPhrasePicture: {fileID: 21300000, guid: 5510735dd0439674682c8b4f8f1963d2, type: 3}
+  littleDescription: "Roket nas\u0131l hareket eder?"
+  questions:
+  - question: "Bir Ay gezgini karanl\u0131kta ilerlerken zemini \xF6n taraf\u0131ndan
+      ayd\u0131nlatmak i\xE7in hangi par\xE7ay\u0131 a\xE7abilir?"
+    answer: FAR
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Kalk\u0131\u015F alan\u0131n\u0131 tepeden g\xF6r\xFCnt\xFCleyen,
+      \xFCst\xFCnde pilot ta\u015F\u0131mayan k\xFC\xE7\xFCk hava arac\u0131."
+    answer: DRON
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "F\u0131rlatma arac\u0131n\u0131n teslim etmek \xFCzere ta\u015F\u0131d\u0131\u011F\u0131
+      uyduya, \u201Cta\u015F\u0131nan e\u015Fya\u201D anlam\u0131yla hangi ad verilir?"
+    answer: "Y\xDCK"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir sondan\u0131n hareketini anlatan \u201CMars\u2019\u0131n ...sine
+      ge\xE7ti\u201D ifadesinde eksik olan k\xF6k nedir?"
+    answer: "\xD6TE"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir devre kart\u0131n\u0131n \xFCst\xFCne yal\u0131t\u0131m uyguland\u0131\u011F\u0131nda
+      eklenen her ince tabakaya hangi k\u0131sa ad verilebilir?"
+    answer: KAT
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - D
+  - R
+  - O
+  - N
+  - F
+  - A
+  - K
+  - "\xDC"
+  - "\xD6"
+  - T
+  - E
+  - Y
+  goldReward: 10

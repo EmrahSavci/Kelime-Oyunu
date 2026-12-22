@@ -25,11 +25,25 @@ public class LevelCompletePanel : MonoBehaviour
     
     
 
-    private void Start()
+    internal SecretWordFlight PrepareSecretWord(string secretWord, TMP_Text[] sources)
     {
-        
+        foreach (Transform child in secretWordBoxParent)
+        {
+            child.gameObject.SetActive(false);
+            Destroy(child.gameObject);
+        }
+
+        var targets = new TextMeshProUGUI[secretWord.Length];
+        for (int i = 0; i < secretWord.Length; i++)
+        {
+            var box = Instantiate(secretWordBoxPrefab, secretWordBoxParent);
+            targets[i] = box.GetComponentInChildren<TextMeshProUGUI>(true);
+            targets[i].text = secretWord[i].ToString();
+        }
+        return new SecretWordFlight((RectTransform)transform, (RectTransform)secretWordBoxParent, sources, targets);
     }
-    public void Init(string title, int rewardCoin,string secretWord,string secretWordLittleDesc,string secretWordDesc,Sprite secretWordSprite)
+
+    public void Init(string title, int rewardCoin, string secretWordLittleDesc, string secretWordDesc, Sprite secretWordSprite)
     {
         gameObject.SetActive(true);
 
@@ -42,18 +56,7 @@ public class LevelCompletePanel : MonoBehaviour
        
         secretWordPicture.sprite = secretWordSprite;
 
-        //Secret Word Box Spawn
-        foreach (Transform child in secretWordBoxParent)
-        {
-            Destroy(child.gameObject);
-        }
-        for (int i = 0; i < secretWord.Length; i++)
-        {
-            GameObject box = Instantiate(secretWordBoxPrefab, secretWordBoxParent);
-            box.GetComponentInChildren<TextMeshProUGUI>().text = secretWord[i].ToString();
-        }
-
-            SoundManager.Instance.PlayLevelComplete();
+        SoundManager.Instance.PlayLevelComplete();
         CoinEarnAnimation.Instance.Play(
             rewardCoin,
             coinAnimationStartPos,

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_09_Dinamik
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 9
+  LevelBackground: {fileID: 0}
+  secretPhrase: "D\u0130NAM\u0130K"
+  completionInfo: "<b>D\u0130NAM\u0130K</b> Dinamik, kuvvetlerin hareketi nas\u0131l de\u011fi\u015ftirdi\u011fini inceler. Bir cisme etki eden bile\u015fke kuvvet, cismin ivmesini belirler."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "Dinamik neyi inceler?"
+  questions:
+  - question: "Deneyde ayn\u0131 g\u00f6r\u00fcn\u00fcme sahip \u00fc\u00e7 \u00f6rne\u011fi birbirinden ay\u0131rmak i\u00e7in kullan\u0131lan harf veya say\u0131 anahtar\u0131."
+    answer: "KOD"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir rampan\u0131n uzunlu\u011funu de\u011fi\u015ftirmeden bir ucunu daha yukar\u0131 kald\u0131r\u0131rsak hangi \u00f6zelli\u011fi artar?"
+    answer: "E\u011e\u0130M"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir top \u00f6nce do\u011fuya, sonra bat\u0131ya yuvarlan\u0131yor. H\u0131z b\u00fcy\u00fckl\u00fc\u011f\u00fc e\u015fitse hareketin hangi \u00f6zelli\u011fi de\u011fi\u015fmi\u015ftir?"
+    answer: "Y\u00d6N"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Elektronik terazinin birimi g ise \u00f6l\u00e7\u00fclen k\u00fctle hangi birimle okunur?"
+    answer: "GRAM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir b\u00fcy\u00fctecin saydam merce\u011finde kullan\u0131lan sert, erimi\u015f halde kal\u0131ba d\u00f6k\u00fclebilen geleneksel malzeme."
+    answer: "CAM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir su kayd\u0131ra\u011f\u0131n\u0131n ba\u015flang\u0131c\u0131 biti\u015finden y\u00fcksekteyse y\u00fczeyin yataya g\u00f6re konumu nas\u0131l nitelenir?"
+    answer: "E\u011e\u0130K"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Ayn\u0131 a\u00e7\u0131daki iki rampadan biri p\u00fcr\u00fczl\u00fc biri d\u00fczd\u00fcr. S\u00fcrt\u00fcnmeyi etkileyen y\u00fczey \u00f6zelli\u011fi i\u00e7in kullan\u0131lan s\u00f6zc\u00fck."
+    answer: "DOKU"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - "\u011e"
+  - "\u0130"
+  - "K"
+  - "O"
+  - "D"
+  - "E"
+  - "M"
+  - "U"
+  - "Y"
+  - "\u00d6"
+  - "C"
+  - "A"
+  - "R"
+  - "G"
+  - "N"
+  goldReward: 10
+#                                                                                             

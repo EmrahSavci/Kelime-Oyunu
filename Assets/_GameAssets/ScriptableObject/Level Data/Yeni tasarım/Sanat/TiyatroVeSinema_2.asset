@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: TiyatroVeSinema_2
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  LevelBackground: {fileID: 21300000, guid: 2c62e8ab83bdb154e81810a421675fa5, type: 3}
+  secretPhrase: OYUNCU
+  completionInfo: "Oyuncu, sahnede ya da kamera kar\u015F\u0131s\u0131nda bir karakteri
+    canland\u0131ran sanat\xE7\u0131d\u0131r. Bir bak\u0131\u015Fla veya y\xFCr\xFCy\xFC\u015F\xFCn\xFC
+    de\u011Fi\u015Ftirerek karakterin neler hissetti\u011Fini anlatabilir."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: Oyuncu Kimdir?
+  questions:
+  - question: "Dekor kurmak i\xE7in kullan\u0131lan iri, tek par\xE7a malzeme."
+    answer: BLOK
+    secretRevealIndices: 02000000
+    keyboardPath: 0e00000009000000080000000d000000
+  - question: "Bir patenci rol\xFCnde, buz \xFCzerinde ayaklar\u0131n\u0131 kesmeden
+      ilerlemek i\xE7in verilen komut."
+    answer: KAY
+    secretRevealIndices: 02000000
+    keyboardPath: 0d0000000c00000007000000
+  - question: "Sahnede canland\u0131r\u0131lmak i\xE7in yaz\u0131lan eser."
+    answer: OYUN
+    secretRevealIndices: 02000000
+    keyboardPath: 08000000070000000600000005000000
+  - question: "Oyuncular\u0131n arkas\u0131nda g\xF6r\xFClen zemin veya dekor."
+    answer: FON
+    secretRevealIndices: 02000000
+    keyboardPath: 020000000300000004000000
+  - question: "Bir d\xF6nem kost\xFCm\xFCnde kolyeye dizilebilen sedefli tanecik."
+    answer: "\u0130NC\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 00000000050000000a0000000b000000
+  - question: "Kameran\u0131n oda\u011F\u0131 d\u0131\u015F\u0131nda kald\u0131\u011F\u0131
+      i\xE7in net g\xF6r\xFCnmeyen g\xF6r\xFCnt\xFC."
+    answer: FLU
+    secretRevealIndices: 02000000
+    keyboardPath: 020000000100000006000000
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - "\u0130"
+  - L
+  - F
+  - O
+  - N
+  - N
+  - U
+  - Y
+  - O
+  - L
+  - C
+  - "\u0130"
+  - A
+  - K
+  - B
+  goldReward: 10

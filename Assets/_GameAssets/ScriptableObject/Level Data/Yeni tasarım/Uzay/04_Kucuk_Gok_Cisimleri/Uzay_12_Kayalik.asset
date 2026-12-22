@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Uzay_12_Kayalik
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 12
+  LevelBackground: {fileID: 0}
+  secretPhrase: KAYALIK
+  completionInfo: "<b>KAYALIK</b> Bir\xE7ok asteroit, kayal\u0131k malzemeden olu\u015Fan
+    ve G\xFCne\u015F\u2019in \xE7evresinde dolanan k\xFC\xE7\xFCk bir g\xF6k cismidir.
+    Bunlar\u0131n kopan par\xE7alar\u0131ndan baz\u0131lar\u0131 D\xFCnya\u2019n\u0131n
+    y\xFCzeyine kadar ula\u015Fabilir."
+  secretPhrasePicture: {fileID: 21300000, guid: 068817dfa83209946b35bef0adafa766, type: 3}
+  littleDescription: "Kayal\u0131k k\xFC\xE7\xFCk g\xF6k cisimleri nelerdir?"
+  questions:
+  - question: "Bir gecedeki g\xF6zlemde bir tane meteor g\xF6r\xFClm\xFC\u015Fse
+      say\u0131s\u0131 nas\u0131l nitelenir?"
+    answer: TEK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Meteoroitler, D\xFCnya atmosferine girmeden \xF6nce hangi ortamda
+      yol al\u0131r?"
+    answer: UZAY
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "G\xF6zlemlerde konumu bulunamaz h\xE2le gelen bir asteroit, durumunu
+      anlatan hangi s\xF6zc\xFCkle nitelenir?"
+    answer: KAYIP
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir asteroit g\xF6zlem alan\u0131na y\xFCzlerce milyon kilometre mesafedeyse,
+      konumu \u201Cyak\u0131n\u201D\u0131n kar\u015F\u0131t\u0131 olan hangi s\u0131fatla
+      belirtilir?"
+    answer: UZAK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Su dolmu\u015F b\xFCy\xFCk bir \xE7arpma kraterinin i\xE7inde olu\u015Fabilecek
+      durgun su k\xFCtlesi nedir?"
+    answer: "G\xD6L"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir meteoroidin y\xFCzeye g\xF6re hangi e\u011Fimle geldi\u011Fini
+      dereceyle ifade eden b\xFCy\xFCkl\xFCk nedir?"
+    answer: "A\xC7I"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "D\xFCnya\u2019ya yakla\u015Fan bir meteoroidin hareketini etkileyen,
+      k\xFCtlelerin birbirini \xE7ekmesini sa\u011Flayan kuvvetin k\u0131sa ad\u0131
+      nedir?"
+    answer: "\xC7EK\u0130M"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - T
+  - E
+  - "\xC7"
+  - I
+  - P
+  - "\u0130"
+  - K
+  - A
+  - Y
+  - G
+  - M
+  - U
+  - Z
+  - L
+  - "\xD6"
+  goldReward: 10

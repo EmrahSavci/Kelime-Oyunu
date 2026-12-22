@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_13_Delta
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 13
+  LevelBackground: {fileID: 0}
+  secretPhrase: DELTA
+  completionInfo: "<b>DELTA</b> Bir akarsu yava\u015Flad\u0131\u011F\u0131nda ta\u015F\u0131d\u0131\u011F\u0131
+    tortunun bir k\u0131sm\u0131n\u0131 b\u0131rak\u0131r. Akarsu a\u011Fz\u0131nda
+    biriken bu malzeme zamanla bir delta olu\u015Fturabilir."
+  secretPhrasePicture: {fileID: 21300000, guid: f075448e03ae5c24d8f57943a139f4e9, type: 3}
+  littleDescription: "Delta nas\u0131l olu\u015Fur?"
+  questions:
+  - question: "Bir kaya \xF6rne\u011Finin etiketinde hangi \xF6l\xE7\xFCm noktas\u0131ndan
+      geldi\u011Fini belirten i\u015Faretler dizisi."
+    answer: KOD
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "\u201CDa\u011F\u0131n ...si\u201D ifadesinde yolcudan daha ileride
+      kalan taraf\u0131 belirten k\xF6k."
+    answer: "\xD6TE"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ana nehre ba\u011Flan\u0131p ayr\u0131 bir vadiyi a\u015F\u0131nd\u0131ran
+      akarsuyun ana nehre g\xF6re ad\u0131."
+    answer: KOL
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir kaya duvar\u0131nda \xFCst \xFCste g\xF6r\xFClen do\u011Fal tabakalardan
+      birine verilen k\u0131sa ad."
+    answer: KAT
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Laboratuvarda incelenen bir numunenin k\xFC\xE7\xFCk, yuvarla\u011Fa
+      yak\u0131n kat\u0131 taneci\u011Fi i\xE7in kullan\u0131lan terim."
+    answer: "GRAN\xDCL"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "\xD6"
+  - T
+  - E
+  - D
+  - R
+  - A
+  - K
+  - O
+  - G
+  - N
+  - "\xDC"
+  - L
+  goldReward: 10

@@ -10,6 +10,7 @@ public class UIManager : MonoBehaviour
     public CloudAnimation CloudAnimation;
 
     public GameObject[] ClosePanels;
+    public MainMenuAnimation mainMenuAnimation;
     private void OnEnable()
     {
         Transition(OpenCurrentCivilizationLevelSelectPanel);
@@ -54,7 +55,7 @@ public class UIManager : MonoBehaviour
         {
             ClosePanels[i].SetActive(false);
         }
-
+       
         if (BannerAdManager.Instance != null)
         {
             BannerAdManager.Instance.HideBanner();
@@ -63,13 +64,15 @@ public class UIManager : MonoBehaviour
     public void GotoMenu()
     {
         Transition(OpenCurrentCivilizationLevelSelectPanel);
-       
+       mainMenuAnimation.PlayAnimations();
+        SoundManager.Instance.PlayMenuMusic();
     }
     public void GoToMenuFromDiscovertSelectPanel(GameObject panel)
     {
         panel.SetActive(false);
         OpenCurrentCivilizationLevelSelectPanel();
         SoundManager.Instance.PlayMenuMusic();
+        mainMenuAnimation.PlayAnimations();
     }
     public void Transition(System.Action onComplete=null)
     {

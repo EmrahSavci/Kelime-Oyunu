@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_01_Gunes
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  LevelBackground: {fileID: 0}
+  secretPhrase: "G\xDCNE\u015E"
+  completionInfo: "<b>G\xDCNE\u015E</b> G\xFCne\u015F, G\xFCne\u015F Sistemi\u2019nin
+    merkezindeki y\u0131ld\u0131zd\u0131r. D\xFCnya\u2019ya ula\u015Fan \u0131\u015F\u0131\u011F\u0131n
+    ve \u0131s\u0131n\u0131n ba\u015Fl\u0131ca kayna\u011F\u0131d\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: cfa5ad912fe01894faa2cc35942fe565, type: 3}
+  littleDescription: "G\xFCne\u015F nedir?"
+  questions:
+  - question: "Bir matematik ifadesinde terimleri toplamak i\xE7in kullan\u0131lan
+      b\xFCy\xFCk \u03A3 harfinin ad\u0131 nedir?"
+    answer: "S\u0130GMA"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "New Horizons sondas\u0131, 2015\u2019te hangi c\xFCce gezegenin yak\u0131n\u0131ndan
+      ge\xE7erek kalp bi\xE7imli b\xF6lgesini g\xF6r\xFCnt\xFCledi?"
+    answer: "PL\xDCTON"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir pusulada ibrenin kuzeyi g\xF6stermesi, yol bulmak i\xE7in hangi
+      bilgiyi verir?"
+    answer: "Y\xD6N"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Einstein\u2019\u0131n 1905\u2019te yay\u0131mlad\u0131\u011F\u0131,
+      \u0131\u015F\u0131k h\u0131z\u0131n\u0131n eylemsiz g\xF6zlemciler i\xE7in
+      ayn\u0131 oldu\u011Funu kabul eden \u201C... g\xF6relilik\u201D kuram\u0131ndaki
+      eksik s\xF6zc\xFCk."
+    answer: "\xD6ZEL"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "G\xF6ky\xFCz\xFCnden d\xFC\u015Fen bir meteor yere ula\u015Ft\u0131\u011F\u0131nda
+      ona verilen \u201Cg\xF6k ...\u0131\u201D ad\u0131ndaki eksik s\xF6zc\xFCk."
+    answer: "TA\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - M
+  - A
+  - "\u015E"
+  - P
+  - G
+  - T
+  - "\xDC"
+  - L
+  - "\u0130"
+  - O
+  - N
+  - E
+  - S
+  - Y
+  - "\xD6"
+  - Z
+  goldReward: 10

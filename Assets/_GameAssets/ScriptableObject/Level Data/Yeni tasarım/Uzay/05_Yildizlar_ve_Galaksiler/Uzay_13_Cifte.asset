@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Uzay_13_Cifte
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 13
+  LevelBackground: {fileID: 0}
+  secretPhrase: "\xC7\u0130FTE"
+  completionInfo: "<b>\xC7\u0130FTE</b> \xC7ifte y\u0131ld\u0131z, g\xF6ky\xFCz\xFCnde
+    birbirine yak\u0131n g\xF6r\xFCnen iki y\u0131ld\u0131z i\xE7in kullan\u0131lan
+    bir terimdir. Bu y\u0131ld\u0131zlar birbirlerine k\xFCtle \xE7ekimiyle ba\u011Fl\u0131ysa
+    ortak k\xFCtle merkezinin \xE7evresinde dolan\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: 77f852795b4a4074d802d9b284b5c541, type: 3}
+  littleDescription: "\xC7ifte y\u0131ld\u0131z nedir?"
+  questions:
+  - question: "\u0130ki y\u0131ld\u0131z\u0131n saniyede d\u0131\u015Far\u0131 yayd\u0131\u011F\u0131
+      enerjiyi kar\u015F\u0131la\u015Ft\u0131rmak i\xE7in hangi fiziksel b\xFCy\xFCkl\xFCk
+      kullan\u0131l\u0131r?"
+    answer: "G\xDC\xC7"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir \xE7ift y\u0131ld\u0131zdaki bir bile\u015Fenin ortak k\xFCtle
+      merkezi \xE7evresinde \xE7izdi\u011Fi oval yol, hangi geometrik bi\xE7ime benzer?"
+    answer: "EL\u0130PS"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir teleskopta \u0131\u015F\u0131\u011F\u0131 alg\u0131lay\u0131c\u0131ya
+      y\xF6nlendiren ince optik tel i\xE7in hangi s\xF6zc\xFCk kullan\u0131l\u0131r?"
+    answer: "L\u0130F"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Baz\u0131 buzlu g\xF6k cisimlerinde bulunabilen, bir karbon ve d\xF6rt
+      hidrojen atomundan olu\u015Fan CH\u2084 form\xFCll\xFC gaz hangisidir?"
+    answer: METAN
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Y\u0131ld\u0131zlar\u0131n \xE7ok yak\u0131n iki g\xF6r\xFCnt\xFCs\xFCn\xFC
+      ay\u0131rmak i\xE7in o amaca uygun tasarlanan bir kameray\u0131 hangi s\u0131fat
+      niteler?"
+    answer: "\xD6ZEL"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - P
+  - S
+  - T
+  - A
+  - N
+  - "\u0130"
+  - L
+  - E
+  - M
+  - G
+  - F
+  - "\xD6"
+  - Z
+  - "\xC7"
+  - "\xDC"
+  goldReward: 10

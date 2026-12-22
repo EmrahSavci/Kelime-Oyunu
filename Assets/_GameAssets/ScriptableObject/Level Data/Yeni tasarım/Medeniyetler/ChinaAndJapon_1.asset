@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ChinaAndJapon_1
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 7
-  LevelBackground: {fileID: 21300000, guid: 1bc85fe1098529f4197736753aa803ba, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 239ad214d5b4c4c409b88d881ee7d3b8, type: 3}
   secretPhrase: "K\u0130TAP"
   completionInfo: "<b>K\u0130TAP</b>, yaz\u0131l\u0131 bilgiyi saklamay\u0131 ve
     ku\u015Faklar boyunca aktarmay\u0131 sa\u011Flayan bir ara\xE7t\u0131r. \xC7in\u2019de
@@ -26,19 +26,36 @@ MonoBehaviour:
   - question: "Yasak \u015Eehir\u2019in bulundu\u011Fu \xC7in ba\u015Fkenti."
     answer: "PEK\u0130N"
     secretRevealIndices: 02000000
-  - question: "Bir k\xE2\u011F\u0131d\u0131 katlayarak turna ku\u015Fu yapma sanat\u0131."
-    answer: "OR\u0130GAM\u0130"
+    keyboardPath: 
+  - question: "Tarlada yeti\u015Fen bu\u011Fday ve arpa gibi tah\u0131llar\u0131n
+      genel ad\u0131."
+    answer: "EK\u0130N"
     secretRevealIndices: 02000000
-  - question: "samuray\u0131n ta\u015F\u0131d\u0131\u011F\u0131 uzun, tek a\u011F\u0131zl\u0131
-      Japon k\u0131l\u0131c\u0131."
-    answer: KATANA
+    keyboardPath: 
+  - question: "Fl\xFCt\xE7\xFCye \xE7alaca\u011F\u0131 sesi g\xF6steren m\xFCzik
+      i\u015Fareti."
+    answer: NOTA
     secretRevealIndices: 02000000
-  - question: "\xC7ubuklardaki boncuklar\u0131 kayd\u0131rarak hesap yap\u0131lan
-      ara\xE7."
-    answer: "ABAK\xDCS"
+    keyboardPath: 
+  - question: "Bir d\xFC\u015F\xFCnceden vazge\xE7memekte direnme."
+    answer: "\u0130NAT"
     secretRevealIndices: 02000000
-  - question: "\xC7in bur\xE7 ku\u015Fa\u011F\u0131nda \xF6k\xFCzden sonra gelen
-      \xE7izgili b\xFCy\xFCk kedi."
-    answer: KAPLAN
+    keyboardPath: 
+  - question: "Bir tap\u0131na\u011Fa girerken a\xE7\u0131p \xE7\u0131karken kapatt\u0131\u011F\u0131m\u0131z
+      b\xF6l\xFCm."
+    answer: KAPI
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 3
+  keyboardLetters:
+  - E
+  - P
+  - I
+  - K
+  - A
+  - T
+  - "\u0130"
+  - N
+  - O
   goldReward: 10

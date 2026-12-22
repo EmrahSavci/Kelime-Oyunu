@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_03_Tutulma
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 3
+  LevelBackground: {fileID: 0}
+  secretPhrase: TUTULMA
+  completionInfo: "<b>TUTULMA</b> G\xFCne\u015F tutulmas\u0131nda Ay, D\xFCnya ile
+    G\xFCne\u015F aras\u0131ndan ge\xE7er. Ay tutulmas\u0131nda D\xFCnya\u2019n\u0131n
+    g\xF6lgesi Ay\u2019\u0131n \xFCzerine d\xFC\u015Fer."
+  secretPhrasePicture: {fileID: 21300000, guid: c86d7951a232dae4583ab5221fd114b1, type: 3}
+  littleDescription: "Tutulma nas\u0131l olur?"
+  questions:
+  - question: "Bir g\xF6zlemevinin zeminle \xE7at\u0131s\u0131 aras\u0131nda kalan
+      her bina seviyesinin ad\u0131."
+    answer: KAT
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir teleskop \xE7antas\u0131n\u0131n ask\u0131s\u0131, kolun g\xF6vdeyle
+      birle\u015Fti\u011Fi hangi b\xF6lgenin \xFCzerinde durur?"
+    answer: OMUZ
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay\u2019dan getirilen kaya \xF6rne\u011Fi \u0131s\u0131t\u0131larak
+      eritildi\u011Finde s\u0131v\u0131 olur. Is\u0131t\u0131lmadan \xF6nce hangi
+      h\xE2ldedir?"
+    answer: KATI
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Foto\u011Fraf\xE7\u0131l\u0131kta keskin g\xF6r\xFCnen nesnenin arkas\u0131ndaki
+      bilin\xE7li olarak bulan\u0131k b\u0131rak\u0131lan fon nas\u0131l nitelenir?"
+    answer: FLU
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Eski dilde, a\xE7\u0131k havada esti\u011Finde dallar\u0131 sallayan
+      r\xFCzg\xE2r\u0131n \xFC\xE7 harfli ad\u0131."
+    answer: YEL
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir ar\u0131tma deneyinde \xE7ak\u0131ldan daha ince ve suyun i\xE7inden
+      akabildi\u011Fi do\u011Fal filtre malzemesi."
+    answer: KUM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "I\u015F\u0131\u011F\u0131n\u0131n bize ula\u015Fmas\u0131 \xE7ok uzun
+      s\xFCren bir galaksiyi, g\xF6zlemciye olan mesafesi bak\u0131m\u0131ndan niteleyen
+      s\xF6zc\xFCk."
+    answer: UZAK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - F
+  - L
+  - E
+  - Y
+  - M
+  - U
+  - K
+  - I
+  - O
+  - Z
+  - A
+  - T
+  goldReward: 10

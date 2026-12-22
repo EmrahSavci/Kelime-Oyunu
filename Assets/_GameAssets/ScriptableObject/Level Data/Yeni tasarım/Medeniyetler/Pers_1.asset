@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Pers_1
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 4
-  LevelBackground: {fileID: 21300000, guid: 1cf44e92a854c754da0bd3434be71cc3, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 8e27a3a13f7ce5044a76cbcc7d08e935, type: 3}
   secretPhrase: "K\u0130ROS"
   completionInfo: "<b>K\u0130ROS</b>, M\xD6 6. y\xFCzy\u0131lda Ahameni\u015F Pers
     \u0130mparatorlu\u011Fu\u2019nu kuran h\xFCk\xFCmdard\u0131r. B\xFCy\xFCk Kiros
@@ -22,23 +22,41 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: bd0e4a449069413459c0646c1337319a, type: 3}
   littleDescription: Kiros Kimdir?
   questions:
-  - question: "Pers pazar\u0131nda el de\u011Fi\u015Ftiren, damgal\u0131 metal para."
-    answer: "S\u0130KKE"
+  - question: "Orduda g\xF6rev yapan \xFCniformal\u0131 ki\u015Fi."
+    answer: ASKER
     secretRevealIndices: 02000000
-  - question: "M\xFCh\xFCr yap\u0131m\u0131nda da kullan\u0131lan, renkli bantlar\u0131yla
-      tan\u0131nan ta\u015F."
-    answer: "AK\u0130K"
+    keyboardPath: 
+  - question: "Bir kaz\u0131da birlikte \xE7al\u0131\u015Fan ki\u015Filerden olu\u015Fan
+      grup."
+    answer: "EK\u0130P"
     secretRevealIndices: 02000000
-  - question: "Pers kral\u0131n\u0131n ya\u015Fad\u0131\u011F\u0131 ve el\xE7ileri
-      a\u011F\u0131rlad\u0131\u011F\u0131 yap\u0131."
-    answer: SARAY
+    keyboardPath: 
+  - question: "Eski \u0130ran\u2019da imparatorluk kuran, ad\u0131 P ile ba\u015Flayan
+      halk."
+    answer: PERS
     secretRevealIndices: 02000000
-  - question: "Bak\u0131rla kalaydan yap\u0131lan ala\u015F\u0131m\u0131n tun\xE7
-      d\u0131\u015F\u0131ndaki ad\u0131."
-    answer: BRONZ
+    keyboardPath: 
+  - question: "Bir elementin \xF6zelliklerini ta\u015F\u0131yan en k\xFC\xE7\xFCk
+      birim."
+    answer: ATOM
     secretRevealIndices: 02000000
-  - question: "Kral\u0131n mektuplar\u0131n\u0131 atl\u0131 habercilerle ta\u015F\u0131yan
-      te\u015Fkilat."
-    answer: POSTA
+    keyboardPath: 
+  - question: "Y\xFCz\xFC gizlemek i\xE7in tak\u0131lan, g\xF6z yerleri a\xE7\u0131k
+      \xF6rt\xFC."
+    answer: MASKE
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 2
+  keyboardColumns: 5
+  keyboardLetters:
+  - O
+  - T
+  - R
+  - E
+  - P
+  - M
+  - A
+  - S
+  - K
+  - "\u0130"
   goldReward: 10

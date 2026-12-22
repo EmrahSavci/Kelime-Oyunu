@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_01_Gunes
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 1
+  LevelBackground: {fileID: 0}
+  secretPhrase: "G\u00dcNE\u015e"
+  completionInfo: "<b>G\u00dcNE\u015e</b> G\u00fcne\u015f, G\u00fcne\u015f Sistemi\u2019nin merkezindeki y\u0131ld\u0131zd\u0131r. D\u00fcnya\u2019ya ula\u015fan \u0131\u015f\u0131\u011f\u0131n ve \u0131s\u0131n\u0131n ba\u015fl\u0131ca kayna\u011f\u0131d\u0131r."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "G\u00fcne\u015f nedir?"
+  questions:
+  - question: "Bir matematik ifadesinde terimleri toplamak i\u00e7in kullan\u0131lan b\u00fcy\u00fck \u03a3 harfinin ad\u0131 nedir?"
+    answer: "S\u0130GMA"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "New Horizons sondas\u0131, 2015\u2019te hangi c\u00fcce gezegenin yak\u0131n\u0131ndan ge\u00e7erek kalp bi\u00e7imli b\u00f6lgesini g\u00f6r\u00fcnt\u00fcledi?"
+    answer: "PL\u00dcTON"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir pusulada ibrenin kuzeyi g\u00f6stermesi, yol bulmak i\u00e7in hangi bilgiyi verir?"
+    answer: "Y\u00d6N"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Einstein\u2019\u0131n 1905\u2019te yay\u0131mlad\u0131\u011f\u0131, \u0131\u015f\u0131k h\u0131z\u0131n\u0131n eylemsiz g\u00f6zlemciler i\u00e7in ayn\u0131 oldu\u011funu kabul eden \u201c... g\u00f6relilik\u201d kuram\u0131ndaki eksik s\u00f6zc\u00fck."
+    answer: "\u00d6ZEL"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "G\u00f6ky\u00fcz\u00fcnden d\u00fc\u015fen bir meteor yere ula\u015ft\u0131\u011f\u0131nda ona verilen \u201cg\u00f6k ...\u0131\u201d ad\u0131ndaki eksik s\u00f6zc\u00fck."
+    answer: "TA\u015e"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - "M"
+  - "A"
+  - "\u015e"
+  - "P"
+  - "G"
+  - "T"
+  - "\u00dc"
+  - "L"
+  - "\u0130"
+  - "O"
+  - "N"
+  - "E"
+  - "S"
+  - "Y"
+  - "\u00d6"
+  - "Z"
+  goldReward: 10
+#

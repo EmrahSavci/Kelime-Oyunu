@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Uzay_09_Dolunay
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 9
+  LevelBackground: {fileID: 0}
+  secretPhrase: DOLUNAY
+  completionInfo: "<b>DOLUNAY</b> Ay\u2019\u0131n D\xFCnya\u2019dan g\xF6r\xFCnen
+    y\xFCz\xFC neredeyse b\xFCt\xFCn\xFCyle G\xFCne\u015F \u0131\u015F\u0131\u011F\u0131
+    ald\u0131\u011F\u0131nda dolunay g\xF6r\xFCl\xFCr. Dolunay, genellikle G\xFCne\u015F
+    batarken do\u011Fu ufkunda y\xFCkselir."
+  secretPhrasePicture: {fileID: 21300000, guid: 8fa8d51ea8e43ee4db2a821799a8d1cc, type: 3}
+  littleDescription: "Dolunay ne zaman g\xF6r\xFCl\xFCr?"
+  questions:
+  - question: "Ay\u2019da ana evreler yakla\u015F\u0131k bir hafta arayla g\xF6r\xFCl\xFCr.
+      Bir haftada ka\xE7 g\xFCn vard\u0131r?"
+    answer: "YED\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir Ay g\xF6revinin metal aletlerinden paslanmaz \xE7elik olan\u0131na
+      korozyon direnci kazand\u0131ran Cr simgeli element nedir?"
+    answer: KROM
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay foto\u011Fraf\u0131 \xE7ekerken teleskobun, kendi \xE7evresinde
+      d\xF6nen uzun ve silindirik destek par\xE7as\u0131na ne denir?"
+    answer: "M\u0130L"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Dolunay g\xF6zleminde ta\u015F\u0131nan teleskop \xE7antas\u0131n\u0131n
+      ask\u0131s\u0131, boyunla kol aras\u0131ndaki hangi b\xF6l\xFCme oturur?"
+    answer: OMUZ
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Dolunay\u0131n ufukta do\u011Fudan m\u0131 bat\u0131dan m\u0131 y\xFCkseldi\u011Fini
+      belirtmek i\xE7in konumun hangi \xF6zelli\u011Fi kullan\u0131l\u0131r?"
+    answer: "Y\xD6N"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay\u2019a giden bir arac\u0131n D\xFCnya atmosferinin d\u0131\u015F\u0131nda
+      ilerledi\u011Fi geni\u015F ortam\u0131n ad\u0131 nedir?"
+    answer: UZAY
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Ay y\xFCzeyinde ta\u015F bloklar\u0131n birbirine g\xF6re kayd\u0131\u011F\u0131
+      k\u0131r\u0131\u011Fa ne denir?"
+    answer: FAY
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 5
+  keyboardLetters:
+  - L
+  - "\u0130"
+  - D
+  - E
+  - N
+  - O
+  - M
+  - U
+  - Y
+  - "\xD6"
+  - R
+  - K
+  - Z
+  - A
+  - F
+  goldReward: 10

@@ -3,7 +3,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Threading;
-
+using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -52,6 +52,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private int interstitialMaxAdsShowCount = 2;
     [Header("Swipe Keyboard")]
     [SerializeField] private WordSwipeKeyboard swipeKeyboard;
+    [SerializeField] private FirstLevelTutorial tutorial;
     private int levelVersion;
     private bool levelCompleted;
 
@@ -75,6 +76,7 @@ public class GameManager : MonoBehaviour
 
     public void StartLevel(int _civilizationIndex,int _civilizationLevelIndex)
     {
+        if (tutorial) tutorial.gameObject.SetActive(false);
         levelVersion++;
         levelCompleted = false;
         if (swipeKeyboard) swipeKeyboard.CancelSelection();
@@ -105,6 +107,7 @@ public class GameManager : MonoBehaviour
        secretSlots.Clear();
 
         secretPhraseView.CreateSecretPhrase(currentLevel.secretPhrase);
+        UpdateQuestionAlignment();
         LoadCurrentQuestion();
         GameArea.gameObject.SetActive(true);
         if (swipeKeyboard && !swipeKeyboard.PrepareLevel(currentLevel))
@@ -114,11 +117,27 @@ public class GameManager : MonoBehaviour
         }
         levelAnalytics.StartLevel(currentCivilizationType, CivilizationLevelIndex + 1, isTestLevel);
         autoQuestionScroll.ScrollToQuestion(currentQuestionIndex);
-        questionText.text = currentLevel.questions[currentQuestionIndex].question;
+        ShowCurrentQuestion();
         TopPanel.Instance.OnGameInInfoPanel?.Invoke(true);
         SoundManager.Instance.PlayMusic(levelDataPool[CivilizationIndex].ambienceSound);
-        BannerAdManager.Instance.ShowBanner();
+        if (BannerAdManager.Instance != null) BannerAdManager.Instance.ShowBanner();
     }
+
+    private bool IsTutorialLevel => currentCivilizationType == CivilizationType.Egypt && CivilizationLevelIndex == 0;
+
+    private void UpdateQuestionAlignment()
+    {
+        if (questionViewParent.TryGetComponent<VerticalLayoutGroup>(out var layout))
+            layout.childAlignment = IsTutorialLevel ? TextAnchor.MiddleCenter : TextAnchor.UpperCenter;
+    }
+
+    private void ShowCurrentQuestion()
+    {
+        questionText.text = GetCurrentQuestion().question;
+        if (tutorial && swipeKeyboard && IsTutorialLevel)
+            tutorial.ShowQuestion(this, swipeKeyboard);
+    }
+
     //Soru panellerini oluşturur ve gösterir
     private void LoadCurrentQuestion()
     {
@@ -287,6 +306,7 @@ public class GameManager : MonoBehaviour
     public bool CanStartSwipe()
     {
         return !inputLocked && !levelCompleted && currentLevel != null &&
+            (!tutorial || !tutorial.WaitingForHint) &&
             (!swipeKeyboard || swipeKeyboard.IsReady) &&
             GameArea.activeInHierarchy && currentQuestionViewList != null &&
             currentQuestionIndex >= 0 && currentQuestionIndex < currentQuestionViewList.Count &&
@@ -341,7 +361,7 @@ public class GameManager : MonoBehaviour
         if (view.isCompletedQuestion || levelCompleted) return;
         inputLocked = true;
         // Dogru cevabin tum giris yollari (swipe / ipucu / cevabi goster) burada tuketilir.
-        if (swipeKeyboard && !swipeKeyboard.ConsumeAnswer(question.answer))
+        if (swipeKeyboard && !swipeKeyboard.ConsumeAnswer(question.answer, question.keyboardPath))
         {
             Debug.LogError("Klavye sayaclari cevapla uyusmuyor: " + question.answer, this);
             inputLocked = true;
@@ -380,7 +400,7 @@ public class GameManager : MonoBehaviour
                 return;
             }
             currentQuestionIndex = Mathf.Min(index + 1, currentLevel.questions.Length - 1);
-            questionText.text = currentLevel.questions[currentQuestionIndex].question;
+            ShowCurrentQuestion();
             currentQuestionViewList[currentQuestionIndex].ShowBg(true);
             // Yeni soruda klavye degismez. Kalan sayaclarla devam edilir.
         }
@@ -404,10 +424,43 @@ public class GameManager : MonoBehaviour
 
         inputLocked = false;
     }
-    public void CompleteLevel()
+    private TMP_Text[] GetSecretLetterSources()
+    {
+        string phrase = currentLevel.secretPhrase;
+        var sources = new TMP_Text[phrase.Length];
+        for (int q = 0; q < currentLevel.questions.Length && q < currentQuestionViewList.Count; q++)
+        {
+            var view = currentQuestionViewList[q];
+            var indices = currentLevel.questions[q].secretRevealIndices;
+            if (!view || view.slots == null || indices == null) continue;
+
+            foreach (int index in indices)
+            {
+                if (index < 0 || index >= view.slots.Length) continue;
+                var slot = view.slots[index];
+                if (slot == null || !slot.isHaveLetter || !slot.letterText) continue;
+                var source = slot.letterText;
+                if (Array.IndexOf(sources, source) >= 0) continue;
+
+                // Cevap sırası gizli kelime sırasından farklı olabilir.
+                string letter = LevelData.NormalizeKeyboardText(source.text);
+                for (int i = 0; i < phrase.Length; i++)
+                {
+                    if (sources[i] || char.IsWhiteSpace(phrase[i])) continue;
+                    if (LevelData.NormalizeKeyboardText(phrase[i].ToString()) != letter) continue;
+                    sources[i] = source;
+                    break;
+                }
+            }
+        }
+        return sources;
+    }
+
+    public async void CompleteLevel()
     {
         if (levelCompleted) return;
         levelCompleted = true;
+        if (tutorial) tutorial.gameObject.SetActive(false);
         if (swipeKeyboard) swipeKeyboard.CancelSelection();
         levelAnalytics.CompleteLevel(); // Medeniyet ve level indeksleri ilerletilmeden GA Complete olayını yalnızca bir kez kaydeder.
         inputLocked = true;
@@ -431,18 +484,29 @@ public class GameManager : MonoBehaviour
             levelDataPool[CivilizationIndex]
             .civilization
             .ToString()+" . Bölüm "+currentLevel.levelNumber;
-        // Level Complete panel
+        int completedVersion = levelVersion;
+        const float revealDuration = 3f;
+        using (var flight = levelCompletePanel.PrepareSecretWord(currentLevel.secretPhrase, GetSecretLetterSources()))
+        {
+            float elapsed = 0f;
+            while (elapsed < revealDuration)
+            {
+                flight.Sample(elapsed / revealDuration);
+                await UniTask.Yield(PlayerLoopTiming.Update);
+                if (!this || completedVersion != levelVersion || !levelCompleted || !levelCompletePanel) return;
+                elapsed += Time.deltaTime;
+            }
+        }
+
         levelCompletePanel.Init(
             title,
             currentLevel.goldReward,
-            currentLevel.secretPhrase,
             currentLevel.littleDescription,
             currentLevel.completionInfo,
             currentLevel.secretPhrasePicture
             
         );
 
-        levelCompletePanel.gameObject.SetActive(true);
 
 
         // ---------------------------------------------------

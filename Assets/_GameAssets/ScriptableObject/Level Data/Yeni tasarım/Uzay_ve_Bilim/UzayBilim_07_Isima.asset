@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: UzayBilim_07_Isima
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 7
+  LevelBackground: {fileID: 0}
+  secretPhrase: "I\u015eIMA"
+  completionInfo: "<b>I\u015eIMA</b> I\u015f\u0131ma, enerjinin elektromanyetik dalgalarla ta\u015f\u0131nabilmesidir. G\u00fcne\u015f \u0131\u015f\u0131\u011f\u0131 bu yolla uzay bo\u015flu\u011fundan D\u00fcnya\u2019ya ula\u015f\u0131r."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "I\u015f\u0131ma nedir?"
+  questions:
+  - question: "Bir dalga grafi\u011finde art arda gelen s\u00fcrekli sal\u0131n\u0131mlar yerine yaln\u0131zca bir k\u0131sa bozuntu g\u00f6r\u00fcl\u00fcyor. Bu bi\u00e7ime ne denir?"
+    answer: "ATIM"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir \u00e7ak\u0131l \u00f6rne\u011finin k\u0131r\u0131larak daha k\u00fc\u00e7\u00fck par\u00e7alara ayr\u0131ld\u0131\u011f\u0131n\u0131 d\u00fc\u015f\u00fcn. Ortaya \u00e7\u0131kan her sert par\u00e7a g\u00fcnl\u00fck dilde ne diye an\u0131l\u0131r?"
+    answer: "TA\u015e"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir deney sonunda kenara ayr\u0131lan ve yeniden kullan\u0131lmak \u00fczere saklanmayan malzemenin genel ad\u0131."
+    answer: "ATIK"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir araba d\u00fcz yolda h\u0131zlan\u0131rken h\u0131z\u0131n\u0131n her saniye ne kadar de\u011fi\u015fti\u011fini hangi b\u00fcy\u00fckl\u00fck ifade eder?"
+    answer: "\u0130VME"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  - question: "Bir grafikte de\u011ferin \u00f6nce y\u00fckselip ard\u0131ndan uzun bir s\u00fcre sabit kalmas\u0131yla olu\u015fan yatay b\u00f6l\u00fcme ne ad verilir?"
+    answer: "PLATO"
+    secretRevealIndices: 02000000
+    keyboardPath:
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - "O"
+  - "T"
+  - "A"
+  - "L"
+  - "K"
+  - "I"
+  - "\u015e"
+  - "P"
+  - "E"
+  - "M"
+  - "V"
+  - "\u0130"
+  goldReward: 10
+#               

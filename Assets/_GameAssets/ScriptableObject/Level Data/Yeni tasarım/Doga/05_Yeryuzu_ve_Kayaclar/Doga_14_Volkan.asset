@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_14_Volkan
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 14
+  LevelBackground: {fileID: 0}
+  secretPhrase: VOLKAN
+  completionInfo: "<b>VOLKAN</b> Volkan, yerin i\xE7indeki erimi\u015F kaya\xE7 ve
+    gazlar\u0131n y\xFCzeye ula\u015Fabildi\u011Fi bir a\xE7\u0131kl\u0131k ve \xE7evresindeki
+    yer \u015Feklidir. Y\xFCzeye \xE7\u0131kan erimi\u015F kayaca lav denir."
+  secretPhrasePicture: {fileID: 21300000, guid: 4ff91ed6497cfec46a6962d180470f90, type: 3}
+  littleDescription: Volkan nedir?
+  questions:
+  - question: "Yer kabu\u011Fu ve en \xFCst mantodan olu\u015Fan geni\u015F ve hareketli
+      par\xE7alardan her biri."
+    answer: LEVHA
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Kaya\xE7 \xE7\xF6z\xFCn\xFCrken suya kar\u0131\u015Fabilen elektrik
+      y\xFCkl\xFC atom ya da atom grubu."
+    answer: "\u0130YON"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "R\xFCzg\xE2r\u0131n ince, kuru taneleri kolayca ta\u015F\u0131d\u0131\u011F\u0131
+      ve ya\u011F\u0131\u015F\u0131n seyrek oldu\u011Fu b\xF6lge."
+    answer: "\xC7\xD6L"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir kaya tabakas\u0131n\u0131n, alt\u0131ndaki tabakaya a\u011F\u0131rl\u0131\u011F\u0131yla
+      uygulad\u0131\u011F\u0131 etkiyi anlatan s\xF6zc\xFCk."
+    answer: "Y\xDCK"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Yery\xFCz\xFCn\xFCn alt\u0131nda yava\u015F\xE7a so\u011Fuyan magmadan
+      olu\u015Fan iri taneli kaya\xE7."
+    answer: "GRAN\u0130T"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Sivri bir tepeye ve geni\u015F bir tabana sahip olan volkan\u0131n
+      benzedi\u011Fi geometrik cisim."
+    answer: "KON\u0130"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - "\xC7"
+  - R
+  - G
+  - T
+  - "\xD6"
+  - A
+  - N
+  - "\u0130"
+  - L
+  - H
+  - O
+  - Y
+  - E
+  - V
+  - K
+  - "\xDC"
+  goldReward: 10

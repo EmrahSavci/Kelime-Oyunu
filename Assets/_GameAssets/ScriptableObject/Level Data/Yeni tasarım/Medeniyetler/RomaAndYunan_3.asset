@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: RomaAndYunan_3
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 15
-  LevelBackground: {fileID: 21300000, guid: d738c595f90c47b4e91979eee58cbd7c, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 63656e3acc554a641a7cc2bc539ba9b1, type: 3}
   secretPhrase: "T\u0130YATRO"
   completionInfo: "<b>T\u0130YATRO</b>, Antik Yunan\u2019da a\xE7\u0131k hava sahnelerinde
     geli\u015Fen bir g\xF6steri sanat\u0131d\u0131r. Atina\u2019daki Dionysos Tiyatrosu\u2019nda
@@ -22,28 +22,49 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: faaa9f5c38a1947438f04705106e75f0, type: 3}
   littleDescription: Tiyatro Nedir?
   questions:
-  - question: "Romal\u0131 yazar Cicero\u2019nun eserlerini kaleme ald\u0131\u011F\u0131
-      dil."
-    answer: "LAT\u0130NCE"
+  - question: "Parlak olmayan, donuk g\xF6r\xFCn\xFCml\xFC"
+    answer: MAT
     secretRevealIndices: 02000000
-  - question: "\xDCzerinde Parthenon y\xFCkselen Akropolis\u2019in bulundu\u011Fu
-      kent."
-    answer: "AT\u0130NA"
+    keyboardPath: 
+  - question: "Say\u0131 veya miktar bak\u0131m\u0131ndan ayn\u0131 olan."
+    answer: "E\u015E\u0130T"
     secretRevealIndices: 02000000
-  - question: "Myron\u2019un Disk Atan adl\u0131 eseri hangi sanat dal\u0131na ait?"
-    answer: HEYKEL
+    keyboardPath: 
+  - question: "Ege\u2019de denizin karaya do\u011Fru yapt\u0131\u011F\u0131 k\xFC\xE7\xFCk
+      girinti."
+    answer: KOY
     secretRevealIndices: 02000000
-  - question: "Ad\u0131n\u0131 antik Traklardan alan, Edirne\u2019yi de kapsayan
-      b\xF6lge."
-    answer: TRAKYA
+    keyboardPath: 
+  - question: "Ac\u0131kl\u0131 olaylar\u0131 konu alan sahne oyunu t\xFCr\xFC."
+    answer: DRAM
     secretRevealIndices: 02000000
-  - question: "Aristoteles\u2019in de inceledi\u011Fi, s\xF6zle ikna etme sanat\u0131."
-    answer: "RETOR\u0130K"
+    keyboardPath: 
+  - question: "Eski tanr\u0131larla ilgili efsane."
+    answer: "M\u0130T"
     secretRevealIndices: 02000000
-  - question: "Antik \xE7a\u011Fda yaz\u0131 yazmak i\xE7in inceltilen hayvan derisi."
-    answer: "PAR\u015E\xD6MEN"
+    keyboardPath: 
+  - question: "Ad\u0131n\u0131 Roma\u2019n\u0131n sava\u015F tanr\u0131s\u0131ndan
+      alan k\u0131z\u0131l gezegen."
+    answer: MARS
     secretRevealIndices: 02000000
-  - question: "Demokritos\u2019a g\xF6re maddeyi olu\u015Fturan b\xF6l\xFCnemez par\xE7ac\u0131k."
-    answer: ATOM
+    keyboardPath: 
+  - question: "Bo\u015F bir salonda duyulan yank\u0131n\u0131n di\u011Fer ad\u0131."
+    answer: EKO
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 4
+  keyboardLetters:
+  - O
+  - K
+  - E
+  - "\u015E"
+  - Y
+  - S
+  - T
+  - "\u0130"
+  - D
+  - R
+  - A
+  - M
   goldReward: 10

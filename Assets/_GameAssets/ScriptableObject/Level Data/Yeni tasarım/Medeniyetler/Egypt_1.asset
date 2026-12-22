@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Egypt_1
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelNumber: 1
-  LevelBackground: {fileID: 21300000, guid: 34282777bb9d05e46bd18d1636d29674, type: 3}
+  LevelBackground: {fileID: 21300000, guid: 892a237ad6efc88448ee2438d47290fb, type: 3}
   secretPhrase: keops
   completionInfo: "<b>KEOPS</b>, Antik M\u0131s\u0131r firavunu Khufu\u2019nun Yunanca
     ad\u0131d\u0131r. Giza\u2019daki \xFC\xE7 ana piramidin en b\xFCy\xFC\u011F\xFC
@@ -21,22 +21,36 @@ MonoBehaviour:
   secretPhrasePicture: {fileID: 21300000, guid: fb0aa4d27f2df9341b045b06b9521baa, type: 3}
   littleDescription: Keops Kimdir?
   questions:
-  - question: "Eski M\u0131s\u0131rl\u0131lar\u0131n alet yapt\u0131\u011F\u0131
-      k\u0131z\u0131l renkli metal."
-    answer: BAKIR
+  - question: "Temiz, ar\u0131 anlam\u0131na gelen s\xF6zc\xFCk"
+    answer: PAK
     secretRevealIndices: 02000000
-  - question: "Eski M\u0131s\u0131r tanr\u0131\xE7as\u0131 Hathor\u2019un bazen bi\xE7iminde
-      tasvir edildi\u011Fi di\u015Fi s\u0131\u011F\u0131r."
+    keyboardPath: 
+  - question: "S\xFCt\xFCnden yararlan\u0131lan di\u015Fi s\u0131\u011F\u0131r."
     answer: "\u0130NEK"
     secretRevealIndices: 02000000
-  - question: "Piramit duvar\u0131ndaki tek par\xE7a, iri ve yontulmu\u015F ta\u015F"
-    answer: BLOK
+    keyboardPath: 
+  - question: "Arpta \xFC\xE7 farkl\u0131 notan\u0131n birlikte t\u0131nlamas\u0131."
+    answer: AKOR
     secretRevealIndices: 02000000
-  - question: "M\u0131s\u0131rl\u0131lar\u0131n sap\u0131ndan yaz\u0131 yapra\u011F\u0131
-      \xFCretti\u011Fi bitki."
-    answer: "PAP\u0130R\xDCS"
+    keyboardPath: 
+  - question: "\u0130\xE7ine s\u0131v\u0131 veya yiyecek konan nesne."
+    answer: KAP
     secretRevealIndices: 02000000
-  - question: "Nil k\u0131y\u0131s\u0131nda olgunla\u015Fan ekinleri toplama i\u015Fi."
-    answer: HASAT
+    keyboardPath: 
+  - question: "Demirin nemli havada y\xFCzeyinde olu\u015Fan k\u0131z\u0131l tabaka."
+    answer: PAS
     secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 3
+  keyboardColumns: 3
+  keyboardLetters:
+  - R
+  - "\u0130"
+  - N
+  - O
+  - K
+  - E
+  - S
+  - A
+  - P
   goldReward: 10

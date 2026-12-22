@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Doga_08_Toprak
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 8
+  LevelBackground: {fileID: 0}
+  secretPhrase: TOPRAK
+  completionInfo: "<b>TOPRAK</b> Toprakta kaya ve mineral taneleri, organik maddeler,
+    su ve hava bulunur. Bitkilerin k\xF6kleri bu ortamdan su ve besin al\u0131r."
+  secretPhrasePicture: {fileID: 21300000, guid: d2c90d66f8118374faf4f486ef7ee2d9, type: 3}
+  littleDescription: "Toprak nelerden olu\u015Fur?"
+  questions:
+  - question: "\u0130ncir dal\u0131 kopar\u0131ld\u0131\u011F\u0131nda \xE7\u0131kan
+      beyaz s\u0131v\u0131 i\xE7in kullan\u0131lan \u201Cincir ...\xFC\u201D s\xF6z\xFCndeki
+      eksik kelime."
+    answer: "S\xDCT"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "A\u011Fac\u0131n k\xF6k\xFCne engel olabilecek iri ve tek par\xE7a
+      kaya k\xFCtlesi."
+    answer: BLOK
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir a\u011Fac\u0131n g\xF6vdesinin merkezinden ge\xE7ecek \u015Fekilde
+      \xF6l\xE7\xFClen enine geni\u015Flik."
+    answer: "\xC7AP"
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Bir fidan\u0131n dikilece\u011Fi konumu belirtmek i\xE7in kullan\u0131lan
+      \xFC\xE7 harfli s\xF6zc\xFCk."
+    answer: YER
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Akarsuyun biriktirdi\u011Fi verimli topraklarda sebze yeti\u015Ftirilebilen
+      al\xE7ak d\xFCzl\xFCk."
+    answer: OVA
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  - question: "Yapra\u011F\u0131n damarlar\u0131nda iletim g\xF6revi yapan h\xFCcre
+      toplulu\u011Funun genel ad\u0131."
+    answer: DOKU
+    secretRevealIndices: 02000000
+    keyboardPath: 
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - B
+  - L
+  - Y
+  - E
+  - K
+  - O
+  - D
+  - R
+  - U
+  - V
+  - S
+  - "\xDC"
+  - "\xC7"
+  - A
+  - P
+  - T
+  goldReward: 10

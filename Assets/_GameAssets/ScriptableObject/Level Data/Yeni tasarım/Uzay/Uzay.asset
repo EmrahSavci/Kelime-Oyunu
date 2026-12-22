@@ -13,10 +13,24 @@ MonoBehaviour:
   m_Name: Uzay
   m_EditorClassIdentifier: Assembly-CSharp::LevelDataPool
   datas:
-  - {fileID: 11400000, guid: b264a8d7e2f2e5c4d875cbafe5a501fe, type: 2}
+  - {fileID: 11400000, guid: 40fd29fbbd41a52468861ea93a658bc8, type: 2}
+  - {fileID: 11400000, guid: e6a279abcfefe0f44a40486729b80aea, type: 2}
+  - {fileID: 11400000, guid: 33269ba0d5ec14c45b580c7bc758a200, type: 2}
+  - {fileID: 11400000, guid: 48ec35691813fbd45b239f38d7dc3e8e, type: 2}
+  - {fileID: 11400000, guid: aed28bad7dc3ff641add4ae305bd5d88, type: 2}
+  - {fileID: 11400000, guid: 81b44c74893540a49a4db823d00494c1, type: 2}
+  - {fileID: 11400000, guid: 6cfd5a4d0f36f0e45b267ecf3d1a6282, type: 2}
+  - {fileID: 11400000, guid: 5ed75fc83dd3e34439b33c409b074075, type: 2}
+  - {fileID: 11400000, guid: d5d9e9e541924a94cb660802289a360d, type: 2}
+  - {fileID: 11400000, guid: e07bd0f7f88a56f428f37f1aeba45eb3, type: 2}
+  - {fileID: 11400000, guid: 321e0a01b9968ef499c1f7f50ab3869e, type: 2}
+  - {fileID: 11400000, guid: 903be8d1ecc2838429e49bff8602cd08, type: 2}
+  - {fileID: 11400000, guid: 3371ce730d4122e4abcb282f557d65d4, type: 2}
+  - {fileID: 11400000, guid: bc368571f6b5a804488a5d7ed12b8ace, type: 2}
+  - {fileID: 11400000, guid: 6140454cb0a56b74a80f6b569c1a60df, type: 2}
   CivilizationName: Uzay
-  civilization: 1
-  backgroundSprite: {fileID: 21300000, guid: 5e782e9a4b9437a45b5ca57bf0a0c904, type: 3}
+  civilization: 0
+  backgroundSprite: {fileID: 0}
   TreasureDiscoveryPicture: {fileID: 0}
   treasureDiscoveryText: 
-  ambienceSound: {fileID: 8300000, guid: 1f8f57a7d4f85ad4eb04b3c39d92622c, type: 3}
+  ambienceSound: {fileID: 0}

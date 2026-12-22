@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d1ffb574dda7149b2b098aa226ee08, type: 3}
+  m_Name: Muzik_3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 6
+  LevelBackground: {fileID: 21300000, guid: d16e604e5b999b44784aad634bab0ee5, type: 3}
+  secretPhrase: "\u015EARKICI"
+  completionInfo: "\u015Eark\u0131c\u0131, sesiyle m\xFCzik eserlerini yorumlayan
+    ki\u015Fidir. Nefesini, sesinin \u015Fiddetini ve vurgular\u0131n\u0131 de\u011Fi\u015Ftirerek
+    \u015Fark\u0131n\u0131n duygusunu dinleyiciye aktar\u0131r."
+  secretPhrasePicture: {fileID: 0}
+  littleDescription: "\u015Eark\u0131c\u0131 Kimdir?"
+  questions:
+  - question: "\u015Eark\u0131c\u0131n\u0131n y\xFCz\xFCnde g\xF6z\xFCn \xFCst\xFCndeki
+      k\u0131ll\u0131 \xE7izgi."
+    answer: "KA\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 040000000500000001000000
+  - question: "Prova zaman\u0131n\u0131 takip etmek i\xE7in kullan\u0131lan alet."
+    answer: SAAT
+    secretRevealIndices: 02000000
+    keyboardPath: 0f0000000b0000000700000003000000
+  - question: "A\xE7\u0131k hava konserine ev sahipli\u011Fi yapabilen ye\u015Fil
+      kamusal alan."
+    answer: PARK
+    secretRevealIndices: 02000000
+    keyboardPath: 0600000005000000090000000a000000
+  - question: "Yava\u015F ve yumu\u015Fak t\u0131n\u0131l\u0131 bir ezginin hissettirebildi\u011Fi
+      dingin h\xE2l."
+    answer: "SAK\u0130N"
+    secretRevealIndices: 02000000
+    keyboardPath: 0f0000000b0000000a0000000e0000000d000000
+  - question: "Bir m\xFCzik par\xE7as\u0131n\u0131n kesintisiz ilerleyi\u015Fi."
+    answer: "AKI\u015E"
+    secretRevealIndices: 02000000
+    keyboardPath: 05000000040000000000000001000000
+  - question: "Kal\u0131n sesin kar\u015F\u0131t\u0131."
+    answer: "\u0130NCE"
+    secretRevealIndices: 02000000
+    keyboardPath: 0e0000000d0000000c00000008000000
+  - question: "Konserde sahneyi ayd\u0131nlatan \xF6ge."
+    answer: "I\u015EIK"
+    secretRevealIndices: 02000000
+    keyboardPath: 02000000010000000000000004000000
+  keyboardRows: 4
+  keyboardColumns: 4
+  keyboardLetters:
+  - I
+  - "\u015E"
+  - I
+  - T
+  - K
+  - A
+  - P
+  - A
+  - E
+  - R
+  - K
+  - A
+  - C
+  - N
+  - "\u0130"
+  - S
+  goldReward: 10
